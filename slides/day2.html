@@ -38,9 +38,8 @@
   <ul class="bullets tight mt">
     <li>Bring each table to the unit of the answer, then join.</li>
     <li><b>Count the rows before and after.</b> More rows: something was repeated. Fewer: something was dropped.</li>
-    <li>The day's ticket total is repeated on 40 hotels. That is intended, and it has a consequence you will see.</li>
   </ul>
-  <aside class="notes"><p>Question 2 of the plan: do busy sites mean full hotels? Yesterday's rule about the unit becomes an action. Lab 2.1, step 1 is this join. The row count is the cheapest test in data analysis and the one most often skipped. Joining keys, matching records and reconciling sources in general belong to DS-202.</p></aside>
+  <aside class="notes"><p>The day's ticket total is repeated on 40 hotels; that is intended, and it has a consequence the room will see at step 5. Question 2 of the plan: do busy sites mean full hotels? Yesterday's rule about the unit becomes an action. Lab 2.1, step 1 is this join. The row count is the cheapest test in data analysis and the one most often skipped. Joining keys, matching records and reconciling sources in general belong to DS-202.</p></aside>
 </section>
 
 <section class="slide" id="overplotting" data-lo="LO3" data-label="Overplotting">
@@ -53,7 +52,6 @@
     </figure>
     <ul class="bullets">
       <li>A scatter plot shows each unit as a point. Past a few thousand, points hide points.</li>
-      <li>The block says only where data exists: 152 to 836 tickets a day, 0 to 100% of rooms.</li>
       <li><b>Overplotting</b> hides density, and density is the message.</li>
     </ul>
   </div>
@@ -71,11 +69,10 @@
     <ul class="bullets">
       <li>A dark band now rises from left to right.</li>
       <li>The horizontal stripes are <b>banding</b>: a hotel of 8 rooms can only be 0, 1/8, 2/8 … full, nine possible values.</li>
-      <li>Banding is a feature of the unit, not of tourism. Name it so that nobody explains it.</li>
     </ul>
   </div>
   <pre class="code s"><code class="language-python">alt.Chart(hd).mark_circle(size=8, opacity=0.04).encode(x="tickets_day:Q", y="rate:Q")</code></pre>
-  <aside class="notes"><p>At opacity 0.04 a single point is nearly invisible: about 17 points on one spot reach half ink and about 75 reach 95%, so only the crowded places turn dark. Try 0.3 live and show that it is still a block. Ask what the stripes are before revealing the second bullet; somebody usually proposes a booking policy. It is arithmetic: small denominators allow few values. The same idea returns in session 2 as small cells.</p></aside>
+  <aside class="notes"><p>At opacity 0.04 a single point is nearly invisible: about 17 points on one spot reach half ink and about 75 reach 95%, so only the crowded places turn dark. Try 0.3 live and show that it is still a block. Ask what the stripes are before revealing the second bullet; somebody usually proposes a booking policy. It is arithmetic: small denominators allow few values. Banding is a feature of the unit, not of tourism; name it so that nobody explains it. The same idea returns in session 2 as small cells.</p></aside>
 </section>
 
 <section class="slide" id="binned-heatmap" data-lo="LO3" data-label="Binned heatmap">
@@ -88,7 +85,6 @@
     </figure>
     <ul class="bullets">
       <li>Each cell counts the hotel-days that fall in it. The count goes to colour.</li>
-      <li>It works for a million points as well as for forty thousand.</li>
       <li>It shows <b>where</b> the points are. It does not yet say <b>how much</b> occupancy rises.</li>
     </ul>
   </div>
@@ -128,13 +124,29 @@
   <aside class="notes"><p>A recap: the coefficient runs from minus one to one and measures how closely points follow a straight line. New here: it is a property of the table you built, not of tourism. A report that says "correlation 0.7" without "by week" invites the reader to believe one hotel can be predicted. Summing over units often raises a correlation, as here, because it averages away the noise of each unit; it is not a rule, and the opposite can happen.</p></aside>
 </section>
 
+<section class="slide" id="correlation-is-straight" data-lo="LO3" data-label="What a correlation measures">
+  <div class="kicker">A parallel example: one viewpoint, 365 days</div>
+  <h2>A correlation near zero can hide a strong relation</h2>
+  <div class="cols cols-32">
+    <figure class="figure">
+      <img src="../assets/figs/d2_1_curve.svg" alt="Scatter of 365 days, midday temperature from about 4 to 39 degrees against visitors that day, with a line of median visitors in two-degree bands: visitors rise from about 230 on cold days to about 510 between 20 and 26 degrees and fall to about 190 above 31 degrees, an arch shape. Title: Correlation about zero, and a strong relation">
+      <figcaption>Synthetic data, not one of the case tables.</figcaption>
+    </figure>
+    <ul class="bullets">
+      <li>r = −0.05, yet visitors double from cold days to mild ones and fall by more than half in the heat.</li>
+      <li>The coefficient measures <b>straight-line</b> association only.</li>
+      <li>Draw the points before quoting r.</li>
+    </ul>
+  </div>
+  <aside class="notes"><p>Median visitors: 234 below 15 degrees, 510 between 20 and 26, 190 above 31. Anscombe (1973) made the same point with four small datasets that share a correlation of 0.82 and have entirely different shapes: a line, a curve, a line with one outlier, and a single point far from the rest. A rank correlation (Spearman's) catches relations that only rise or only fall; this one rises and then falls, so it misses it too. Numbers: labs/_tools/slide_figures.py.</p></aside>
+</section>
+
 <section class="slide" id="what-a-relation-does-not-say" data-lo="LO3" data-label="What a relation does not say">
   <div class="kicker">The second sentence of the reading</div>
   <h2>A relation between two series is not yet a reason</h2>
   <div class="cols cols-2">
     <ul class="bullets">
       <li>Summer raises ticket sales. Summer raises hotel bookings.</li>
-      <li>Festivals do the same, in October and February.</li>
       <li>Two series that share a calendar move together whether or not one feeds the other.</li>
     </ul>
     <div class="card c-coral"><h4>What the reading may say</h4><p class="small mb0">"Weeks with more ticket sales are weeks with fuller hotels (0.70 across 156 weeks). Both rise in summer and at festivals, so the data does not show that site visits fill hotels."</p></div>
@@ -180,7 +192,7 @@
     <ul class="bullets">
       <li>"A lot of complaints about the Cable Car": 599 of 2,418, a quarter of the log.</li>
       <li>It also receives a quarter of all visitors.</li>
-      <li>The count answers "where is the workload?". It does not answer "where does a visit go wrong most often?".</li>
+      <li>A count answers "where is the workload?", not "where does a visit go wrong?".</li>
     </ul>
   </div>
   <aside class="notes"><p>Five of the nine sites. The director's sentence is true and the conclusion she fears does not follow. Do not dismiss the count: the complaints team staffs by count. The fault is using it for a question about quality. Ask the room which column they would divide by before showing the next slide.</p></aside>
@@ -196,7 +208,6 @@
     <tr><td>Is the queue the issue on busy days?</td><td>queue complaints per thousand visitors, by day</td><td>tickets sold that day</td></tr>
   </table>
   <ul class="bullets tight mt">
-    <li>Per thousand, so that the reader sees numbers like 5.9, not 0.0059.</li>
     <li>A rate travels with its two parts: <b>599 of 100,822</b>.</li>
   </ul>
   <aside class="notes"><p>One complaints log, three rates for three questions. A wrong denominator is the commonest quiet error in reporting: per site-day, per resident, per response all give a tidy number. The test: could each unit in the denominator have complained? A ticket holder could. The denominator is printed, always.</p></aside>
@@ -213,7 +224,7 @@ FROM c JOIN v USING (site)
 ORDER BY per_thousand DESC</code></pre>
   <ul class="bullets tight">
     <li>Nine rows in, nine rows out. The totals still read 2,418 complaints and all tickets sold.</li>
-    <li>Joining the raw tables on <code>site</code> pairs every complaint with every sale: millions of rows and a rate that means nothing.</li>
+    <li>Joining raw tables on <code>site</code> pairs every complaint with every sale.</li>
   </ul>
   <aside class="notes"><p>The pattern of session 1 again, now in SQL: aggregate each side to the unit of the answer first. The lab checks that the two totals survive the join; a rate computed after a join that multiplied rows is wrong in both parts and looks plausible. The same query in pandas is two groupbys and a merge; the tutor may help with either syntax.</p></aside>
 </section>
@@ -282,10 +293,9 @@ ORDER BY per_thousand DESC</code></pre>
   </table>
   <ul class="bullets tight mt">
     <li>The board's rule: publish a cell only with at least <b>10 complaints and 1,000 visitors</b>.</li>
-    <li>Four of 45 cells are held back. Two of them, above 12 per thousand on 6 and 4 complaints, would have been among the four highest rates in the table.</li>
-    <li>One more complaint moves a rate built on 4 by a quarter.</li>
+    <li>Four of 45 cells are held back; two would have been among the four highest rates.</li>
   </ul>
-  <aside class="notes"><p>Two reasons for one rule. Statistical: a rate on four cases is noise, and it is exactly what a headline would pick. Privacy: four complaints from European visitors at one small site in three years may be four identifiable parties. The thresholds are this fictional board's own rule in data/publication_rule.json; a real organisation sets its own with its data protection officer. The board's data protection officer owns it here.</p></aside>
+  <aside class="notes"><p>Two of the withheld cells are above 12 per thousand on 6 and 4 complaints; one more complaint moves a rate built on 4 by a quarter. Two reasons for one rule. Statistical: a rate on four cases is noise, and it is exactly what a headline would pick. Privacy: four complaints from European visitors at one small site in three years may be four identifiable parties. The thresholds are this fictional board's own rule in data/publication_rule.json; a real organisation sets its own with its data protection officer. The board's data protection officer owns it here.</p></aside>
 </section>
 
 <section class="slide" id="withheld-is-not-hidden" data-lo="LO3" data-label="Totals and withheld cells">
@@ -295,7 +305,7 @@ ORDER BY per_thousand DESC</code></pre>
     <div class="card c-coral"><h4>By subtraction</h4><p class="small mb0">Honey Museum: 139 complaints in total, four origin cells published, one withheld. The fifth is 139 minus the four: 8.</p></div>
     <div class="card c-teal"><h4>What the analyst does</h4><ul class="bullets tight small"><li>marks every cell that fails the rule</li><li>checks each row and column for a single withheld cell</li><li>hands the table to the person who owns the rule</li></ul></div>
   </div>
-  <div class="callout note mt"><b>Where this continues.</b> Second-cell suppression, differencing between releases and the classification of outputs are taught in DS-207. Here you learn to see the problem and to mark the cells.</div>
+  <div class="callout note mt"><b>Where this continues:</b> second-cell suppression and output checks are DS-207.</div>
   <aside class="notes"><p>Keep this to two minutes; it is a pointer, not a method. The habit to leave them with: before a table of small groups goes out, somebody other than the analyst decides.</p></aside>
 </section>
 
@@ -401,8 +411,7 @@ ORDER BY per_thousand DESC</code></pre>
     <div class="card c-cyan"><h4>It assumes steady growth</h4><p class="small mb0">One growth figure for every month and every market. Session 4 shows the markets grew at different speeds.</p></div>
     <div class="card c-coral"><h4>It does not name a cause</h4><p class="small mb0">"29% above the baseline in the festival month" is what the data shows. A school holiday in the same month would look the same.</p></div>
   </div>
-  <div class="callout tip mt"><b>In the report.</b> State the baseline in one line under the chart, and give the excess as a percentage and as arrivals.</div>
-  <aside class="notes"><p>The honest sentence: "In the three festival months arrivals stood 18% to 29% above what season and trend lead us to expect, about 12,000 to 21,000 extra arrivals each; other months stayed within 5%." It does not say the festivals caused them, though the reader will, reasonably, think so. The analyst's job is to say what else happened in those months, if anything.</p></aside>
+  <aside class="notes"><p>In the report, state the baseline in one line under the chart, and give the excess as a percentage and as arrivals. The honest sentence: "In the three festival months arrivals stood 18% to 29% above what season and trend lead us to expect, about 12,000 to 21,000 extra arrivals each; other months stayed within 5%." It does not say the festivals caused them, though the reader will, reasonably, think so. The analyst's job is to say what else happened in those months, if anything.</p></aside>
 </section>
 
 <section class="slide" id="check-time" data-lo="LO3">
@@ -416,7 +425,7 @@ ORDER BY per_thousand DESC</code></pre>
       <div class="opt" data-ok>Loans stood about 1.5% above a baseline of 11,330 for March 2025</div>
       <div class="opt" data-why="A single March cannot show a failure; the excess is small and the baseline has its own error">The campaign failed, since loans rose less than in a normal year</div>
     </div>
-    <div class="callout tip why"><b>Why.</b> The baseline is the same month a year earlier, grown by the usual 3%: 11,330. The excess is 170 loans, small enough to be within the baseline's own wobble.</div>
+    <div class="callout tip why"><b>Why.</b> Baseline: March 2024 grown by 3%, 11,330; the excess is 170 loans.</div>
   </div>
   <aside class="notes"><p>Answer: the third. The first is the commonest error in monthly reporting. The second is the honest year-on-year figure and is nearly right, which makes it a good distractor: it credits the campaign with the trend. Follow up: how would you know whether 1.5% is noise? Look at how far ordinary months sit from the baseline.</p></aside>
 </section>
@@ -476,9 +485,8 @@ ORDER BY per_thousand DESC</code></pre>
   <p class="small mt">Bars: share of survey responses in 2025. Values: 2024 → 2025.</p>
   <ul class="bullets tight">
     <li>International visitors rate lower in both years, and there are far more of them in 2025.</li>
-    <li>That is the board's own strategy working: Day 3 shows international arrivals up 42% to 67% since 2023.</li>
   </ul>
-  <aside class="notes"><p>The fall in the total is the footprint of a success: the region attracted the visitors it wanted, and those visitors score lower on this scale for reasons the survey does not reveal (expectations, language, what they compare with). "Whose fault is it?" has no answer in this data, and the honest reply is that the question rests on a number that mixes two changes.</p></aside>
+  <aside class="notes"><p>That is the board's own strategy working: Day 3 shows international arrivals up 42% to 67% since 2023. The fall in the total is the footprint of a success: the region attracted the visitors it wanted, and those visitors score lower on this scale for reasons the survey does not reveal (expectations, language, what they compare with). "Whose fault is it?" has no answer in this data, and the honest reply is that the question rests on a number that mixes two changes.</p></aside>
 </section>
 
 <section class="slide" id="reversal-chart" data-lo="LO3" data-label="One chart of the reversal">
@@ -509,9 +517,9 @@ ORDER BY per_thousand DESC</code></pre>
   <pre class="code s"><code class="language-python">at_2024_mix = (mean_2025_by_origin * share_2024_by_origin).sum()   # 4.25</code></pre>
   <ul class="bullets tight">
     <li>With last year's mix of visitors, this year would have scored <b>up 0.10</b>, not down 0.08.</li>
-    <li>Say which mix was used. Another reference mix gives another figure, with the same direction here.</li>
+    <li>Say which mix was used.</li>
   </ul>
-  <aside class="notes"><p>This is direct standardisation, the same idea as an age-standardised rate in health statistics, and one line of code. It is a "what if" number: no visitor population with that mix and those means existed in 2025. Its use is to separate the two changes. The lab checks 4.250 to three decimals.</p></aside>
+  <aside class="notes"><p>Another reference mix gives another figure, with the same direction here. This is direct standardisation, the same idea as an age-standardised rate in health statistics, and one line of code. It is a "what if" number: no visitor population with that mix and those means existed in 2025. Its use is to separate the two changes. The lab checks 4.250 to three decimals.</p></aside>
 </section>
 
 <section class="slide" id="which-answer" data-lo="LO3" data-label="Which answer serves which question">
@@ -523,7 +531,7 @@ ORDER BY per_thousand DESC</code></pre>
     <tr><td>Did the experience of comparable visitors improve?</td><td>by market, or at a fixed mix</td><td>up about 0.10 in every market</td></tr>
     <tr><td>Why did the total fall?</td><td>the change of mix</td><td>more visitors from markets that rate lower</td></tr>
   </table>
-  <div class="callout tip mt"><b>When to suspect a reversal.</b> Groups differ in level, and their shares changed between the things you compare. Check the mix before explaining any change in a total.</div>
+  <div class="callout tip mt"><b>Suspect a reversal</b> when groups differ in level and their shares changed.</div>
   <aside class="notes"><p>Do not let the room conclude that the total is wrong: a hotel owner cares about the average guest who walks in. The board may print all three lines, and should print them together. The check in the callout takes two minutes and belongs before any sentence that begins "satisfaction fell because". Splitting can also mislead: with enough splits one will reverse by chance, which is Day 4, session 3.</p></aside>
 </section>
 
@@ -565,7 +573,6 @@ ORDER BY per_thousand DESC</code></pre>
   <p class="lead">A chart as a specification, small multiples, six misleading charts to repair, and one chart in Arabic and English.</p>
   <ul class="bullets">
     <li>Tonight, look at one chart in a report you receive at work and ask where its y axis starts.</li>
-    <li>Every lab of Day 3 starts from the supplied tables.</li>
   </ul>
   <aside class="notes"><p>The homework takes two minutes and gives tomorrow's third session its examples. No one should bring a confidential chart into the room; describing it is enough.</p></aside>
 </section>

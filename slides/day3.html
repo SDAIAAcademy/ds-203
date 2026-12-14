@@ -52,6 +52,7 @@
   <ul class="bullets tight mt">
     <li>Colour hue tells categories apart; it does not order them.</li>
     <li>A small difference shows in position long before it shows in area or shade.</li>
+    <li>Sort bars by value, unless the categories have an order of their own.</li>
   </ul>
   <aside class="notes"><p>The ordering is from Cleveland and McGill's experiments of 1984, repeated many times since; the bar lengths here only show the order, not measured values. The practical rule: decide which comparison the reader must make, and give it position. Everything else gets a weaker channel or leaves the chart. A pie chart encodes its one variable as angle, which is why a sorted bar chart nearly always reads better.</p></aside>
 </section>
@@ -361,6 +362,20 @@
   <aside class="notes"><p>This one is usually an accident: a table that grew by appending the latest months, charted with the periods as labels. A time axis of type temporal would have exposed it, because the points would not be evenly spaced. The same fault appears on axes with gaps: 2010, 2015, 2020, 2021, 2022.</p></aside>
 </section>
 
+<section class="slide" id="decoration-and-3d" data-lo="LO4" data-label="3D and decoration">
+  <div class="kicker">Not one of the six, and just as common</div>
+  <h2>3D and decoration distort the values they wrap</h2>
+  <div class="cols cols-2">
+    <ul class="bullets">
+      <li>A 3D bar is read against a back plane the eye cannot place: its height is ambiguous.</li>
+      <li>In a tilted 3D pie, near slices look larger than far slices of the same value.</li>
+      <li>Shadows, pictures and gradients add ink that encodes nothing.</li>
+    </ul>
+    <div class="card c-teal"><h4>Repair</h4><p class="small mb0">Flat marks on a plain background. Every mark encodes a variable, or it goes.</p></div>
+  </div>
+  <aside class="notes"><p>The board's report had no 3D chart, which is why it is not one of the six; spreadsheet defaults offer them everywhere. Perspective changes apparent length and area with position, so equal values stop looking equal. Wilke's chapter "Don't go 3D" shows the cases; the only fair use of a third dimension is a real third spatial dimension, explored interactively. A picture or a background image is not wrong by itself; the test is whether a reader could misread a value because of it.</p></aside>
+</section>
+
 <section class="slide" id="before-you-publish" data-lo="LO4" data-label="Before a chart goes out">
   <div class="kicker">Lab 3.3, step 4</div>
   <h2>Five questions before a chart goes out</h2>
@@ -369,7 +384,7 @@
       <li>Does a bar or an area start at zero?</li>
       <li>Is the whole period shown, in equal steps?</li>
       <li>Is it the right measure: rate, per period, per unit?</li>
-      <li>Is there one y axis?</li>
+      <li>Is there one y axis, and no 3D or decoration?</li>
       <li>Does the title say what the chart shows, and no more?</li>
     </ul>
     <div class="card c-coral"><h4>The test of a repair</h4><p class="small mb0">Write what a reader concludes from the chart before and after. If the two sentences agree, the fault was cosmetic. In all six cases here they disagree.</p></div>
@@ -410,6 +425,19 @@
   </div>
   <div class="callout warn mt"><b>What goes wrong.</b> A rainbow for a quantity: the eye sees bands where the data has none. Or a light-to-dark ramp for names: the reader sees an order that does not exist.</div>
   <aside class="notes"><p>Colour was the weakest channel for precise reading this morning, so it gets the job it does well: telling a few groups apart, or showing low against high. More than seven categories: group the small ones, or use facets. Emphasis is a fourth use: everything grey, one thing coloured, as in lab 4.3 tomorrow.</p></aside>
+</section>
+
+<section class="slide" id="diverging-scale" data-lo="LO4" data-label="A diverging scale">
+  <div class="kicker">A diverging scale at work</div>
+  <h2>Centre a diverging scale on the value that means "as expected"</h2>
+  <figure class="figure">
+    <img src="../assets/figs/d3_4_diverging.svg" alt="Heatmap of 24 months, 2024 and 2025 in two rows and January to December in columns, each cell the percentage of arrivals above or below the seasonal baseline, coloured blue below zero, white at zero and orange above, each cell labelled: almost every cell is pale, between minus 5 and plus 4, and three cells are strong orange, October 2024 plus 29, February 2025 plus 18 and October 2025 plus 29">
+  </figure>
+  <ul class="bullets tight">
+    <li>Excess over the baseline of lab 2.3: orange above, blue below, white at zero.</li>
+    <li>Equal ends, −30 to +30, so equal gaps look equal.</li>
+  </ul>
+  <aside class="notes"><p>A sequential scale on the same numbers would draw −5% and +5% as more and less of one thing, and the reader would lose the zero. The midpoint is the value with a meaning: zero excess here, a target, a national average or no change elsewhere. Blue against orange stays apart under red-green deficiency, which red against green does not. Numbers and figure: labs/_tools/slide_figures.py.</p></aside>
 </section>
 
 <section class="slide" id="colour-vision" data-lo="LO4" data-label="Colour-vision deficiency">
@@ -532,11 +560,11 @@ def chart(data, lang):
 
 <section class="slide dark" id="next" data-label="Next">
   <div class="kicker">Day 4</div>
-  <h1>Check and report</h1>
-  <p class="lead">Could it be chance, how to draw what is not known, why the best of many comparisons looks real, and a report that anyone can run again.</p>
+  <h1>Check and segment</h1>
+  <p class="lead">Could it be chance, how to draw what is not known, why the best of many comparisons looks real, and segments found without labels.</p>
   <ul class="bullets">
     <li>Tomorrow uses the bootstrap and the permutation test of DS-201. Reread your notes on both.</li>
-    <li>In lab 4.4 you choose your capstone dataset.</li>
+    <li>Tomorrow evening you choose your capstone dataset.</li>
   </ul>
   <aside class="notes"><p>Day 4 does not re-teach resampling; it applies it to patterns found by exploring. Anyone unsure of the two procedures should look at their DS-201 material tonight.</p></aside>
 </section>

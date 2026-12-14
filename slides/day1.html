@@ -15,8 +15,8 @@
     <div class="stat"><div class="big">40,000</div><div class="lbl">visitor stays in the register</div></div>
     <div class="stat"><div class="big">6,000</div><div class="lbl">survey responses, Arabic and English</div></div>
   </div>
-  <p class="small mt">You work as <b>the board's junior analyst</b>. <b>The director</b> wrote the brief. The sites and ticketing manager runs the sites and their ticket sales, the accommodation liaison collects the hotels' occupancy returns, the visitor experience lead owns the survey and the complaints log, the communications officer drew the charts of last year's report, and the data protection officer owns the publication rule. The board, its people and every record are fictional and generated with a fixed seed.</p>
-  <aside class="notes"><p>Say it once: no real board, no real visitors, no real hotels. The data is synthetic so that what is in it is known: the season, two festivals, a reversal and several patterns that are only chance. You will be able to mark every reading right or wrong, which real data never allows. The other two tables are monthly arrivals by origin market and the complaints log.</p></aside>
+  <p class="small mt">You work as <b>the board's junior analyst</b> for <b>the director</b>. Each table has an owner, named by role. The board, its people and every record are fictional, generated with a fixed seed.</p>
+  <aside class="notes"><p>The roles: the sites and ticketing manager runs the sites and their ticket sales, the accommodation liaison collects the hotels' occupancy returns, the visitor experience lead owns the survey and the complaints log, the communications officer drew the charts of last year's report, and the data protection officer owns the publication rule. Say it once: no real board, no real visitors, no real hotels. The data is synthetic so that what is in it is known: the season, two festivals, a reversal and several patterns that are only chance. You will be able to mark every reading right or wrong, which real data never allows. The other two tables are monthly arrivals by origin market and the complaints log.</p></aside>
 </section>
 
 <section class="slide" id="how-the-course-works" data-label="How the course works">
@@ -29,13 +29,13 @@
     <div class="arrow">→</div>
     <div class="step c-coral"><b>3 · Write</b>two sentences: what it shows, what it does not</div>
     <div class="arrow">→</div>
-    <div class="step c-purple"><b>4 · Check</b>could it be chance, and does it rerun</div>
+    <div class="step c-purple"><b>4 · Check</b>could it be chance</div>
   </div>
   <table class="t small mt">
     <tr><th>Part of the course</th><th>Assistant</th></tr>
     <tr><td>Supervised quizzes, and the first draft of every chart reading</td><td>Off</td></tr>
-    <tr><td>Plotting and dataframe syntax in the labs</td><td>A tutor that hints one step at a time and writes no chart for you</td></tr>
-    <tr><td>The capstone</td><td>Free; assisted charts and sentences are marked and defended live</td></tr>
+    <tr><td>Plotting and dataframe syntax in the labs</td><td>A tutor that hints one step at a time</td></tr>
+    <tr><td>The capstone</td><td>Free, marked and defended live</td></tr>
   </table>
   <aside class="notes"><p>This slide is the contract. Steps 1 to 3 are Days 1 to 3, step 4 is Day 4. The tutor instruction is the file tutor_instruction.md in the labs folder (its name in this course is Bawsala); participants paste it into an assistant the Academy has approved. No lab calls a model. The reading is written without an assistant because reading a chart is the skill being assessed; syntax is not.</p></aside>
 </section>
@@ -44,9 +44,9 @@
   <div class="kicker">Before the first lab</div>
   <h2>One notebook proves the setup; three rules govern the data</h2>
   <div class="cols cols-2">
-    <div class="card c-teal"><h4>Setup check</h4><p class="small">Open <code>00_setup_check.ipynb</code> in Colab or locally and run all cells. It imports the libraries, reads the six tables and draws one chart.</p><pre class="code s"><code class="language-text">uv sync
+    <div class="card c-teal"><h4>Setup check</h4><p class="small">Run all cells of <code>00_setup_check.ipynb</code> in Colab or locally.</p><pre class="code s"><code class="language-text">uv sync
 uv run jupyter lab</code></pre></div>
-    <div class="card c-coral"><h4>Handled as personal data</h4><p class="small mb0">The data is synthetic and is still handled as the board would handle the real thing:</p><ul class="bullets tight small"><li>stays and hotels appear only under pseudonymised keys</li><li>no chart singles out one visitor or one hotel</li><li>small groups are not published, and a rate travels with its denominator</li></ul></div>
+    <div class="card c-coral"><h4>Handled as personal data</h4><p class="small mb0">Synthetic, and handled as the real thing:</p><ul class="bullets tight small"><li>stays and hotels appear only under pseudonymised keys</li><li>no chart singles out one visitor or one hotel</li><li>small groups are not published, and a rate travels with its denominator</li></ul></div>
   </div>
   <aside class="notes"><p>Give five minutes for the setup check if the pre-work did not settle it. Nothing calls or downloads a model, so the usual failures are a missing uv or a blocked Colab. The three rules come from the course's responsible-use statement and apply the transparency principle of the SDAIA AI Ethics Principles to analytical output; the data protection officer is the person who would ask about them. Lab 2.2 applies the small-group rule to a real table.</p></aside>
 </section>
@@ -60,10 +60,9 @@ uv run jupyter lab</code></pre></div>
   <div class="chat">
     <div class="msg user"><span class="who">The director</span>Who is actually coming, and do they stay? I keep hearing that our visitors "pop in and leave".</div>
     <div class="msg user"><span class="who">The director</span>The visitor experience team logged a lot of complaints about the Cable Car. Is that our problem site?</div>
-    <div class="msg user"><span class="who">The director</span>Satisfaction went down last year. Why, and whose fault is it?</div>
   </div>
   <div class="callout warn mt"><b>The trap.</b> Open the data now and you will chart whatever is easiest to chart, then call it the answer.</div>
-  <aside class="notes"><p>Three of the five asks; the full brief is data/brief.md and opens lab 1.1. Ask the room what "actually", "problem" and "whose fault" would be measured by. Nobody can say, and that is the point: these are a director's words and they are honest ones. The analyst's first job is translation, not plotting.</p></aside>
+  <aside class="notes"><p>Two of the five asks; the full brief is data/brief.md and opens lab 1.1. Ask the room what "actually", "problem" and "whose fault" would be measured by. Nobody can say, and that is the point: these are a director's words and they are honest ones. The analyst's first job is translation, not plotting.</p></aside>
 </section>
 
 <section class="slide" id="anatomy-of-a-question" data-lo="LO2" data-label="Anatomy of a question">
@@ -76,8 +75,8 @@ uv run jupyter lab</code></pre></div>
     <tr><td><b>Comparison</b></td><td>what is set against what</td><td>complaints per thousand visitors, by site</td></tr>
     <tr><td><b>Kind</b></td><td>exploring, or testing a claim fixed in advance</td><td>exploratory</td></tr>
   </table>
-  <div class="callout tip mt"><b>The test.</b> Could a colleague answer it without phoning you? "How many complaints per thousand visitors does each site receive?" passes. "Is it our problem site?" does not.</div>
-  <aside class="notes"><p>Walk the table row by row with ask 3. The comparison row is where most plans are thin: "look at complaints" is not a comparison, "per thousand visitors, by site" is. Note that the rewritten question quietly added a second table, ticket sales, because a rate needs a denominator. Session 2.2 returns to this.</p></aside>
+  <div class="callout tip mt"><b>The test:</b> could a colleague answer it without phoning you?</div>
+  <aside class="notes"><p>"How many complaints per thousand visitors does each site receive?" passes the test; "Is it our problem site?" does not. Walk the table row by row with ask 3. The comparison row is where most plans are thin: "look at complaints" is not a comparison, "per thousand visitors, by site" is. Note that the rewritten question quietly added a second table, ticket sales, because a rate needs a denominator. Session 2.2 returns to this.</p></aside>
 </section>
 
 <section class="slide" id="unit-of-observation" data-lo="LO2" data-label="Unit of observation">
@@ -87,9 +86,9 @@ uv run jupyter lab</code></pre></div>
     <tr><th>Table</th><th>One row is</th><th class="num">Rows</th></tr>
     <tr><td>arrivals</td><td>one origin market in one month</td><td class="num">180</td></tr>
     <tr><td>tickets</td><td>one ticket sale at one site</td><td class="num">150,000</td></tr>
-    <tr><td>stays</td><td>one visiting party's stay in the region</td><td class="num">40,000</td></tr>
+    <tr><td>stays</td><td>one visiting party's stay</td><td class="num">40,000</td></tr>
     <tr><td>occupancy</td><td>one hotel on one day</td><td class="num">43,840</td></tr>
-    <tr><td>survey</td><td>one visitor's response after a site visit</td><td class="num">6,000</td></tr>
+    <tr><td>survey</td><td>one survey response</td><td class="num">6,000</td></tr>
     <tr><td>complaints</td><td>one complaint</td><td class="num">2,418</td></tr>
   </table>
   <ul class="bullets tight mt">
@@ -103,8 +102,8 @@ uv run jupyter lab</code></pre></div>
   <div class="kicker">Two kinds of work</div>
   <h2>Exploring finds questions; confirming answers one fixed in advance</h2>
   <div class="cols cols-2">
-    <div class="card c-teal"><h4>Exploratory</h4><ul class="bullets tight small"><li>You look at the data to see what is there</li><li>Many cuts, many charts, the choice made after looking</li><li>Output: patterns worth a question</li><li>Honest wording: "we saw", "in this data"</li></ul></div>
-    <div class="card c-coral"><h4>Confirmatory</h4><ul class="bullets tight small"><li>The comparison was written down before the data was seen</li><li>One planned analysis on data not used to find the pattern</li><li>Output: evidence for or against a claim</li><li>Honest wording: "the test planned in advance showed"</li></ul></div>
+    <div class="card c-teal"><h4>Exploratory</h4><ul class="bullets tight small"><li>You look at the data to see what is there</li><li>Many cuts, many charts, the choice made after looking</li></ul></div>
+    <div class="card c-coral"><h4>Confirmatory</h4><ul class="bullets tight small"><li>The comparison was written down before the data was seen</li><li>One planned analysis on data not used to find the pattern</li></ul></div>
   </div>
   <div class="callout note mt"><b>Why a found pattern needs a fresh test.</b> The data that suggested a pattern cannot also confirm it: you chose the pattern because it stood out there.</div>
   <aside class="notes"><p>Outcome 1 of the course. An example from the board's past report: "Visitors who arrive on a Tuesday spend the most" came from tabulating every day, origin and purpose and keeping the largest cell. That is exploration reported as a finding. Day 4, session 3 counts such comparisons. For now the rule is only this: everything in this course's plan is exploratory, because the three years of data existed before the questions did.</p></aside>
@@ -121,9 +120,8 @@ uv run jupyter lab</code></pre></div>
  "kind": "exploratory"}</code></pre>
   <ul class="bullets tight">
     <li>The checklist rejects a question with a word nobody can measure, a unit that is not the table's, fewer than two variables, or no comparison.</li>
-    <li>It does not judge whether the question is interesting. That stays with you and the director.</li>
   </ul>
-  <aside class="notes"><p>This is the form lab 1.1 uses and the function U.plan_check reads. Outcome 2's evidence is exactly this: a one-page plan checked against a checklist before any chart is drawn. Tell them the checklist is strict about the words why, problem, fault, good and bad on purpose.</p></aside>
+  <aside class="notes"><p>The checklist does not judge whether a question is interesting; that stays with the analyst and the director. This is the form lab 1.1 uses and the function U.plan_check reads. Outcome 2's evidence is exactly this: a one-page plan checked against a checklist before any chart is drawn. Tell them the checklist is strict about the words why, problem, fault, good and bad on purpose.</p></aside>
 </section>
 
 <section class="slide" id="what-the-plan-cannot-do" data-lo="LO1 LO2" data-label="Limits of the plan">
@@ -154,7 +152,7 @@ uv run jupyter lab</code></pre></div>
       <div class="opt" data-ok>By how much did arrivals in each festival month exceed the baseline for that month of the year?</div>
       <div class="opt" data-why="Promises a cause from data in which nothing was varied on purpose">Did the festivals cause visitors to choose Tilal over other regions?</div>
     </div>
-    <div class="callout tip why"><b>Why.</b> It names the unit (a month), the variable (arrivals) and the comparison (the festival month against what season and trend lead us to expect).</div>
+    <div class="callout tip why"><b>Why.</b> It names a unit (a month), a variable (arrivals) and a comparison (an expected baseline).</div>
   </div>
   <aside class="notes"><p>Answer: the third. If the room picks the second, ask "compared with what?" and wait. If it picks the fourth, ask what data would show a visitor's choice between regions; the board has none. The baseline is built in lab 2.3.</p></aside>
 </section>
@@ -202,7 +200,7 @@ uv run jupyter lab</code></pre></div>
   <div class="cols cols-3">
     <div class="stat"><div class="big">40,600</div><div class="lbl">rows in the export</div></div>
     <div class="stat"><div class="big">40,000</div><div class="lbl">distinct stay keys</div></div>
-    <div class="stat"><div class="big">600</div><div class="lbl">rows that repeat an earlier row in every column</div></div>
+    <div class="stat"><div class="big">600</div><div class="lbl">exact duplicate rows</div></div>
   </div>
   <ul class="bullets mt">
     <li>Every repeated key is an exact copy: a double entry, safe to drop.</li>
@@ -241,7 +239,7 @@ uv run jupyter lab</code></pre></div>
       <li>14 stays arrive in 2032.</li>
     </ul>
   </div>
-  <div class="callout tip mt"><b>Look at the smallest and the largest value of every column</b>, and at every distinct value of a category with few of them.</div>
+  <div class="callout tip mt"><b>Read the minimum, the maximum and the distinct values</b> of every column.</div>
   <aside class="notes"><p>Numbers from lab 1.2. The trailing space cannot be seen in any printed table, which is why the profile counts distinct values instead of reading them. Set 999 to missing, not to the median: nobody knows those stays' length, and a filled-in value hides 320 unknowns inside the commonest answer.</p></aside>
 </section>
 
@@ -250,13 +248,13 @@ uv run jupyter lab</code></pre></div>
   <h2>An issue log holds evidence and a decision someone can dispute</h2>
   <table class="t small">
     <tr><th>Issue</th><th class="num">Rows</th><th>Decision</th></tr>
-    <tr><td>Rows that repeat an earlier row in every column</td><td class="num">600</td><td>drop the copies</td></tr>
-    <tr><td>Nights is 999 where the length was not recorded</td><td class="num">320</td><td>set to missing</td></tr>
+    <tr><td>Exact duplicate rows</td><td class="num">600</td><td>drop the copies</td></tr>
+    <tr><td>Nights coded 999 (not recorded)</td><td class="num">320</td><td>set to missing</td></tr>
     <tr><td>The Gulf market under three spellings</td><td class="num">586</td><td>recode to one spelling</td></tr>
     <tr><td>Spend missing, mostly for day visits</td><td class="num">2,577</td><td>keep and report the share</td></tr>
     <tr><td>Arrival dates in 2032</td><td class="num">14</td><td>set to missing; ask the owner</td></tr>
   </table>
-  <p class="small mt">The log travels with every chart made from the table. The supplied clean register, <code>U.stays()</code>, applies exactly these decisions, and every later lab starts from it.</p>
+  <p class="small mt"><code>U.stays()</code> applies these decisions; every later lab starts from it.</p>
   <aside class="notes"><p>This is the answer key of lab 1.2 and the reference state of labs 1.3 and 1.4. Stress the third column: each decision is a choice a reader could disagree with, so it is written down. "Cleaned the data" in a methods note is not a decision anyone can check.</p></aside>
 </section>
 
@@ -271,7 +269,7 @@ uv run jupyter lab</code></pre></div>
       <div class="opt" data-why="Treats a code as a measurement: the mean of nights would more than triple">Keep them: a few very long stays are plausible in a tourism region</div>
       <div class="opt" data-why="Throws away the other nine columns of 320 stays, which are sound">Delete the 320 rows from the register before any analysis</div>
     </div>
-    <div class="callout tip why"><b>Why.</b> The length of those stays is unknown. Missing says so; any other value claims knowledge nobody has. The rows keep their other columns.</div>
+    <div class="callout tip why"><b>Why.</b> Missing says the length is unknown; any other value claims knowledge nobody has.</div>
   </div>
   <aside class="notes"><p>Answer: the first. The tempting one is the median. Ask what the histogram of nights would look like with 320 extra stays at the median: a spike that is not in the world.</p></aside>
 </section>
@@ -306,10 +304,10 @@ uv run jupyter lab</code></pre></div>
   <div class="cols cols-3">
     <div class="card c-coral"><h4>Too wide</h4><p class="small mb0">Bins of 7 nights put 13,205 of the 17,367 stays from other regions into the first bar. Two humps become one.</p></div>
     <div class="card c-teal"><h4>Fitted to the variable</h4><p class="small mb0">Nights is a count: one bin per night. Spend spans three orders of magnitude: equal steps on a log scale.</p></div>
-    <div class="card c-amber"><h4>Too narrow</h4><p class="small mb0">Bins of 10 riyals of spend leave a handful of stays in each bar: the shape drowns in noise.</p></div>
+    <div class="card c-amber"><h4>Too narrow</h4><p class="small mb0">Bins of 10 riyals leave a handful of stays per bar: noise.</p></div>
   </div>
-  <div class="callout tip mt"><b>Try two or three widths</b> and keep the one where the shape stops changing. Say the width in the axis title or the caption.</div>
-  <aside class="notes"><p>The first card is the stretch of lab 1.3 (13,205 stays of 0 to 6 nights, 4,159 of 7 to 13, 3 beyond). There is no correct bin width; there are widths that hide the feature you are looking for. For a count with few distinct values the natural width is one.</p></aside>
+  <div class="callout tip mt"><b>Try two or three widths</b>; state the one you keep.</div>
+  <aside class="notes"><p>Keep the width where the shape stops changing, and say it in the axis title or the caption. The first card is the stretch of lab 1.3 (13,205 stays of 0 to 6 nights, 4,159 of 7 to 13, 3 beyond). There is no correct bin width; there are widths that hide the feature you are looking for. For a count with few distinct values the natural width is one.</p></aside>
 </section>
 
 <section class="slide" id="shares-not-counts" data-lo="LO3" data-label="Shares by group">
@@ -337,7 +335,7 @@ uv run jupyter lab</code></pre></div>
       <figcaption>The same stays as the five histograms.</figcaption>
     </figure>
     <ul class="bullets">
-      <li>Box: first quartile, median, third quartile. Whiskers: the rest, short of far points.</li>
+      <li>Box: first quartile, median, third quartile. Whiskers reach to 1.5 box lengths; points beyond are drawn singly.</li>
       <li>Good for many groups and for comparing middles and spreads.</li>
       <li>"Other regions" and "Asia" look alike here: medians 3 and 4, boxes 2 to 6 and 2 to 5.</li>
     </ul>
@@ -355,20 +353,19 @@ uv run jupyter lab</code></pre></div>
   <ul class="bullets mt">
     <li>63% of these stays last 1 to 3 nights and 37% last 5 or more. None lasts 4.</li>
     <li>The median, 3 nights, belongs to the short trips only. The box, 2 to 6, runs straight across the valley.</li>
-    <li>The box plot is not wrong. It was asked "what kinds of trip are there" and answers "where is the middle half".</li>
   </ul>
-  <aside class="notes"><p>Numbers from lab 1.3. This is the planted two-hump distribution. The practical rule: draw the histogram at least once for every variable you intend to summarise with a box, and again for any group whose box looks unremarkable.</p></aside>
+  <aside class="notes"><p>Numbers from lab 1.3. This is the planted two-hump distribution. The box plot is not wrong: it was asked "what kinds of trip are there" and answers "where is the middle half". The practical rule: draw the histogram at least once for every variable you intend to summarise with a box, and again for any group whose box looks unremarkable.</p></aside>
 </section>
 
 <section class="slide" id="density-and-small-groups" data-lo="LO3" data-label="Density and small groups">
   <div class="kicker">Two cautions</div>
   <h2>Smooth curves and small groups both invent detail</h2>
   <div class="cols cols-2">
-    <div class="card c-purple"><h4>Density curves</h4><p class="small mb0">A density plot is a smoothed histogram with a bandwidth in place of a bin width. It overlays well, and it draws mass where no value can be: below zero nights, between whole nights. For counts and scores, prefer bars.</p></div>
-    <div class="card c-coral"><h4>Small groups</h4><p class="small mb0">A histogram of 40 values has bumps that mean nothing. Read a group's size before its shape: Europe has 2,166 stays here, one site in one month may have a dozen.</p></div>
+    <div class="card c-purple"><h4>Density curves</h4><p class="small mb0">A smoothed histogram. It overlays well, and draws mass where no value can be: below zero nights, between whole nights.</p></div>
+    <div class="card c-coral"><h4>Small groups</h4><p class="small mb0">A histogram of 40 values has bumps that mean nothing. Read a group's size before its shape.</p></div>
   </div>
   <div class="callout note mt"><b>Responsible use.</b> A point drawn for one extreme party can single out an identifiable visitor. Show far points only where a group is large, or summarise them.</div>
-  <aside class="notes"><p>The entry's topic list names density plots, so they are taught, with their main trap. The responsible-use note connects to the box plot two slides back: its far points are individual stays. With pseudonymised keys and thousands of stays that is acceptable; a box plot of spend for one small hotel would not be.</p></aside>
+  <aside class="notes"><p>A density plot uses a bandwidth in place of a bin width; for counts and scores, prefer bars. Europe has 2,166 stays here; one site in one month may have a dozen. The entry's topic list names density plots, so they are taught, with their main trap. The responsible-use note connects to the box plot two slides back: its far points are individual stays. With pseudonymised keys and thousands of stays that is acceptable; a box plot of spend for one small hotel would not be.</p></aside>
 </section>
 
 <section class="slide" id="check-distribution" data-lo="LO3">
@@ -382,7 +379,7 @@ uv run jupyter lab</code></pre></div>
       <div class="opt" data-why="Bins of a week merge a weekend trip and a five-night stay into one bar">A histogram of nights with bins seven nights wide</div>
       <div class="opt" data-ok>A histogram of nights with one bin for each night</div>
     </div>
-    <div class="callout tip why"><b>Why.</b> "One kind or several" is a question about humps. Only a histogram with bins fine enough to separate them can show two.</div>
+    <div class="callout tip why"><b>Why.</b> "One kind or several" asks about humps; only bins fine enough to separate them show two.</div>
   </div>
   <aside class="notes"><p>Answer: the last. If the room chooses the box plot, return to the table of shares: the box runs from 2 to 6 across a length nobody stays.</p></aside>
 </section>
@@ -425,6 +422,21 @@ uv run jupyter lab</code></pre></div>
   <aside class="notes"><p>Numbers from lab 1.4 and its stretch. The standard deviation is a fine measure for a symmetric variable and a necessary one for standard errors; it is a poor description of a skewed one. The quartiles answer the question a reader has: what do typical parties spend?</p></aside>
 </section>
 
+<section class="slide" id="iqr-flags" data-lo="LO3" data-label="The 1.5 × IQR rule">
+  <div class="kicker">The quartiles again: the 1.5 × IQR rule</div>
+  <h2>A far point is a flag to check, not a row to delete</h2>
+  <table class="t small">
+    <tr><th>Spend per party</th><th>Riyal scale</th><th>Log scale</th></tr>
+    <tr><td>Fences</td><td>below 0 and above 7,625</td><td>39 and 49,130 riyals</td></tr>
+    <tr><td>Parties beyond them</td><td>2,880 (7.7%)</td><td>94</td></tr>
+  </table>
+  <ul class="bullets tight mt">
+    <li>Upper fence: Q3 + 1.5 × IQR = 3,392.5 + 1.5 × 2,821.5 ≈ 7,625.</li>
+    <li>On a long tail the raw rule flags ordinary long stays: median 8 nights.</li>
+  </ul>
+  <aside class="notes"><p>Tukey's rule, the one the whiskers of a box plot use: the interquartile range is Q3 minus Q1, and values more than 1.5 of it beyond the box are drawn singly. On spend in riyals the lower fence is negative, so nothing is flagged below, and 2,880 parties are flagged above: long stays that really happened. On the log scale the rule flags 83 parties below 39 riyals and 11 above 49,130: few enough to check one by one with the register's owner. The rule finds candidates; whether a value is wrong is decided by checking it, as with the 999s of session 2, which no rule was needed to find. Never delete a row because a rule flagged it. Numbers from labs/_tools/slide_figures.py.</p></aside>
+</section>
+
 <section class="slide" id="log-scale" data-lo="LO3" data-label="Log scale">
   <div class="kicker">Lab 1.4, step 3</div>
   <h2>Variables that multiply are symmetric on a log scale</h2>
@@ -453,7 +465,6 @@ uv run jupyter lab</code></pre></div>
   <ul class="bullets mt">
     <li>Two populations share one column: walk-ins and bookers.</li>
     <li>First the share at zero, then a summary of the rest.</li>
-    <li>The same shape: spend on tickets among all residents, complaints per visitor, days absent.</li>
   </ul>
   <aside class="notes"><p>Numbers from lab 1.4. The mean of all, 16.2 days, is worse still. The question behind the variable is usually two questions (do they book, and how far ahead), so the summary should be two answers.</p></aside>
 </section>
@@ -470,7 +481,7 @@ uv run jupyter lab</code></pre></div>
   </div>
   <ul class="bullets tight mt">
     <li>"77% score 4 or 5" is a sentence a board can repeat. "Mean 4.12" hides whether the rest are at 3 or at 1.</li>
-    <li>A mean of scores assumes the step from 4 to 5 equals the step from 1 to 2. It is still used to compare groups, as Day 2 will; show the shares beside it.</li>
+    <li>A mean of scores assumes equal steps between scores; show the shares beside it.</li>
   </ul>
   <aside class="notes"><p>Shares from lab 1.4, all 6,000 responses. Be honest about practice: the board's reports use mean satisfaction, the survey literature does too, and labs 2.4, 4.1 and 4.2 work with it. The rule is not "never a mean of scores" but "never a mean alone".</p></aside>
 </section>
@@ -485,7 +496,7 @@ uv run jupyter lab</code></pre></div>
     <tr><td>Zero-heavy (booking lead)</td><td>share of zeros, median of the rest</td><td>quartiles of the rest</td><td>two parts</td></tr>
     <tr><td>Score (satisfaction)</td><td>share scoring 4 or 5</td><td>all five shares</td><td>bars of shares</td></tr>
   </table>
-  <div class="callout tip mt"><b>A summary always carries</b> the number of values it rests on and what was left out: here the 2,577 stays with no stated spend, most of them day visits.</div>
+  <div class="callout tip mt"><b>A summary carries its n</b> and what was left out.</div>
   <aside class="notes"><p>This table is the solution of lab 1.4, step 6, and the day's summary. The two sentences of a reading: what the chart shows, with numbers; and what it does not show or leaves out. Example from the lab: "A typical party spends about 1,500 riyals (median; half between 570 and 3,390), not the mean of 2,740. These summaries leave out the 2,577 stays with no stated spend, most of them day visits."</p></aside>
 </section>
 
@@ -513,9 +524,9 @@ uv run jupyter lab</code></pre></div>
   <div class="kicker">Day 1</div>
   <h2>Three things to keep</h2>
   <div class="cols cols-3">
-    <div class="card c-teal"><h4>The question comes first</h4><p class="small mb0">Unit of observation, variables, comparison, and whether you are exploring or confirming. A plan that passes a checklist before any chart.</p></div>
-    <div class="card c-cyan"><h4>Profile, then log</h4><p class="small mb0">Grain, types, missing values, ranges, categories, coverage. Each issue with its rows and a decision someone can dispute.</p></div>
-    <div class="card c-coral"><h4>Shape before summary</h4><p class="small mb0">Look at the distribution, then choose the centre and the spread that describe it. Always with the number of values and what was left out.</p></div>
+    <div class="card c-teal"><h4>The question comes first</h4><p class="small mb0">Unit, variables, comparison, kind: a plan checked before any chart.</p></div>
+    <div class="card c-cyan"><h4>Profile, then log</h4><p class="small mb0">Six checks; each issue logged with its rows and a decision.</p></div>
+    <div class="card c-coral"><h4>Shape before summary</h4><p class="small mb0">The distribution first, then the centre and spread that describe it, with n.</p></div>
   </div>
   <aside class="notes"><p>Ask each table for the one number from today they would tell the director. Good candidates: 80% of local parties are day visits; visitors from other regions come for a weekend or a week; spend is missing for one day visit in five.</p></aside>
 </section>
@@ -526,7 +537,6 @@ uv run jupyter lab</code></pre></div>
   <p class="lead">Two variables at once, counts against rates, three years of monthly arrivals, and a total that says the opposite of its parts.</p>
   <ul class="bullets">
     <li>Keep your plan from lab 1.1 at hand: Day 2 answers questions 2 to 5.</li>
-    <li>Every lab starts from the supplied tables. Nothing from today's notebooks is needed.</li>
   </ul>
   <aside class="notes"><p>If the setup check failed for anyone today, settle it before tomorrow: lab 2.1 draws 43,840 points.</p></aside>
 </section>
