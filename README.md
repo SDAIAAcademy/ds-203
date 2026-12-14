@@ -50,22 +50,22 @@ Every lab is a notebook in `labs/`. Open it in Google Colab from the course page
 
 | | Session | Lab | File |
 |---|---|---|---|
-| 1.1 | Day 1 · Session 1 | Five questions from the brief | [`D1_1_brief_questions.ipynb`](labs/D1_1_brief_questions.ipynb) |
-| 1.2 | Day 1 · Session 2 | Profile the stay register | [`D1_2_profile_stays.ipynb`](labs/D1_2_profile_stays.ipynb) |
-| 1.3 | Day 1 · Session 3 | Length of stay by origin | [`D1_3_length_of_stay.ipynb`](labs/D1_3_length_of_stay.ipynb) |
-| 1.4 | Day 1 · Session 4 | Centre and spread for four variables | [`D1_4_centre_spread.ipynb`](labs/D1_4_centre_spread.ipynb) |
-| 2.1 | Day 2 · Session 1 | Occupancy against ticket sales | [`D2_1_occupancy_tickets.ipynb`](labs/D2_1_occupancy_tickets.ipynb) |
-| 2.2 | Day 2 · Session 2 | Complaint rates and small cells | [`D2_2_complaint_rates.ipynb`](labs/D2_2_complaint_rates.ipynb) |
-| 2.3 | Day 2 · Session 3 | Monthly arrivals, season and festivals | [`D2_3_monthly_arrivals.ipynb`](labs/D2_3_monthly_arrivals.ipynb) |
-| 2.4 | Day 2 · Session 4 | The satisfaction reversal | [`D2_4_satisfaction_reversal.ipynb`](labs/D2_4_satisfaction_reversal.ipynb) |
-| 3.1 | Day 3 · Session 1 | A chart from a written specification | [`D3_1_chart_from_spec.ipynb`](labs/D3_1_chart_from_spec.ipynb) |
-| 3.2 | Day 3 · Session 2 | Arrivals in small multiples | [`D3_2_facet_arrivals.ipynb`](labs/D3_2_facet_arrivals.ipynb) |
-| 3.3 | Day 3 · Session 3 | Repair six misleading charts | [`D3_3_repair_six_charts.ipynb`](labs/D3_3_repair_six_charts.ipynb) |
-| 3.4 | Day 3 · Session 4 | One chart, two languages, safe colours | [`D3_4_bilingual_chart.ipynb`](labs/D3_4_bilingual_chart.ipynb) |
-| 4.1 | Day 4 · Session 1 | Chance checks on two patterns | [`D4_1_chance_checks.ipynb`](labs/D4_1_chance_checks.ipynb) |
-| 4.2 | Day 4 · Session 2 | Intervals on the satisfaction chart | [`D4_2_intervals_caption.ipynb`](labs/D4_2_intervals_caption.ipynb) |
-| 4.3 | Day 4 · Session 3 | Count the comparisons | [`D4_3_count_comparisons.ipynb`](labs/D4_3_count_comparisons.ipynb) |
-| 4.4 | Day 4 · Session 4 | A report that reruns | [`D4_4_report_reruns.ipynb`](labs/D4_4_report_reruns.ipynb) |
+| 1.1 | Day 1 · Session 1 | Five questions from the brief | [`D1_1_brief_questions.ipynb`](labs/D1_1_brief_questions.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_1_brief_questions.ipynb) |
+| 1.2 | Day 1 · Session 2 | Profile the stay register | [`D1_2_profile_stays.ipynb`](labs/D1_2_profile_stays.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_2_profile_stays.ipynb) |
+| 1.3 | Day 1 · Session 3 | Length of stay by origin | [`D1_3_length_of_stay.ipynb`](labs/D1_3_length_of_stay.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_3_length_of_stay.ipynb) |
+| 1.4 | Day 1 · Session 4 | Centre and spread for four variables | [`D1_4_centre_spread.ipynb`](labs/D1_4_centre_spread.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_4_centre_spread.ipynb) |
+| 2.1 | Day 2 · Session 1 | Occupancy against ticket sales | [`D2_1_occupancy_tickets.ipynb`](labs/D2_1_occupancy_tickets.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_1_occupancy_tickets.ipynb) |
+| 2.2 | Day 2 · Session 2 | Complaint rates and small cells | [`D2_2_complaint_rates.ipynb`](labs/D2_2_complaint_rates.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_2_complaint_rates.ipynb) |
+| 2.3 | Day 2 · Session 3 | Monthly arrivals, season and festivals | [`D2_3_monthly_arrivals.ipynb`](labs/D2_3_monthly_arrivals.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_3_monthly_arrivals.ipynb) |
+| 2.4 | Day 2 · Session 4 | The satisfaction reversal | [`D2_4_satisfaction_reversal.ipynb`](labs/D2_4_satisfaction_reversal.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_4_satisfaction_reversal.ipynb) |
+| 3.1 | Day 3 · Session 1 | A chart from a written specification | [`D3_1_chart_from_spec.ipynb`](labs/D3_1_chart_from_spec.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_1_chart_from_spec.ipynb) |
+| 3.2 | Day 3 · Session 2 | Arrivals in small multiples | [`D3_2_facet_arrivals.ipynb`](labs/D3_2_facet_arrivals.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_2_facet_arrivals.ipynb) |
+| 3.3 | Day 3 · Session 3 | Repair six misleading charts | [`D3_3_repair_six_charts.ipynb`](labs/D3_3_repair_six_charts.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_3_repair_six_charts.ipynb) |
+| 3.4 | Day 3 · Session 4 | One chart, two languages, safe colours | [`D3_4_bilingual_chart.ipynb`](labs/D3_4_bilingual_chart.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_4_bilingual_chart.ipynb) |
+| 4.1 | Day 4 · Session 1 | Chance checks on two patterns | [`D4_1_chance_checks.ipynb`](labs/D4_1_chance_checks.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_1_chance_checks.ipynb) |
+| 4.2 | Day 4 · Session 2 | Intervals on the satisfaction chart | [`D4_2_intervals_caption.ipynb`](labs/D4_2_intervals_caption.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_2_intervals_caption.ipynb) |
+| 4.3 | Day 4 · Session 3 | Count the comparisons | [`D4_3_count_comparisons.ipynb`](labs/D4_3_count_comparisons.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_3_count_comparisons.ipynb) |
+| 4.4 | Day 4 · Session 4 | A report that reruns | [`D4_4_report_reruns.ipynb`](labs/D4_4_report_reruns.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_4_report_reruns.ipynb) |
 <!-- /academy:labs -->
 
 ## Capstone
