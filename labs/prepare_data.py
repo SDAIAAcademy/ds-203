@@ -286,6 +286,69 @@ def perm_p(x: np.ndarray, flag: np.ndarray, rng, b: int = 2000) -> float:
     return (hits + 1) / (b + 1)
 
 
+# ---------------------------------------------------------------- visitor pass holders (lab 4.4)
+
+# Four kinds of pass holder, planted for the segmentation lab. The file carries no segment column: the lab finds them.
+PASS_SEGMENTS = {
+    "frequent day trips": {"n": 1600, "origin": {"Tilal region": 0.85, "Other regions": 0.15}},
+    "weekend breaks": {"n": 1200, "origin": {"Other regions": 0.60, "Gulf": 0.30, "Tilal region": 0.05, "Asia": 0.05}},
+    "long holidays": {"n": 720, "origin": {"Europe": 0.40, "Asia": 0.25, "Other regions": 0.25, "Gulf": 0.10}},
+    "weekday business trips": {"n": 480, "origin": {"Other regions": 0.45, "Asia": 0.25, "Gulf": 0.15, "Tilal region": 0.10, "Europe": 0.05}},
+}
+
+
+def make_pass_holders(seed: int) -> tuple[pd.DataFrame, dict]:
+    """One row per holder of the board's visitor pass in 2025: six behaviour columns on six different scales.
+
+    Its own generator, so adding this table moves no number in any other file.
+    """
+    rng = np.random.default_rng(seed)
+    frames = []
+    for seg, spec in PASS_SEGMENTS.items():
+        n = spec["n"]
+        origin = rng.choice(list(spec["origin"]), size=n, p=list(spec["origin"].values()))
+        if seg == "frequent day trips":
+            trips = 4 + rng.poisson(8, n)
+            nights = np.clip(rng.normal(0.1, 0.15, n), 0, None)
+            spend = np.exp(rng.normal(np.log(220), 0.35, n))
+            weekend = rng.beta(8, 3, n)
+            lead = rng.poisson(1, n)
+            sites = 1 + rng.poisson(0.4, n) + rng.random(n) * 0.5
+        elif seg == "weekend breaks":
+            trips = 2 + rng.poisson(1.5, n)
+            nights = np.clip(rng.normal(2.2, 0.6, n), 1, None)
+            spend = np.exp(rng.normal(np.log(1800), 0.35, n))
+            weekend = rng.beta(9, 2, n)
+            lead = rng.poisson(12, n)
+            sites = np.clip(rng.normal(2.6, 0.6, n), 1, None)
+        elif seg == "long holidays":
+            trips = 1 + rng.binomial(1, 0.2, n)
+            nights = np.clip(rng.normal(9, 2.5, n), 5, None)
+            spend = np.exp(rng.normal(np.log(9000), 0.4, n))
+            weekend = rng.beta(3, 5, n)
+            lead = np.round(np.exp(rng.normal(np.log(60), 0.5, n)))
+            sites = np.clip(rng.normal(5, 1, n), 2, None)
+        else:
+            trips = 3 + rng.poisson(3, n)
+            nights = np.clip(rng.normal(1.4, 0.5, n), 1, None)
+            spend = np.exp(rng.normal(np.log(2600), 0.35, n))
+            weekend = rng.beta(1.5, 8, n)
+            lead = rng.poisson(5, n)
+            sites = np.clip(rng.normal(0.8, 0.5, n), 0, None)
+        frames.append(pd.DataFrame({"segment": seg, "origin": origin, "trips_2025": trips.astype(int),
+                                    "nights_per_trip": np.round(nights, 1), "spend_per_trip_sar": np.round(spend).astype(int),
+                                    "weekend_share": np.round(weekend, 2), "lead_days": lead.astype(int),
+                                    "sites_per_trip": np.round(sites, 1)}))
+    df = pd.concat(frames, ignore_index=True)
+    df = df.iloc[rng.permutation(len(df))].reset_index(drop=True)
+    df.insert(0, "pass_id", keys(rng, len(df), "P"))
+    cols = ["trips_2025", "nights_per_trip", "spend_per_trip_sar", "weekend_share", "lead_days", "sites_per_trip"]
+    truth = {"rows": len(df), "seed": seed,
+             "segments": {s: {"n": int(len(g)), **{c: float(g[c].median()) for c in cols}} for s, g in df.groupby("segment", sort=False)},
+             "segment_of_first_ten": df["segment"].head(10).tolist()}
+    return df.drop(columns="segment"), truth
+
+
 def make_survey(rng, weights):
     frames = []
     for year, n in SURVEY_N.items():
@@ -490,8 +553,10 @@ def main() -> None:
     occupancy = make_occupancy(rng, tickets)
     stays, stays_clean, issues = make_stays(rng, weights)
     survey, survey_truth = make_survey(rng, weights)
+    passes, pass_truth = make_pass_holders(SEED * 100 + 44)
 
     write_csv(arrivals, DATA / "arrivals.csv")
+    write_csv(passes, DATA / "pass_holders.csv")
     write_csv(tickets, DATA / "tickets.csv.gz")
     write_csv(complaints, DATA / "complaints.csv")
     write_csv(occupancy, DATA / "occupancy.csv.gz")
@@ -515,7 +580,8 @@ def main() -> None:
     truth = {"seed": SEED, "festivals": {k: v[0] for k, v in FESTIVALS.items()}, "stays_issues": issues,
              "stays_clean_rows": len(stays_clean), "survey": survey_truth, "satisfaction_2024": SAT_2024, "satisfaction_shift": SAT_SHIFT,
              "survey_mix": SURVEY_MIX, "complaint_rate_multiplier": {s[1]: s[4] for s in SITES},
-             "visitors_by_site": {k: int(v) for k, v in visitors.items()}, "complaints": len(complaints), "past_findings_key": PAST_KEY}
+             "visitors_by_site": {k: int(v) for k, v in visitors.items()}, "complaints": len(complaints), "past_findings_key": PAST_KEY,
+             "pass_holders": pass_truth}
     write_json(truth, LABS / "solutions" / "truth.json")
 
     for i, (name, c) in enumerate(CAPSTONE.items()):

@@ -113,5 +113,59 @@
    "status": "exploratory",
    "check": "count the comparisons tried, then test rain months at the Wadi Trail on new responses"
   }
+ },
+ "pass_holders": {
+  "rows": 4000,
+  "seed": 20344,
+  "segments": {
+   "weekday business trips": {
+    "n": 480,
+    "trips_2025": 6.0,
+    "nights_per_trip": 1.4,
+    "spend_per_trip_sar": 2626.0,
+    "weekend_share": 0.15,
+    "lead_days": 5.0,
+    "sites_per_trip": 0.8
+   },
+   "long holidays": {
+    "n": 720,
+    "trips_2025": 1.0,
+    "nights_per_trip": 9.0,
+    "spend_per_trip_sar": 9086.0,
+    "weekend_share": 0.36,
+    "lead_days": 62.0,
+    "sites_per_trip": 5.0
+   },
+   "frequent day trips": {
+    "n": 1600,
+    "trips_2025": 12.0,
+    "nights_per_trip": 0.1,
+    "spend_per_trip_sar": 216.0,
+    "weekend_share": 0.74,
+    "lead_days": 1.0,
+    "sites_per_trip": 1.4
+   },
+   "weekend breaks": {
+    "n": 1200,
+    "trips_2025": 3.0,
+    "nights_per_trip": 2.2,
+    "spend_per_trip_sar": 1828.5,
+    "weekend_share": 0.84,
+    "lead_days": 12.0,
+    "sites_per_trip": 2.6
+   }
+  },
+  "segment_of_first_ten": [
+   "weekday business trips",
+   "long holidays",
+   "weekday business trips",
+   "long holidays",
+   "frequent day trips",
+   "long holidays",
+   "long holidays",
+   "long holidays",
+   "weekend breaks",
+   "long holidays"
+  ]
  }
 }

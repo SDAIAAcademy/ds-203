@@ -30,7 +30,7 @@ print("mode:", U.MODE)
 import importlib
 
 missing = []
-for name in ("numpy", "pandas", "scipy", "altair", "duckdb", "vl_convert", "nbconvert"):
+for name in ("numpy", "pandas", "scipy", "sklearn", "altair", "duckdb", "vl_convert", "nbconvert"):
     try:
         mod = importlib.import_module(name)
         print(f"✅ {name} {getattr(mod, '__version__', '')}")

@@ -1,0 +1,4001 @@
+pass_id,origin,trips_2025,nights_per_trip,spend_per_trip_sar,weekend_share,lead_days,sites_per_trip
+Pf597ecd4,Other regions,6,1.7,2335,0.03,3,1.1
+P1fdbd57f,Europe,2,8.3,6713,0.68,71,4.1
+P32f7c483,Asia,4,1.6,4299,0.13,6,0.7
+P342d1c61,Other regions,2,8.0,15780,0.43,126,4.1
+Pe5910b2c,Tilal region,14,0.2,125,0.68,0,2.3
+P376fac42,Europe,1,10.6,7454,0.67,75,5.0
+P264f5ddd,Gulf,1,11.0,12340,0.43,111,5.3
+Pd11a99b6,Europe,1,13.3,6744,0.34,76,4.3
+Pd61dbc77,Other regions,3,2.2,1107,0.55,11,2.5
+Pbfd1857d,Gulf,1,12.8,8112,0.68,42,4.4
+P0fce1f4a,Europe,1,8.0,4445,0.47,52,2.2
+Pb01f322e,Other regions,16,0.0,368,0.88,1,1.4
+P34cae968,Gulf,4,1.0,2211,0.89,9,2.7
+P32bfc245,Other regions,14,0.1,358,0.5,1,2.4
+Pab4b6a2b,Other regions,8,0.2,451,0.56,1,1.4
+P29624c05,Gulf,4,1.6,2515,0.18,5,0.4
+Pd9ddac69,Tilal region,9,0.2,385,0.6,1,1.4
+P2c444f0b,Asia,1,5.0,9831,0.2,76,6.0
+P72eb888a,Europe,2,10.1,18236,0.34,108,5.6
+P4312d0dc,Tilal region,11,0.1,120,0.7,1,2.3
+Pe0fc31a4,Tilal region,9,0.0,186,0.86,4,1.0
+P3c3b785b,Other regions,11,0.0,203,0.95,1,1.2
+Pefa8b909,Europe,1,8.2,6822,0.35,45,5.2
+P77e5960a,Tilal region,11,0.2,240,0.62,2,1.4
+P07460b82,Other regions,6,1.2,2439,0.09,5,0.8
+P4b83bda1,Other regions,4,1.8,1622,0.81,13,1.3
+P5fba6791,Tilal region,11,0.0,301,0.57,2,1.0
+P740be7b1,Tilal region,15,0.2,139,0.67,1,1.1
+P929f3007,Tilal region,16,0.2,418,0.76,0,1.1
+Pf5a7df60,Europe,2,6.4,6327,0.68,100,5.1
+P7c6d8f55,Asia,4,1.2,2567,0.2,3,0.0
+P6ca964e0,Tilal region,13,0.0,366,0.85,1,1.0
+P8f66eea0,Tilal region,6,0.2,312,0.88,0,2.4
+P4ae7e9ae,Other regions,1,9.8,8004,0.42,44,3.8
+P5470a116,Other regions,2,2.9,1343,0.88,11,2.6
+Padb8cb86,Europe,1,5.4,3839,0.59,32,5.1
+P80bc2400,Other regions,4,2.6,1782,0.89,11,2.5
+P1471a78a,Other regions,6,1.7,3288,0.24,5,0.7
+Pc4363840,Other regions,3,2.3,1338,0.86,7,3.1
+P04a6decb,Other regions,1,7.4,9085,0.6,31,6.5
+P59056c53,Tilal region,11,0.0,189,0.63,0,2.1
+P27908774,Other regions,5,3.1,2153,0.92,10,3.2
+P67a5822a,Tilal region,16,0.1,207,0.76,0,2.1
+P79e8da63,Tilal region,17,0.0,429,0.78,0,1.2
+Pe5605eac,Tilal region,3,1.9,1947,0.92,7,2.9
+P61623759,Other regions,8,0.5,107,0.76,0,1.4
+Pda4e34f3,Other regions,4,2.8,1318,0.91,7,1.7
+P020322c4,Tilal region,10,0.1,306,0.72,2,1.2
+P98d73a72,Asia,3,1.8,1592,0.59,21,2.1
+P502d26ef,Gulf,2,1.8,1995,0.85,13,2.6
+P795fd6bc,Other regions,3,1.5,1614,0.62,6,1.4
+Paf9bc93b,Asia,1,7.2,11523,0.28,80,5.6
+P14060150,Tilal region,11,0.1,365,0.79,1,2.2
+Pcfe22af8,Europe,1,13.6,6001,0.24,48,4.4
+Pe8289fc0,Gulf,4,2.2,2221,0.84,10,2.4
+P867c2841,Tilal region,11,0.4,293,0.91,1,1.2
+P52696368,Asia,7,2.0,2643,0.25,7,0.0
+Pd20eb3f3,Tilal region,7,0.1,272,0.77,1,1.1
+P5d789430,Europe,1,11.0,10272,0.73,59,5.7
+P4e4b62ea,Gulf,5,1.9,1619,0.84,9,2.3
+Pbb8eb9a4,Europe,1,12.3,7483,0.58,71,3.0
+P5a869d95,Asia,4,2.1,1666,0.75,10,1.9
+Pae23f257,Other regions,5,3.3,2409,0.48,10,2.8
+Pbad14834,Tilal region,11,0.2,381,0.81,0,1.3
+P73d1ff16,Other regions,5,2.1,1128,0.67,15,3.0
+P699f39cb,Tilal region,13,0.1,221,0.72,2,1.2
+P7c14dc68,Other regions,3,1.9,1032,0.88,14,2.8
+P54599f51,Other regions,5,1.0,2744,0.26,3,0.0
+P44e071f5,Gulf,2,1.8,2038,0.94,10,2.1
+P198ba09c,Other regions,1,7.7,7447,0.43,41,4.7
+Pcd1aab8a,Asia,4,3.0,906,0.9,11,3.7
+Pcf010e62,Europe,1,10.7,13140,0.75,112,4.0
+P3f4347ba,Tilal region,10,0.3,175,0.75,0,2.0
+Pabf1027b,Gulf,3,2.1,4128,0.87,16,2.1
+P4d78e4c1,Tilal region,13,0.3,165,0.57,0,1.2
+Pe3b64208,Europe,1,8.4,7476,0.31,48,4.0
+P17dc8c2f,Europe,9,1.4,2214,0.11,8,0.6
+P3bc00041,Other regions,5,2.7,1761,0.57,17,3.4
+Pccc4cda0,Other regions,1,9.1,9793,0.37,74,4.0
+P90d5cc1c,Tilal region,13,0.1,150,0.61,2,2.3
+P40da7288,Tilal region,12,0.2,185,0.76,2,1.4
+P59ceedac,Tilal region,11,0.1,188,0.8,2,1.4
+Pfe070f7b,Asia,7,1.8,3178,0.29,8,0.0
+Pe61641cd,Other regions,1,9.8,6772,0.2,52,5.2
+Pc6f57f6c,Tilal region,9,2.0,2745,0.08,2,0.0
+P7692929b,Tilal region,11,0.4,179,0.67,0,1.3
+Pfea5c865,Other regions,4,2.0,1879,0.94,11,2.7
+P0c22ea22,Other regions,3,2.7,1852,0.88,11,2.6
+P4b9b4000,Gulf,4,1.9,2553,0.95,13,2.5
+P85d70693,Asia,1,7.4,17415,0.61,49,6.0
+P5f9d91a2,Tilal region,15,0.0,240,0.48,2,1.2
+P8ac2863f,Tilal region,3,2.2,1562,0.67,12,1.8
+P0edeacee,Tilal region,19,0.4,138,0.84,1,1.1
+P0b8c1c4f,Other regions,4,1.2,1375,0.15,5,0.4
+P2a64b229,Tilal region,12,0.1,183,0.81,2,1.1
+P122fe489,Other regions,3,1.8,1242,0.78,11,2.0
+P7b23578a,Tilal region,11,0.0,162,0.64,0,1.2
+P57920090,Tilal region,10,0.2,256,0.57,1,1.1
+P489c111f,Other regions,4,1.7,1722,0.48,9,2.7
+P9f36879f,Tilal region,11,0.0,205,0.9,0,1.2
+Pe1394259,Gulf,1,12.9,10157,0.51,47,5.1
+Pe0fa44a3,Tilal region,10,0.0,361,0.88,2,2.3
+Pdca4d9ce,Tilal region,13,0.1,224,0.77,1,2.4
+Pa08673d4,Tilal region,10,0.3,316,0.73,0,1.3
+P5da73eb8,Tilal region,13,0.3,295,0.82,0,1.1
+Pe16ec824,Tilal region,13,0.0,171,0.53,2,1.1
+P2f4c665b,Asia,2,7.3,9798,0.54,99,4.3
+Padc5cac0,Asia,1,9.3,7464,0.34,70,4.4
+Pfec10ac7,Tilal region,16,0.2,250,0.7,0,1.1
+P49e906d4,Gulf,4,1.5,1163,0.58,12,2.0
+P01f6edef,Tilal region,18,0.2,264,0.82,1,1.4
+P0a2a6d71,Tilal region,11,0.2,226,0.65,0,1.4
+P456ae178,Tilal region,14,0.1,118,0.7,0,1.2
+P6b30d62d,Tilal region,13,0.0,139,0.84,1,1.2
+P8ddd99c3,Gulf,4,2.7,3137,0.76,10,3.5
+P17b030fd,Gulf,1,7.3,17971,0.23,72,3.4
+Pcca6cee4,Tilal region,15,0.2,271,0.69,3,1.2
+P5d385a45,Other regions,16,0.1,273,0.67,2,2.2
+Pf0b07f70,Tilal region,4,0.0,314,0.72,1,1.0
+Pab963a0c,Other regions,12,0.0,181,0.36,0,1.5
+Pecbdb76b,Asia,1,12.6,10160,0.49,64,5.6
+Pf6e8ac46,Tilal region,13,0.3,320,0.66,0,2.4
+Pb30572f2,Tilal region,10,0.1,227,0.58,0,1.5
+P1c94402c,Asia,3,1.5,2171,0.89,16,2.2
+P7a0fbec6,Europe,2,11.0,12617,0.23,51,5.3
+Pcb420a17,Other regions,5,0.2,162,0.89,3,1.4
+P0dca1093,Other regions,2,1.9,1413,0.47,16,3.0
+P0e163b92,Tilal region,13,0.1,298,0.5,0,2.1
+Pec12ed94,Gulf,4,1.3,4331,0.7,14,2.9
+Pb125b05d,Tilal region,9,0.1,189,0.84,0,1.0
+P4bd6d81b,Other regions,5,2.0,3693,0.67,13,2.3
+P50d3368c,Tilal region,11,0.0,150,0.65,1,1.1
+P3ff30044,Tilal region,9,0.0,198,0.84,1,1.3
+P1969b343,Tilal region,14,0.0,237,0.9,0,1.0
+P2b53d5e6,Other regions,4,2.0,2585,0.81,13,3.0
+P1c69d552,Tilal region,9,0.4,153,0.65,1,1.4
+Pcb765d15,Asia,5,3.4,2023,0.81,12,2.9
+Pdd316fc9,Europe,2,8.2,7028,0.32,77,4.8
+Pdc133d65,Europe,1,11.5,4841,0.15,70,6.7
+P1728a135,Gulf,2,3.0,2012,0.8,17,3.6
+Pb63ff117,Asia,9,1.0,2354,0.13,6,1.1
+P97b2537d,Other regions,5,2.1,2072,0.9,11,2.3
+P4e6a71c4,Gulf,3,3.5,1199,0.59,10,2.8
+P7626c022,Tilal region,18,0.0,220,0.87,2,1.3
+P853921c5,Other regions,5,2.0,2610,0.02,8,0.8
+P4308a647,Europe,1,8.8,5530,0.59,74,5.4
+Pc3bc7ec6,Gulf,3,2.0,1415,0.68,10,2.7
+Pd3e18a67,Other regions,7,0.3,278,0.61,0,2.2
+Pccfd6a27,Tilal region,14,0.2,267,0.55,1,1.3
+Pfb47223f,Other regions,4,2.7,2213,0.92,11,3.6
+P65b30cfa,Other regions,4,2.6,1322,0.85,13,2.1
+P2b258913,Gulf,2,8.1,10635,0.3,81,5.0
+Pbb0d3bb3,Tilal region,24,0.0,221,0.73,2,1.0
+P6feec884,Gulf,1,9.7,12013,0.48,27,3.5
+P0b8fe260,Gulf,7,3.1,2657,0.82,10,2.6
+P5e28488b,Tilal region,16,0.0,151,0.71,0,1.2
+P7ba78262,Asia,5,1.2,3306,0.16,4,1.0
+Pec8c6bc9,Other regions,1,13.9,10691,0.11,42,4.7
+P65e8d004,Other regions,3,2.7,1211,0.81,14,2.0
+P43c4f208,Other regions,2,10.6,12073,0.36,194,4.1
+P5cedced1,Gulf,4,2.6,1573,0.84,3,2.5
+P775b860d,Tilal region,14,0.1,223,0.63,1,1.2
+P4a37714f,Tilal region,16,0.0,192,0.69,2,1.5
+Pc24d4e1b,Asia,4,2.3,4242,0.89,14,3.2
+Pffde0400,Other regions,8,2.0,2351,0.38,5,0.2
+P564627ae,Other regions,2,2.7,2189,0.94,13,2.2
+P080e7600,Tilal region,15,0.3,135,0.64,2,2.3
+P6b34dfe5,Tilal region,13,0.3,300,0.51,2,2.2
+Pafdbee3c,Tilal region,3,3.4,1211,0.77,14,3.0
+P5f0d6f48,Tilal region,13,0.1,397,0.69,0,2.4
+P500e0c91,Other regions,3,2.6,1634,0.33,11,2.5
+Pc476eb7c,Other regions,3,1.8,1656,0.81,10,1.7
+Pf384495d,Asia,6,1.0,2398,0.05,3,1.5
+Pd3305a76,Tilal region,8,0.0,198,0.79,1,1.4
+P58fa66ae,Tilal region,16,0.4,262,0.58,0,1.3
+Pb28ac6e6,Other regions,2,2.6,2379,0.79,9,3.0
+Pc83d2c0c,Other regions,7,0.2,192,0.8,0,2.1
+P1c29a57b,Other regions,1,9.3,4770,0.42,65,4.2
+Ped21b1f1,Gulf,6,1.7,3804,0.14,8,0.9
+P7f3675e4,Tilal region,11,0.1,233,0.8,1,4.4
+Pc99bed2c,Other regions,11,0.0,237,0.71,2,3.1
+Pe38878f9,Other regions,3,1.1,1821,0.3,7,0.8
+Peac74d78,Gulf,7,1.8,1805,0.8,14,2.0
+P14e2e040,Other regions,3,1.9,1577,0.84,11,1.2
+P3a22f790,Tilal region,16,0.2,141,0.65,1,1.5
+P0dd6dfd2,Other regions,11,0.4,191,0.87,0,1.1
+Pd6183076,Tilal region,7,0.3,238,0.75,2,4.1
+P33ce3390,Tilal region,6,1.3,4306,0.27,7,1.4
+Pb354a1b1,Other regions,4,2.2,2421,0.82,20,2.7
+Pddcd1a8f,Gulf,8,1.1,1882,0.03,7,0.7
+Pa73ad265,Tilal region,12,0.3,142,0.92,2,1.5
+Pb24ccab4,Other regions,3,1.0,1115,0.89,12,2.8
+Pa69de891,Gulf,2,2.5,2416,0.63,13,2.9
+P20f06054,Tilal region,12,0.3,246,0.76,2,1.3
+Pc7f3947a,Other regions,1,7.9,13469,0.55,31,5.2
+P2a6256f0,Tilal region,9,0.3,159,0.71,3,2.1
+P22a9346f,Other regions,2,2.8,896,0.88,19,2.9
+Pc19d6707,Other regions,8,0.1,324,0.63,1,1.3
+P9d22b8d4,Other regions,3,3.2,1535,0.69,18,3.2
+P3657b6bd,Gulf,1,6.1,20427,0.43,44,5.9
+Pf36bd63e,Other regions,1,9.1,7362,0.19,122,5.6
+P9c70be53,Gulf,3,3.0,1386,0.93,17,2.0
+P2af3abe5,Tilal region,12,0.1,212,0.69,1,1.1
+P32e4d270,Other regions,6,1.6,2465,0.08,8,0.7
+P4a160197,Tilal region,9,0.3,178,0.62,0,1.4
+P878daf23,Tilal region,7,1.2,2382,0.09,4,0.2
+P127447b7,Asia,2,8.6,10787,0.34,74,6.3
+P87226188,Tilal region,12,0.1,140,0.78,1,1.1
+P5e8b039d,Other regions,4,1.4,2004,0.9,16,3.6
+P559e39be,Tilal region,15,0.1,146,0.74,1,1.3
+P3c652211,Gulf,2,3.3,2571,0.91,8,1.9
+Pad54c04a,Other regions,1,6.5,10157,0.38,43,4.4
+Pcf66b80e,Tilal region,19,0.0,129,0.89,0,2.1
+P299874ab,Other regions,3,2.1,1333,0.94,9,3.0
+Pd80f1050,Other regions,2,9.5,10429,0.14,37,4.1
+P35b944a1,Other regions,1,7.4,14927,0.54,38,5.6
+P0cf8b798,Gulf,2,2.5,2427,0.93,10,3.0
+P878543c1,Other regions,1,5.0,13022,0.38,41,7.1
+Pe9493739,Gulf,2,1.2,2725,0.67,10,2.6
+Pf07b1035,Gulf,4,1.7,1731,0.1,9,0.6
+P4261a04c,Gulf,2,2.1,1200,0.82,12,2.2
+P919fb102,Other regions,6,1.4,1716,0.21,7,1.8
+Pac3b9e5d,Other regions,1,10.1,10360,0.32,48,4.1
+P9635b1ca,Gulf,4,2.8,1567,0.95,9,2.3
+Padc7ed45,Other regions,2,2.3,1881,0.94,14,1.6
+P7d4396c9,Other regions,6,1.0,2103,0.06,8,0.5
+Pd8fee529,Gulf,1,13.8,8082,0.19,110,2.0
+Pd7025583,Other regions,4,2.0,1388,0.91,11,1.9
+P38512628,Europe,1,7.4,17663,0.35,90,5.1
+Pbd89c2ef,Other regions,3,3.0,1185,0.75,10,3.1
+Pd0882941,Tilal region,2,1.0,1749,0.66,14,2.3
+P327ae746,Europe,1,6.4,12551,0.75,101,4.4
+P6013d27d,Other regions,4,1.2,1127,0.92,13,2.3
+P45c2eaba,Europe,1,7.2,6881,0.62,23,4.9
+Pd5a589af,Tilal region,17,0.1,133,0.86,1,1.5
+Pea8699ca,Other regions,10,0.0,164,0.73,1,1.2
+P5a458b06,Other regions,14,0.0,267,0.88,0,1.3
+Pfef97f01,Gulf,3,2.1,1965,0.34,6,3.2
+P84c26fa1,Gulf,1,12.1,6514,0.55,221,5.0
+P95cf0726,Other regions,3,2.7,1375,0.93,12,3.4
+Pe17507ed,Gulf,1,11.2,9839,0.2,69,4.4
+P97bbbf33,Other regions,2,10.7,12149,0.54,47,4.4
+Pc535aa3b,Other regions,3,2.6,1926,0.7,10,2.2
+P40dcfa2b,Other regions,7,1.0,1773,0.04,5,1.0
+P781097fc,Other regions,5,1.8,2762,0.95,10,2.4
+Pc2a38322,Tilal region,12,0.2,149,0.74,0,1.2
+P4e33dacb,Tilal region,12,0.3,396,0.85,1,1.3
+P27a7450d,Asia,1,7.9,14270,0.5,44,5.1
+Pca84a6b9,Tilal region,11,0.0,142,0.74,0,1.3
+P56c6a020,Other regions,8,1.6,2920,0.1,3,0.8
+Pb8872062,Gulf,4,1.3,2268,0.94,18,2.9
+Peca51151,Other regions,3,3.0,2804,0.88,16,2.8
+P2def380e,Gulf,5,2.8,2236,0.89,18,2.7
+Pbe94bf82,Tilal region,9,1.5,2654,0.06,6,0.7
+Pdf86bb45,Tilal region,9,0.0,317,0.7,0,1.3
+P30b4141d,Tilal region,10,0.0,254,0.59,1,2.0
+P22ae4be6,Europe,1,5.0,7181,0.26,43,5.9
+P6ebdb6b7,Tilal region,11,0.0,458,0.73,0,1.1
+P42e5e6d0,Tilal region,13,0.5,216,0.58,0,1.3
+P64fbb046,Asia,1,8.3,6636,0.33,85,5.5
+P15140630,Tilal region,12,0.2,252,0.56,0,1.1
+Pc942a66d,Tilal region,12,0.1,290,0.93,1,4.1
+Pa4a9236d,Gulf,3,2.3,1506,0.95,17,3.4
+Pb18edb33,Other regions,4,2.7,1533,0.89,9,3.5
+P4d0428d2,Asia,1,6.4,9104,0.28,138,4.6
+Pe7b07833,Asia,4,2.8,1808,0.86,9,2.0
+P6776d6e1,Other regions,3,2.5,1903,0.93,24,3.1
+P161003e6,Tilal region,9,0.2,303,0.86,1,1.3
+Pf293f1fe,Tilal region,10,0.0,131,0.86,1,1.3
+P592c6e87,Asia,2,11.2,4785,0.61,93,5.2
+Pb9ac3513,Tilal region,17,0.0,177,0.58,3,1.3
+P295a756e,Other regions,1,6.8,10860,0.4,20,5.2
+Pfb98e90a,Tilal region,10,0.0,154,0.63,0,2.2
+Pda9eb7c5,Tilal region,11,0.2,305,0.73,3,1.0
+Pa83af228,Asia,5,1.0,2935,0.33,7,1.3
+P887669e2,Other regions,7,2.2,1740,0.7,9,2.2
+Pc509a13f,Other regions,10,0.2,254,0.52,0,2.4
+P1756f5d5,Other regions,14,0.1,153,0.73,1,1.3
+P9d828ad8,Tilal region,9,0.2,114,0.51,0,1.3
+Pe529bb57,Other regions,4,1.7,2072,0.73,12,1.8
+Pc88c28d5,Other regions,7,2.8,1490,0.88,15,2.3
+P9f83ce54,Other regions,4,2.6,1271,0.78,12,2.2
+P0413760d,Tilal region,11,0.1,263,0.82,2,1.1
+P2e4a4a2a,Gulf,9,2.0,2048,0.07,3,1.3
+Pf29d42d8,Other regions,14,0.0,218,0.83,0,2.4
+Pc2b1d9b8,Gulf,3,1.8,1893,0.78,16,2.2
+P5b8f1ff8,Tilal region,12,0.1,240,0.73,3,1.0
+P859cfb8e,Tilal region,11,0.0,102,0.51,2,2.3
+Pb9d7536d,Europe,2,6.8,7769,0.29,39,4.1
+P3ea7e5c0,Tilal region,12,0.1,215,0.57,1,1.4
+P7f291622,Tilal region,11,0.0,141,0.76,1,1.2
+P86675a03,Europe,5,1.3,3306,0.11,6,1.6
+Pb2d049fd,Other regions,2,2.1,3302,0.76,16,1.8
+Pa3f5de28,Tilal region,11,0.1,218,0.8,2,2.2
+P62ae8e4c,Europe,2,13.7,12953,0.6,17,5.3
+P4f9805bc,Asia,9,1.1,2303,0.18,6,0.0
+P5188b776,Asia,1,8.1,7249,0.49,19,5.9
+P2a3a145f,Other regions,20,0.3,236,0.83,0,1.4
+P16e01658,Tilal region,21,0.0,216,0.72,0,1.5
+P9f3810ad,Tilal region,14,0.2,172,0.87,0,2.2
+P150673c8,Other regions,4,2.0,2725,0.21,4,1.0
+P872f2998,Tilal region,16,0.0,197,0.72,0,1.5
+P00ab630e,Gulf,6,1.1,2914,0.28,5,0.5
+P12467d5e,Europe,1,9.4,8244,0.86,67,4.2
+Pf97ce024,Tilal region,12,0.0,275,0.78,2,3.2
+P0cb08c31,Other regions,2,1.0,2018,0.88,11,2.5
+P95a97800,Gulf,4,2.5,1663,0.75,9,3.1
+Pf7a0d1a5,Other regions,4,1.7,6055,0.15,7,1.3
+Paa1318e7,Gulf,5,2.2,1784,0.95,18,3.3
+P450ad3d8,Other regions,12,0.2,212,0.61,1,2.3
+P0992ccbb,Other regions,2,2.4,1815,0.83,12,1.8
+P6e08bc96,Europe,1,10.8,14761,0.34,27,6.4
+P0e229bc0,Europe,1,11.4,7420,0.11,34,6.2
+P6399202c,Other regions,13,0.0,416,0.74,1,2.3
+P5a9cc10e,Gulf,3,2.3,1964,0.84,10,2.4
+P58888905,Asia,9,2.0,4172,0.05,3,0.0
+P71b31175,Other regions,18,0.0,247,0.45,2,1.2
+Pa80e3da6,Other regions,7,0.0,271,0.84,0,1.1
+P2b165ed7,Other regions,2,1.7,1039,0.91,15,3.1
+P80e469bb,Tilal region,17,0.1,353,0.88,0,1.3
+P5be76d97,Tilal region,14,0.2,200,0.73,0,1.0
+P45232532,Other regions,1,8.5,4123,0.38,61,3.7
+Pfd2afe94,Other regions,4,2.4,3727,0.74,13,2.7
+P0fc44d07,Tilal region,11,0.0,375,0.86,1,1.0
+P498b1aef,Tilal region,11,0.2,138,0.73,0,1.3
+P96b2cded,Tilal region,14,0.0,245,0.8,1,1.3
+Pf56e29b2,Other regions,1,6.7,12348,0.25,81,3.0
+P5d386a00,Asia,8,1.0,3316,0.07,7,0.4
+Pce5267c5,Tilal region,13,0.0,313,0.64,3,1.1
+P44b75bda,Tilal region,2,1.5,2069,0.74,11,2.3
+P0921a26c,Tilal region,13,0.1,265,0.53,1,3.4
+P105071e1,Other regions,8,2.4,2208,0.96,9,1.8
+P2ae15574,Tilal region,9,0.0,286,0.61,1,1.5
+P37863d76,Tilal region,16,0.0,219,0.73,1,3.2
+Pa86793b6,Other regions,3,2.6,942,0.78,21,2.5
+Pfbb504f3,Gulf,1,15.3,10473,0.36,68,5.0
+P2c6e0b5f,Other regions,3,2.1,1794,0.86,10,2.0
+P4ffd6d29,Other regions,4,2.5,1086,0.97,13,2.5
+Pf2e65177,Other regions,4,2.5,1253,0.94,15,2.3
+P8223fae1,Other regions,1,10.4,9261,0.26,98,3.5
+P7dce846f,Tilal region,15,0.0,181,0.83,0,1.2
+P6328e8eb,Other regions,2,8.5,11010,0.36,157,5.9
+P3bdffffb,Asia,1,10.4,13856,0.27,69,5.9
+Pc335ff8f,Other regions,5,1.8,2769,0.21,4,0.7
+Pe4c1a9e4,Other regions,16,0.0,278,0.51,1,2.4
+P783cbdb0,Asia,4,1.2,2526,0.11,3,1.3
+P07561ebf,Tilal region,4,1.3,2022,0.68,11,3.4
+Pc78f8c38,Other regions,7,1.6,1397,0.79,10,2.3
+P9e25c415,Gulf,2,9.2,9801,0.56,130,6.9
+Pf03c524a,Tilal region,4,3.2,853,0.76,16,2.4
+Pb5f1f45f,Tilal region,6,1.9,1868,0.87,11,1.7
+P4ede26cf,Other regions,8,1.3,3171,0.34,7,0.0
+P09bab824,Other regions,3,2.5,1606,0.79,14,2.7
+P62c339f9,Tilal region,10,0.1,279,0.91,0,1.1
+Pb458ab2d,Other regions,4,2.5,2402,0.96,8,1.9
+P1e109c9c,Gulf,3,1.9,2063,0.67,8,2.3
+Pd57823e0,Gulf,2,1.7,2185,0.59,13,2.4
+P5038919a,Gulf,2,2.2,1451,0.83,16,1.5
+P7608ffe4,Tilal region,10,0.0,167,0.42,0,1.4
+P2167c711,Gulf,4,2.2,1663,0.97,14,2.6
+Pb0307ea8,Tilal region,11,0.1,439,0.87,4,1.3
+Pbe853866,Tilal region,14,0.0,141,0.64,2,1.2
+P93bccdb2,Tilal region,3,3.2,2184,0.89,13,2.8
+P07b002b8,Tilal region,12,0.2,199,0.65,2,1.3
+P83b1743e,Tilal region,10,0.0,189,0.88,1,1.4
+Pf159f265,Tilal region,11,0.0,160,0.78,0,2.5
+P79b36c19,Other regions,3,1.1,1414,0.96,16,2.9
+Pff797d9d,Other regions,3,2.6,2950,0.96,13,2.7
+Pf999b918,Tilal region,7,0.1,181,0.88,1,2.3
+P73925b59,Other regions,3,2.2,1617,0.68,15,2.0
+P6594dec3,Other regions,6,1.5,2497,0.23,4,0.2
+Pd22fbe64,Other regions,1,15.5,9008,0.02,59,5.7
+P27be5e97,Tilal region,9,0.1,238,0.58,3,1.0
+Pd68346b6,Tilal region,9,0.1,163,0.84,0,1.1
+P8acd60d4,Other regions,3,1.9,1948,0.9,13,2.9
+Pde675eef,Other regions,1,8.1,12172,0.49,41,4.9
+P799cc64c,Tilal region,6,1.0,1710,0.95,14,3.6
+P06eb5a8d,Tilal region,11,0.0,145,0.77,1,2.3
+P0e2ca0de,Tilal region,9,0.0,478,0.96,0,2.4
+P104e9cfe,Other regions,4,3.6,1072,0.9,14,2.2
+P55a64d3b,Tilal region,13,0.4,384,0.65,0,1.1
+P4a1a8037,Tilal region,16,0.0,211,0.67,1,1.4
+Pc9fa522b,Tilal region,15,0.3,212,0.75,0,1.5
+Pa4205a2c,Tilal region,10,0.0,129,0.68,0,2.3
+P93a4e7fb,Tilal region,13,0.1,164,0.73,5,2.3
+P90565489,Gulf,4,1.5,2401,0.24,1,0.5
+P973fa7e2,Other regions,4,1.2,2971,0.92,11,2.8
+P14589daa,Other regions,9,1.5,1781,0.07,4,0.3
+Pe40001ad,Other regions,4,1.1,1470,0.87,9,3.1
+P0b691009,Gulf,4,1.0,2156,0.01,3,0.8
+P8fa5474d,Gulf,5,2.8,2238,0.93,9,2.1
+Pccfb3d39,Tilal region,15,0.0,321,0.78,1,2.1
+P42c7a2fc,Other regions,4,3.2,1699,0.88,9,2.6
+Pcdf41ca6,Tilal region,11,0.0,217,0.77,3,1.2
+P6b014d81,Asia,2,9.3,6039,0.54,91,4.9
+P09bea763,Other regions,2,2.5,4239,0.99,18,3.3
+P2e38b13c,Other regions,3,1.4,2278,0.59,13,2.9
+P3a89967c,Gulf,6,1.4,2062,0.2,4,0.9
+P2ca44b32,Gulf,3,2.4,2823,0.93,11,3.0
+P9794d8e1,Europe,1,8.5,8296,0.27,112,4.2
+P99fc6347,Tilal region,11,0.3,153,0.87,2,1.1
+P65b4cd81,Other regions,3,2.0,3220,0.08,2,1.0
+Pa9be687f,Other regions,1,6.9,13550,0.27,60,3.0
+Pe7d55edc,Other regions,9,1.3,2457,0.02,8,0.4
+P643bfd83,Asia,7,1.9,2873,0.09,7,1.5
+P2204e06c,Tilal region,4,2.2,1048,0.94,15,2.3
+Pf4f7a3d4,Asia,8,1.0,3235,0.26,4,0.9
+P15a62a6c,Europe,1,11.7,12788,0.48,112,5.0
+Peffff03a,Europe,1,5.8,19440,0.28,27,4.8
+P4654e3c5,Asia,1,7.2,8443,0.24,64,6.2
+P2e485e20,Other regions,1,6.0,11257,0.64,36,5.0
+Pe37a6d6c,Tilal region,12,0.3,225,0.89,1,1.2
+P666993e1,Asia,2,8.8,6158,0.32,39,5.5
+Pf95d6db2,Other regions,5,2.1,2474,0.66,9,2.8
+Pa697bbf1,Tilal region,13,0.3,223,0.62,1,2.4
+Pd36a8b31,Tilal region,10,0.0,258,0.59,0,3.1
+Pa01d11a3,Other regions,12,0.1,254,0.76,0,1.5
+P97211f57,Tilal region,13,0.0,155,0.75,3,1.3
+Pa4305dcc,Europe,1,9.2,6815,0.47,54,4.5
+Pad7d3518,Other regions,3,3.0,3016,0.95,10,3.2
+P1f15501b,Tilal region,15,0.0,307,0.67,0,1.1
+P4dcd87dc,Gulf,4,2.2,3066,0.8,12,2.5
+P1705f207,Tilal region,16,0.2,351,0.52,1,2.0
+Pb02944f2,Tilal region,10,0.2,195,0.59,0,1.1
+P29526221,Tilal region,18,0.3,361,0.71,2,2.2
+Pc7be800d,Tilal region,13,0.2,270,0.62,2,1.4
+P8885634c,Tilal region,13,0.3,227,0.48,0,1.2
+P3a7711f7,Tilal region,13,0.1,102,0.73,2,1.3
+P8a686312,Other regions,1,10.8,5051,0.53,74,4.5
+P4a717f97,Other regions,3,1.5,3428,0.11,2,1.7
+P9d6dba60,Tilal region,14,0.1,189,0.86,0,3.4
+P08852890,Asia,5,1.2,2353,0.11,4,0.6
+P5cf3f9fa,Tilal region,10,0.3,168,0.74,1,1.5
+P325cf469,Europe,1,7.5,12268,0.36,67,5.3
+Paffd1945,Europe,1,7.2,5314,0.23,142,4.3
+P0f630e53,Gulf,5,2.6,2132,0.83,17,2.6
+P470ce2b3,Tilal region,13,0.1,197,0.54,2,1.1
+P903eccc7,Other regions,5,2.2,2361,0.83,9,2.4
+Pa07c17fc,Gulf,3,1.2,3184,0.97,18,3.4
+P1ebb187b,Tilal region,12,0.1,110,0.93,1,2.2
+Pd97c8aca,Tilal region,13,0.5,179,0.93,1,1.5
+P166221c2,Other regions,2,8.0,17020,0.4,42,5.5
+P437b00e3,Tilal region,9,0.1,112,0.59,0,1.3
+P2aeee526,Other regions,2,1.4,2438,0.8,11,2.3
+P472b803c,Gulf,2,2.5,1266,0.9,13,2.3
+P67b16b9d,Asia,7,1.0,1928,0.28,12,0.8
+P32629229,Europe,1,10.4,11829,0.42,36,5.1
+P7ab5e13a,Tilal region,13,0.0,411,0.74,0,1.3
+Pc9525adf,Tilal region,15,0.0,421,0.77,0,1.5
+Pbd45cef6,Tilal region,6,1.0,2838,0.2,5,0.8
+Pe4a1b826,Tilal region,16,0.4,356,0.8,1,1.3
+P55917d1c,Other regions,4,2.2,1975,0.77,11,3.1
+P8bea04c4,Other regions,2,1.5,4434,0.89,14,1.8
+Pa399cafa,Tilal region,14,0.1,233,0.53,3,1.5
+P2d7c31ae,Tilal region,8,0.0,422,0.88,1,2.5
+P8f9b7d13,Other regions,13,0.0,415,0.56,1,2.3
+P2fa003ed,Other regions,6,1.3,3580,0.24,7,1.2
+P3e38ad85,Other regions,1,9.8,12795,0.51,56,6.1
+P73945762,Other regions,4,1.5,2528,0.08,7,0.3
+Pe1e6fc3e,Tilal region,15,0.2,259,0.74,0,2.0
+P97b1ac13,Other regions,3,2.0,1567,0.87,13,3.3
+P8494e513,Tilal region,13,0.1,234,0.75,1,3.2
+P7889d51c,Tilal region,3,2.4,2529,0.52,8,2.3
+Pbf2d8cf4,Tilal region,9,0.2,109,0.63,0,5.3
+Pca28d58b,Tilal region,18,0.3,190,0.54,2,3.2
+Pa6ffce8e,Tilal region,17,0.0,234,0.92,1,1.1
+P3f530cc5,Tilal region,10,0.0,159,0.63,1,3.4
+P00f3e28a,Other regions,3,2.7,882,0.81,15,2.5
+Pc5dbf834,Tilal region,11,0.2,392,0.83,0,1.3
+P7189625e,Tilal region,11,0.2,137,0.86,2,1.3
+Pab4e5289,Other regions,4,1.7,1826,0.88,14,3.8
+P001bee43,Tilal region,14,0.1,198,0.79,2,2.4
+P23bec59e,Other regions,4,2.3,2842,0.91,13,3.0
+P61b38b11,Tilal region,8,0.2,255,0.66,1,2.2
+P5a89b932,Tilal region,11,0.2,244,0.59,0,1.2
+Pffda6877,Europe,1,6.7,9712,0.33,115,5.9
+P5710075a,Tilal region,13,0.0,344,0.81,3,1.1
+P1e95c1b9,Other regions,4,3.6,1751,0.78,17,2.3
+P5d524010,Other regions,2,2.2,1655,0.82,13,3.4
+P6f80fc56,Tilal region,2,1.7,2450,0.75,16,2.5
+P5587d989,Asia,5,1.8,3805,0.19,2,0.8
+P4dcca3a9,Gulf,4,2.8,1676,0.61,8,1.8
+P63affc80,Tilal region,10,0.1,213,0.66,0,2.3
+P1118490d,Gulf,8,1.9,2394,0.01,3,1.0
+P3ec9d636,Gulf,3,2.9,2609,0.93,11,3.9
+P99db5b25,Other regions,3,1.8,1718,0.92,11,2.9
+Pcdb07472,Gulf,1,8.4,4643,0.36,47,5.3
+P4ca54666,Tilal region,11,0.3,214,0.67,0,1.4
+Pc90ca082,Tilal region,13,0.0,149,0.83,1,1.1
+Pcabf64c3,Other regions,1,13.5,10016,0.57,53,2.7
+P7ff69822,Tilal region,9,0.0,477,0.72,1,2.1
+P0b6dccd1,Asia,1,8.7,11619,0.49,129,4.1
+Pdf9effde,Tilal region,12,0.0,217,0.65,0,2.4
+P5fdf6a1e,Tilal region,9,0.3,290,0.74,2,1.1
+Pe409c93d,Other regions,6,1.3,1565,0.93,10,3.5
+P075f530b,Tilal region,14,0.0,254,0.73,0,1.3
+Pefd39f4b,Gulf,3,1.4,1058,0.94,7,2.5
+P81b5dc15,Asia,1,11.7,7275,0.31,44,4.9
+P929ac05d,Other regions,2,2.0,1263,0.93,12,3.2
+Pf339ef84,Other regions,9,0.0,266,0.75,1,2.2
+P869162aa,Asia,4,2.4,1001,0.89,15,2.5
+P681a35a6,Tilal region,14,0.0,204,0.95,2,1.3
+P115d9500,Other regions,5,1.8,1263,0.69,9,2.1
+Pc06ff8b3,Other regions,1,11.3,10199,0.52,93,5.0
+Pd6377336,Other regions,4,2.7,3083,0.73,17,1.0
+Pe64de9b7,Other regions,13,0.0,111,0.73,2,1.2
+P582a1f81,Tilal region,15,0.1,178,0.73,1,2.2
+Pbbbbc8a5,Other regions,3,2.0,1954,0.7,16,2.4
+P22537501,Tilal region,12,0.1,138,0.61,2,1.5
+P930b0dd8,Europe,1,11.4,6804,0.84,73,3.9
+P979e8252,Asia,2,8.8,6817,0.08,60,5.1
+Pde6c9d39,Tilal region,11,0.0,130,0.65,0,2.2
+P3bc510c2,Other regions,3,2.4,1352,0.93,16,3.7
+P892d7959,Europe,1,8.4,7715,0.37,29,4.9
+Pea17e54d,Tilal region,16,0.1,172,0.77,1,1.3
+P895ac605,Asia,6,2.0,2327,0.74,18,2.3
+Pc5d1de02,Other regions,4,2.4,2028,0.68,13,3.1
+P59a4c120,Gulf,3,1.6,1666,0.6,15,2.9
+P6c401312,Tilal region,9,1.3,2291,0.08,1,0.8
+Pdc20a376,Asia,1,9.3,3783,0.33,45,3.9
+P56458792,Gulf,4,2.4,1307,0.86,8,3.0
+P48024357,Tilal region,13,0.1,218,0.88,7,2.0
+P519b4a95,Other regions,3,1.6,1770,0.11,4,0.4
+P36592baa,Tilal region,11,0.1,132,0.9,1,1.2
+Pa750ea14,Other regions,3,2.4,1588,0.77,7,2.9
+P9b3411c9,Tilal region,10,0.0,198,0.51,1,1.2
+P0541c5c6,Other regions,8,1.6,1277,0.3,6,1.7
+P7e90a983,Tilal region,6,1.0,1993,0.36,10,0.9
+P2b78504b,Tilal region,12,0.1,161,0.62,0,1.1
+P4dba1b4b,Asia,5,1.2,2735,0.06,6,1.2
+Pf80f8832,Europe,1,5.4,9666,0.44,21,6.7
+P97530529,Tilal region,14,0.3,457,0.7,1,1.5
+P62729c67,Other regions,12,0.1,230,0.8,2,1.1
+P69be422d,Tilal region,7,1.0,2012,0.11,3,0.7
+P00a0bce3,Tilal region,11,0.2,137,0.84,1,2.1
+Pb2cb3e1a,Tilal region,12,0.2,255,0.87,1,2.3
+Pfdb0d804,Other regions,8,0.2,187,0.62,0,1.2
+P0efb0b23,Other regions,4,2.3,1336,0.98,10,2.4
+Pa501ca9a,Tilal region,13,0.0,214,0.89,0,1.3
+P06038129,Gulf,8,1.1,4898,0.14,7,0.3
+Pf9181587,Tilal region,11,0.1,125,0.42,2,1.2
+Pfb6dad0c,Tilal region,15,0.3,215,0.95,1,3.0
+Pfbecdb79,Asia,1,8.5,6575,0.34,95,4.4
+P938b720c,Tilal region,16,0.0,156,0.94,0,1.4
+P56708594,Tilal region,14,0.3,194,0.89,0,1.4
+Pb1200318,Europe,1,12.3,6203,0.15,31,3.1
+P02357679,Tilal region,12,0.2,189,0.82,2,1.5
+Pf7123c02,Other regions,10,1.0,2227,0.38,5,0.8
+P5f39b13f,Europe,1,11.1,14022,0.27,47,5.0
+P3a060eea,Other regions,4,1.9,1986,0.75,12,3.1
+P2499887c,Other regions,2,3.0,1933,0.77,19,3.1
+P133f0964,Other regions,14,0.3,376,0.64,2,2.5
+Pa3b0cfab,Other regions,3,2.9,1500,0.9,12,3.2
+P8f946b1d,Tilal region,9,0.0,196,0.87,0,1.2
+Pa11dd332,Tilal region,13,0.1,220,0.62,1,1.2
+P20242d6d,Tilal region,12,0.0,271,0.66,0,1.1
+P89dc6d8f,Tilal region,3,1.6,1922,0.88,10,2.9
+Pe6f05d9d,Tilal region,9,0.1,123,0.64,1,1.4
+Pf6a5afd6,Gulf,4,1.6,2525,0.96,15,3.4
+P3f8b13d5,Asia,1,11.8,11568,0.6,47,5.1
+P8cf50990,Europe,1,8.9,11093,0.49,63,4.5
+P77954cc7,Tilal region,15,0.0,247,0.88,0,2.3
+P871e303f,Tilal region,11,0.0,243,0.61,1,1.2
+Pc405382d,Tilal region,4,2.3,2421,0.04,2,0.4
+P1bd0aca1,Other regions,15,0.1,208,0.39,1,2.3
+P310029be,Other regions,1,5.0,22917,0.34,117,3.7
+Pfeca9a5b,Other regions,3,2.2,1658,0.86,9,3.2
+P4054320f,Other regions,6,1.7,3881,0.21,4,1.7
+P86d28862,Other regions,2,1.8,830,0.87,11,2.8
+P1ccbfa20,Europe,1,5.1,5133,0.14,51,5.0
+Pe068816a,Other regions,4,3.1,1787,0.72,10,3.2
+P6b1741b3,Other regions,15,0.2,238,0.85,1,3.4
+P1da7866e,Other regions,11,1.1,1699,0.15,5,0.8
+P345d3135,Europe,1,11.2,22313,0.43,60,3.7
+Pef65f1c9,Other regions,20,0.2,141,0.6,1,1.4
+P9ee8599f,Tilal region,4,2.1,4087,0.27,5,1.5
+P93c03311,Other regions,4,2.0,1503,0.82,13,3.0
+P777840e9,Asia,5,2.2,6710,0.09,8,1.3
+P970365ec,Other regions,13,0.1,174,0.71,1,2.3
+Pa8b4cc91,Tilal region,13,0.2,206,0.77,0,1.4
+P5f34f90a,Other regions,3,2.2,1302,0.95,15,2.6
+P2e10c214,Asia,1,10.8,10215,0.29,63,5.6
+Pc276b163,Other regions,2,2.1,1952,0.54,18,2.1
+P68ce6414,Tilal region,17,0.2,188,0.66,1,2.5
+P020b762e,Tilal region,12,0.0,249,0.82,1,1.2
+Pc7c4f091,Tilal region,13,0.1,185,0.86,0,1.0
+P11103eb1,Tilal region,10,1.7,3703,0.12,2,0.5
+Pe6a74941,Gulf,2,2.3,1491,0.78,6,2.0
+P13b92929,Other regions,5,1.2,2332,0.17,7,1.6
+Pdad87f00,Other regions,1,6.3,7492,0.29,32,5.2
+P1b5d73ec,Other regions,5,3.0,2813,0.79,14,3.1
+P1e03d988,Other regions,6,1.0,2712,0.12,3,1.2
+Pa7475679,Other regions,7,0.1,308,0.81,0,2.4
+P360ec4f8,Tilal region,10,0.0,362,0.78,1,1.4
+P0b5d8de9,Tilal region,12,0.4,363,0.95,1,1.5
+Pa9044ec6,Tilal region,6,1.0,2018,0.27,6,0.4
+P877b9769,Europe,7,1.0,4712,0.18,2,0.0
+P18cdf2ee,Tilal region,13,0.0,242,0.58,1,1.3
+P0c24ae09,Gulf,2,2.5,1976,0.9,13,2.1
+Pd18dc03f,Gulf,4,2.7,1662,0.66,14,2.7
+P28ba4209,Europe,1,15.3,5983,0.54,61,4.4
+Pd1a080ae,Tilal region,3,1.6,1807,0.13,8,0.7
+P36c74eff,Other regions,1,10.9,9227,0.51,31,6.2
+Pebc54489,Tilal region,12,0.3,143,0.81,1,2.2
+P21009da2,Gulf,4,2.3,2155,0.76,7,2.5
+P137a72c3,Tilal region,10,0.1,523,0.8,1,1.4
+P27d7c9f1,Other regions,5,1.3,2943,0.97,12,2.3
+Pbdbdaa63,Gulf,3,3.2,2153,0.76,11,3.5
+P9bfc2ffb,Tilal region,12,0.0,271,0.76,1,1.1
+P35dc31e6,Tilal region,10,0.0,316,0.78,0,1.3
+Ped2b72dc,Tilal region,12,0.0,184,0.48,0,2.1
+P3eb4a3fa,Other regions,4,2.6,1440,0.67,10,2.3
+P822e93bc,Tilal region,16,0.2,303,0.53,0,2.2
+Pd4f1c998,Tilal region,10,0.0,227,0.56,2,1.1
+P139dad5d,Gulf,6,1.1,3324,0.13,3,1.0
+P28e18c78,Other regions,7,1.4,2456,0.25,5,0.1
+Pa22596e6,Other regions,12,0.0,155,0.9,1,1.4
+Pa5bf063f,Asia,2,8.9,14027,0.29,28,5.6
+P406bcb06,Tilal region,12,0.0,265,0.86,2,1.1
+P3a6b0ae2,Asia,5,1.8,3897,0.12,3,1.2
+P40e80228,Gulf,4,1.7,3191,0.93,12,1.7
+P13b3b8c6,Asia,1,14.4,8367,0.1,123,2.8
+Pcd19420c,Tilal region,12,0.0,155,0.82,1,1.0
+Pa65ba410,Other regions,1,7.2,7597,0.37,56,5.2
+Pd460369d,Europe,1,8.9,10952,0.48,33,3.8
+Peef06ed1,Tilal region,8,0.2,245,0.4,1,1.0
+Pacd6160d,Other regions,3,2.4,3951,0.89,17,3.4
+Pbcb5427f,Tilal region,2,2.6,1571,0.9,20,2.3
+P7707bf78,Europe,1,10.2,3965,0.16,164,5.9
+P92738848,Tilal region,16,0.0,167,0.71,0,2.2
+Paedc1baa,Tilal region,19,0.3,215,0.57,3,1.3
+P31e120f8,Europe,1,6.5,8375,0.3,146,6.5
+Pde9cc152,Tilal region,9,0.0,180,0.7,0,2.2
+Pa774791c,Other regions,5,1.6,1692,0.32,7,0.4
+Pf2877260,Gulf,5,1.3,999,0.42,3,1.2
+P5eceffea,Other regions,5,1.0,2165,0.37,9,1.4
+Pf1b14dec,Other regions,4,1.7,2521,0.07,3,0.8
+P580daeea,Other regions,5,2.7,758,0.81,10,1.1
+P11eff3f8,Other regions,2,7.2,10053,0.5,42,4.1
+P6dd4a00b,Tilal region,13,0.3,329,0.89,0,1.2
+P191f8b08,Asia,1,7.3,6232,0.48,44,4.3
+P403eca6c,Tilal region,3,3.1,1827,0.79,5,2.3
+Pe11563eb,Gulf,5,1.6,2564,0.23,6,0.5
+P0ae32cfa,Asia,6,1.6,5681,0.25,6,1.2
+Pf287e95e,Asia,1,13.1,14316,0.75,43,3.6
+P647c5801,Other regions,3,1.9,1974,0.85,15,1.9
+P1dd32ba1,Tilal region,11,0.0,189,0.85,1,1.5
+Pa235ff8a,Tilal region,16,0.0,200,0.82,3,1.3
+P5bedd526,Europe,1,5.0,5932,0.35,30,4.7
+Pccedd7a5,Tilal region,14,0.2,204,0.9,1,1.4
+P1ead04b4,Gulf,7,1.0,3268,0.06,4,1.0
+P9e9697e3,Tilal region,9,0.1,260,0.74,0,1.2
+P9d29e5e8,Tilal region,10,0.0,272,0.65,1,1.0
+P89554bc5,Other regions,4,2.8,1108,0.9,14,3.0
+P85300e58,Gulf,4,1.7,1956,0.78,8,2.7
+Pe98eb90b,Tilal region,13,0.0,371,0.83,2,2.3
+P05a608a3,Europe,1,5.7,8434,0.47,35,6.1
+Pee31e665,Gulf,3,2.1,1667,0.68,11,3.7
+P3159e97b,Tilal region,10,0.0,190,0.82,1,1.3
+P6ea62f10,Tilal region,13,0.1,103,0.83,0,1.3
+P8244ef00,Tilal region,15,0.0,184,0.82,1,1.2
+Pd1140ad7,Other regions,1,13.6,11999,0.64,33,4.1
+P2dbadd19,Tilal region,13,0.2,196,0.95,5,3.1
+P902542c1,Other regions,2,2.4,984,0.72,8,2.6
+P6702c1b1,Europe,1,9.2,11481,0.54,54,6.3
+P6b54cad0,Other regions,7,1.8,3625,0.08,7,0.3
+Pb60dfc9b,Tilal region,15,0.2,259,0.92,1,1.2
+P69f0c097,Asia,8,2.3,2947,0.08,2,1.0
+Pe9e64a27,Other regions,9,1.7,3050,0.34,1,1.1
+P2cd91bd4,Europe,9,1.4,2845,0.12,2,0.2
+Pfdb0ed63,Other regions,6,2.9,1543,0.6,14,2.7
+Pedda3488,Asia,2,2.2,2518,0.83,8,3.7
+Pfbc89d88,Gulf,3,2.3,1933,0.95,7,2.9
+Pa89bd579,Tilal region,17,0.1,226,0.4,1,1.0
+P7cf22abf,Tilal region,6,0.0,231,0.69,0,2.3
+P1bf9d01b,Other regions,4,2.6,3423,0.96,13,3.6
+P8c0aaf45,Tilal region,14,0.0,214,0.8,1,2.2
+Pf250d876,Tilal region,12,0.0,155,0.65,2,2.4
+Pa0d21a05,Other regions,3,2.7,1423,0.95,12,2.1
+P33317a22,Other regions,2,8.4,8314,0.39,27,5.8
+P57085765,Europe,1,12.1,9251,0.05,41,4.6
+P2d26e797,Europe,1,5.8,6566,0.5,32,4.6
+Pb3092a15,Tilal region,16,0.2,241,0.64,1,2.1
+P960df921,Europe,1,8.8,20401,0.28,69,5.1
+P7988d288,Tilal region,11,0.0,110,0.83,1,1.2
+P141d9be0,Tilal region,12,0.4,313,0.67,1,1.1
+Pb60a969b,Other regions,3,2.8,2555,0.87,19,1.2
+P43b28dff,Gulf,2,2.7,2512,0.99,11,3.4
+P307a86f3,Europe,1,8.6,7561,0.21,39,4.2
+P47322a54,Other regions,1,12.0,9627,0.67,23,4.8
+P2269963c,Asia,1,11.7,17514,0.3,114,5.1
+P83b0512d,Other regions,3,2.1,3958,0.72,5,2.1
+P2deb9fd5,Other regions,3,2.3,1036,0.7,6,3.0
+Pd18132ed,Other regions,5,1.9,934,0.89,18,2.1
+Pf249b614,Gulf,2,2.7,872,0.83,12,3.5
+Pa1713559,Asia,1,9.7,7582,0.29,41,4.3
+Pc9b41cae,Other regions,3,2.7,2018,0.9,13,2.7
+Pddb10ff7,Tilal region,13,0.0,322,0.93,2,1.3
+P0fa92851,Other regions,6,2.5,2370,0.94,13,2.8
+P8b4a6fe2,Tilal region,13,0.0,388,0.81,0,1.4
+P49224c80,Other regions,4,1.0,1035,0.93,8,3.4
+P338e0048,Other regions,9,1.5,1491,0.18,7,1.1
+Paaa7b9b6,Other regions,16,0.5,136,0.54,3,1.1
+Peafddbf3,Other regions,3,3.1,1276,0.69,17,3.6
+Pdaa0f13e,Other regions,7,1.0,2576,0.03,3,0.3
+P8809cb25,Tilal region,8,0.1,212,0.48,0,1.5
+Pb06baa12,Other regions,1,7.3,5244,0.54,106,5.6
+Pfeea47e9,Other regions,3,2.5,1784,0.83,7,1.7
+P07c401e3,Tilal region,8,0.1,436,0.58,1,1.3
+P9524b17b,Europe,1,14.3,7686,0.26,103,5.0
+Pbedafe26,Other regions,4,1.8,1070,0.9,13,1.5
+P550bb289,Tilal region,15,0.3,315,0.64,2,1.1
+P40a162aa,Tilal region,13,0.1,229,0.75,1,1.1
+Pdfe9faa4,Other regions,7,1.2,2260,0.05,8,0.9
+P2d5a5352,Gulf,2,2.0,3057,0.74,14,2.6
+Pb51935c6,Tilal region,9,0.0,249,0.78,3,2.2
+P8178b6b8,Gulf,7,1.0,2634,0.05,6,0.2
+P70b30788,Other regions,2,1.4,1914,0.46,13,1.6
+Pc6520726,Gulf,3,2.2,1138,0.94,9,2.6
+P646ea65d,Other regions,5,1.6,1749,0.4,4,1.0
+Pe8e07c20,Asia,6,2.0,3869,0.18,8,0.0
+Pfa443dd9,Other regions,1,9.3,5437,0.22,127,4.7
+P6bab2cd5,Other regions,5,2.0,2700,0.77,9,3.6
+P822c82bc,Other regions,4,2.2,1094,0.98,17,2.6
+P6d1ac988,Europe,1,8.5,10427,0.75,67,4.1
+P2edcbe6f,Other regions,1,11.1,10350,0.38,78,2.3
+P260d4f22,Asia,1,9.4,7459,0.48,86,6.1
+P3b8c095d,Other regions,2,2.7,2656,0.94,12,2.4
+P4a51f57f,Europe,1,13.8,8198,0.38,33,2.1
+P247f3447,Tilal region,11,0.0,132,0.94,1,1.1
+P6a18e2a5,Asia,3,1.0,2109,0.06,5,0.2
+P7bbf6ef3,Tilal region,10,0.0,284,0.87,1,3.2
+P7bc6fead,Asia,1,8.3,11738,0.43,202,3.2
+Pe19cb50f,Tilal region,11,0.4,202,0.87,1,1.2
+Pa40e82c1,Other regions,6,1.2,2554,0.07,5,0.4
+Pa8e31b3d,Europe,2,5.0,17763,0.35,144,5.6
+P847a571a,Tilal region,10,0.2,122,0.82,1,1.4
+Pf25f5f31,Other regions,2,1.3,2688,0.7,14,2.4
+P7f4a86a1,Europe,2,7.5,5053,0.43,80,5.7
+Pdd951c85,Asia,8,1.0,5073,0.19,6,0.9
+P07bea50e,Tilal region,14,0.2,255,0.81,3,3.2
+P7ffc7be2,Gulf,2,3.3,1311,0.66,11,3.1
+P624e19c6,Other regions,3,2.6,2068,0.81,16,2.2
+P0d802cd6,Tilal region,13,0.0,259,0.86,0,1.2
+P353f97cf,Tilal region,12,0.2,211,0.9,2,2.4
+P6fa74a0a,Tilal region,10,0.1,201,0.76,2,2.3
+Pe9702735,Asia,2,9.1,12621,0.1,20,5.5
+P0b7d1dc0,Other regions,5,2.3,1431,0.91,16,2.2
+Pbc07d85b,Other regions,10,0.2,336,0.59,1,1.3
+Pd4d94a03,Tilal region,4,1.9,1508,0.83,14,1.7
+Pb8ef5cf2,Other regions,3,1.7,2840,0.92,10,2.0
+P45d2bb1d,Other regions,3,2.3,3425,0.95,11,1.4
+Pebd2f9f6,Other regions,5,1.7,2501,0.88,13,2.6
+P2bb3ce32,Other regions,2,7.5,9021,0.7,129,4.4
+P58bff1d8,Gulf,5,1.8,1390,0.85,16,2.1
+Pbdcc3e8f,Other regions,10,0.0,277,0.71,1,2.5
+Pb2f02288,Other regions,12,0.0,189,0.64,1,3.0
+Pa303f244,Tilal region,15,0.0,180,0.8,1,2.3
+Pc755391e,Other regions,4,2.3,1586,0.85,9,2.4
+P8dd396e1,Europe,2,5.0,6265,0.43,53,4.8
+P1e19b64e,Tilal region,12,0.1,152,0.69,2,1.3
+P468ecd15,Tilal region,13,0.2,266,0.92,1,1.2
+P3aaa706b,Asia,1,9.2,11719,0.46,149,5.8
+Pbcdded9f,Tilal region,11,0.0,251,0.76,1,1.2
+P2ad73354,Other regions,2,2.0,2223,0.85,15,3.0
+Pb156bae3,Tilal region,12,0.1,286,0.71,1,2.2
+Pda193c96,Gulf,3,1.7,2479,0.95,12,2.7
+Pec541914,Other regions,3,1.9,2793,0.96,12,3.3
+Pba77ca05,Tilal region,4,1.4,1929,0.29,10,0.4
+Pec41389f,Other regions,3,2.9,1141,0.9,9,2.4
+P1cd326e6,Other regions,1,8.9,7402,0.47,39,5.0
+Pb2172761,Gulf,3,1.4,2062,0.89,6,2.8
+P07e9850f,Other regions,4,3.1,2172,0.88,9,3.2
+Pfea4688f,Other regions,2,2.4,1334,0.91,13,4.2
+P20bfe32c,Tilal region,7,1.0,2840,0.05,3,0.6
+P787fec30,Tilal region,16,0.0,268,0.73,1,1.2
+P716a309a,Gulf,3,1.7,2095,0.03,6,1.1
+P005a31da,Tilal region,4,2.3,1763,0.73,15,1.3
+P61562519,Gulf,3,1.9,1990,0.89,12,2.8
+P89356168,Asia,10,2.0,4056,0.3,8,1.2
+Pd9e1463a,Other regions,4,2.0,1722,0.92,11,2.0
+P890cf3d5,Other regions,2,2.2,1439,0.84,15,3.0
+Pd45ad8ca,Tilal region,12,0.3,193,0.76,1,1.1
+P52befac5,Other regions,12,0.0,134,0.75,0,2.1
+Pb30104ae,Other regions,1,9.8,5044,0.19,145,4.3
+Pb14edfd3,Other regions,4,1.2,3797,0.66,10,2.9
+P3b2387ef,Tilal region,12,0.0,199,0.76,0,1.3
+P7ed80daf,Gulf,3,2.2,1668,0.78,5,2.9
+Pb542834b,Other regions,9,0.0,227,0.7,1,1.4
+Pa0db5aaa,Other regions,3,2.1,1663,0.89,12,2.5
+P1e4f190e,Other regions,3,1.8,1540,0.93,14,1.0
+P902a708b,Tilal region,10,0.1,172,0.78,0,1.4
+Pc76db190,Other regions,14,0.3,291,0.76,0,1.2
+P47cc97d6,Asia,4,1.8,4133,0.25,6,0.7
+P3f3bd870,Tilal region,16,0.2,225,0.62,0,1.4
+Pfe8d10c2,Other regions,3,2.4,3026,0.65,13,2.1
+Pca79faf1,Other regions,1,10.9,6358,0.49,71,4.2
+P5d06f4d4,Other regions,6,1.6,1115,0.33,2,0.8
+P7725db90,Tilal region,16,0.1,174,0.74,3,1.3
+P03fe4c02,Gulf,5,1.4,3372,0.03,8,0.6
+P7a47b28f,Tilal region,12,0.0,441,0.75,1,1.2
+P12c70b9c,Other regions,10,2.6,1987,0.11,7,1.0
+Pc8dac761,Other regions,3,1.3,1508,0.06,1,1.5
+Pc845ab89,Europe,1,5.0,4064,0.46,63,6.2
+P3e54051e,Other regions,4,1.7,1376,0.97,12,3.3
+Pe50e4b0f,Tilal region,17,0.2,132,0.93,0,1.3
+P849cdb55,Gulf,2,3.1,1917,0.85,13,2.4
+P41f68008,Gulf,4,2.3,1260,0.88,11,3.8
+P29beb763,Tilal region,12,0.2,301,0.9,0,1.4
+P564c3cd1,Tilal region,9,0.2,240,0.73,1,1.1
+Pf87b64a5,Gulf,3,3.2,2815,0.89,9,3.4
+P97b489e3,Other regions,3,1.0,3188,0.83,16,3.0
+P95654765,Tilal region,10,0.0,164,0.75,1,2.2
+P0526ada8,Other regions,5,2.4,1714,0.82,14,1.8
+Pe3b74515,Tilal region,8,0.2,204,0.71,1,1.1
+P0d5cc8c0,Other regions,11,0.1,151,0.56,1,1.4
+P726e3340,Europe,2,9.7,14911,0.27,92,5.3
+Pc209b06e,Gulf,4,2.1,1409,0.81,13,1.8
+Pb1be7e24,Other regions,5,2.6,1384,0.84,14,3.3
+Pf7ff049f,Other regions,2,1.8,2277,0.93,11,2.7
+P2df6058b,Tilal region,9,0.1,146,0.57,0,2.2
+P49a1bc01,Other regions,3,2.4,1265,0.72,10,3.1
+Pd38e238f,Other regions,3,1.9,2083,0.53,8,2.7
+P2047b8cf,Asia,12,1.3,4181,0.3,4,1.7
+P99d50125,Other regions,11,0.1,273,0.54,1,2.4
+P83239ff0,Asia,7,1.0,2198,0.2,3,1.1
+P33939ba7,Europe,1,8.1,10426,0.46,83,5.3
+P4a5863ea,Gulf,3,1.7,996,0.64,16,2.4
+P800eee10,Tilal region,12,0.1,221,0.86,1,1.0
+Pdd2252f1,Tilal region,10,0.0,215,0.81,2,2.0
+Pa19d1dd5,Other regions,2,2.8,1930,0.54,12,2.1
+P358a596e,Asia,1,10.1,12640,0.59,53,3.3
+Pe1b523b1,Tilal region,10,0.1,239,0.75,1,2.1
+Pc4152dbe,Other regions,5,1.4,3026,0.02,9,0.8
+Pe9434632,Other regions,3,2.1,1518,0.79,10,2.5
+Pa8aa41c9,Other regions,5,2.4,1107,0.58,6,2.9
+Pae3e6092,Tilal region,14,0.1,250,0.59,1,1.3
+P48bc4449,Other regions,8,0.2,276,0.74,0,1.2
+Pac8a2c17,Other regions,1,12.2,6167,0.61,53,4.5
+P88553a3d,Asia,1,10.8,11346,0.29,72,4.6
+P00ee6224,Gulf,2,2.0,2555,0.89,16,3.0
+P921e4d62,Gulf,3,2.1,1998,0.64,20,1.6
+Pbdf5514f,Asia,5,1.9,4133,0.17,0,0.0
+P569fdd04,Other regions,7,2.9,1690,0.87,15,2.7
+P088da199,Other regions,3,1.8,1792,0.85,14,2.4
+P6215e9b9,Other regions,18,0.2,400,0.78,0,2.5
+P5c800657,Europe,1,9.1,12880,0.38,82,4.1
+P98ea9edc,Gulf,3,2.4,1512,0.72,15,1.5
+Pbc3b06d9,Tilal region,10,0.0,297,0.77,2,1.0
+P89cb0a9d,Europe,1,8.3,9998,0.23,205,3.4
+P182a656b,Other regions,4,2.0,2137,0.96,9,2.3
+Pf45165bd,Other regions,4,1.5,2058,0.22,7,0.2
+Pdb5174f4,Tilal region,13,0.4,405,0.75,3,2.3
+P6d22cbc8,Tilal region,15,0.0,215,0.74,2,1.0
+P038ba6e0,Other regions,3,2.0,831,0.96,12,3.6
+Pf8822c76,Tilal region,9,0.2,195,0.46,1,2.4
+Pb669f7a7,Other regions,3,1.8,1441,0.05,1,1.2
+P82b18ca5,Tilal region,11,0.0,195,0.7,0,3.3
+P56cdefa3,Tilal region,12,0.2,176,0.67,1,2.2
+P20dc9a6e,Europe,1,5.0,14946,0.39,81,5.6
+Pbae5a920,Gulf,5,2.3,2579,0.87,14,3.0
+P17b68ca2,Tilal region,8,0.1,262,0.93,1,1.2
+P34b7dafb,Other regions,10,0.2,572,0.64,1,1.5
+P357948af,Tilal region,11,0.4,264,0.8,1,2.4
+P4af493b4,Other regions,4,2.4,1802,0.9,11,2.5
+Pe5bb28b2,Other regions,5,1.8,3028,0.08,3,0.5
+Pa99b19a6,Tilal region,12,0.2,205,0.73,4,2.4
+P8d2ce072,Gulf,3,2.4,1303,0.64,13,3.1
+Pc52820e8,Tilal region,17,0.1,176,0.65,1,1.4
+Pcb4221af,Tilal region,16,0.0,318,0.44,2,1.1
+P00d83c73,Europe,1,8.1,8838,0.09,64,4.1
+P92f43193,Tilal region,10,0.1,176,0.74,1,1.5
+P811d745a,Tilal region,3,1.3,2586,0.39,2,0.0
+P710eae3e,Other regions,4,3.1,1285,0.96,12,2.5
+Pdd461185,Other regions,2,2.5,2398,0.96,9,3.2
+Paa0217b7,Tilal region,11,0.2,378,0.77,1,1.1
+Paacd872c,Other regions,14,0.1,339,0.79,1,2.0
+P501ec798,Gulf,3,2.2,1238,0.94,10,3.1
+P524c2783,Asia,1,11.1,8621,0.02,29,5.2
+Pc63acea7,Other regions,8,1.3,2696,0.03,4,1.4
+P89afacb2,Asia,1,9.0,13930,0.37,71,7.2
+P9c5fffd2,Tilal region,11,0.0,107,0.89,1,3.3
+Pa4262366,Tilal region,9,0.1,204,0.83,1,1.2
+Pf3882fbb,Other regions,4,1.5,1823,0.12,11,1.0
+P8bfb5fe3,Other regions,3,2.2,2278,0.96,13,2.9
+P1c03840b,Asia,2,7.9,9190,0.2,82,5.8
+P17ed5539,Other regions,4,2.7,783,0.89,11,2.0
+P8a448be7,Asia,7,1.6,4119,0.04,4,0.6
+P9a092e9a,Europe,4,1.0,2688,0.31,5,1.1
+P7fbe4ae8,Tilal region,11,0.1,159,0.86,0,2.3
+P480c1ea0,Europe,1,14.4,8013,0.29,44,3.8
+Pee10d9ff,Tilal region,12,0.0,279,0.83,1,1.0
+Pb78c47ef,Other regions,5,2.5,1706,0.89,8,2.7
+P49a35130,Tilal region,3,2.3,2526,0.91,13,2.7
+P8b71d59b,Europe,2,5.0,15068,0.42,83,5.0
+P25a0168e,Asia,3,1.7,4578,0.15,2,1.4
+P8c76096e,Tilal region,9,0.4,167,0.9,1,1.3
+P16b97fcf,Asia,1,9.8,7939,0.21,84,6.5
+P172906ed,Tilal region,11,0.2,295,0.67,1,3.3
+P04bacaae,Tilal region,10,0.1,264,0.71,2,2.2
+P1f289a44,Tilal region,11,0.1,388,0.87,0,1.1
+Pf9613a81,Gulf,1,5.0,10867,0.21,160,4.0
+P9ae306e1,Asia,7,1.9,4078,0.49,1,0.9
+P79a8be7a,Tilal region,11,0.0,379,0.61,1,1.0
+Pa11ec6bd,Asia,2,10.4,7089,0.33,35,5.0
+P731d5d0b,Tilal region,4,2.5,2314,0.98,15,2.9
+P7b00dc25,Europe,1,7.9,3438,0.18,121,5.0
+P292fdab3,Other regions,2,7.5,12968,0.34,56,5.5
+Ped804667,Tilal region,11,0.0,159,0.71,2,1.2
+Pb8ccb93e,Tilal region,8,0.1,274,0.8,0,1.2
+Pe6ae1167,Gulf,2,5.0,10525,0.48,140,3.7
+Pe7869689,Other regions,11,0.1,171,0.88,2,2.1
+Pfb093ff7,Other regions,5,2.2,2721,0.74,7,2.9
+Pebb59c8f,Tilal region,13,0.1,223,0.62,2,1.1
+Pca02ab8e,Tilal region,10,0.2,143,0.68,1,2.1
+P7388b912,Other regions,2,2.1,1114,0.73,10,1.9
+P35ff4422,Tilal region,4,1.2,3453,0.15,7,1.5
+P0fe2e7e1,Other regions,10,0.2,304,0.81,0,2.2
+P6c5490c3,Europe,1,9.2,14214,0.25,127,6.0
+P562b1a5a,Tilal region,14,0.1,308,0.73,0,1.4
+P5f38a5b9,Other regions,2,1.6,2257,0.87,12,2.2
+Pa0ae97ed,Other regions,6,1.8,2768,0.91,10,3.1
+Pc15759ee,Europe,1,8.4,5675,0.67,33,4.8
+Pef45cd81,Other regions,2,1.5,2307,0.9,11,2.1
+Pb3f2ac85,Gulf,6,1.5,3169,0.59,15,2.4
+Pbe615ca5,Other regions,5,3.3,3281,0.82,15,2.8
+Pba420831,Other regions,3,1.8,4839,0.15,5,0.3
+Pac436181,Tilal region,14,0.2,306,0.92,3,1.2
+P82bc7075,Other regions,11,0.2,424,0.95,2,1.2
+P45ae57de,Other regions,4,1.3,1586,0.93,11,2.5
+P861269bb,Tilal region,7,1.4,1356,0.12,4,1.6
+Pf0c5bd09,Other regions,2,3.2,3501,0.91,11,1.5
+P3f050c7c,Tilal region,13,0.1,225,0.82,1,2.1
+P8b137d37,Tilal region,18,0.3,209,0.9,1,1.5
+P62559f21,Asia,1,12.0,9566,0.35,31,5.6
+P5a0d6927,Other regions,8,1.4,1255,0.22,3,0.6
+P6f106dbb,Tilal region,13,0.3,143,0.95,0,2.3
+P8d4514ef,Other regions,10,0.1,251,0.6,2,1.1
+P52236b27,Tilal region,11,0.0,327,0.67,2,1.2
+P40571770,Other regions,1,10.5,7821,0.64,54,4.1
+P2e33d286,Tilal region,7,0.0,299,0.88,0,1.1
+P0883d047,Tilal region,11,0.0,410,0.82,1,1.4
+Pa475d295,Tilal region,9,0.6,170,0.8,2,1.4
+Pea3bfbc8,Other regions,3,2.5,2897,0.86,11,1.8
+P8edb636f,Gulf,1,5.6,22535,0.47,39,5.2
+P64710bae,Tilal region,13,0.1,187,0.76,1,1.5
+P059eacbd,Other regions,3,2.5,1546,0.88,14,2.6
+P08d61df1,Tilal region,10,0.2,314,0.46,2,1.0
+Pa227294e,Other regions,9,0.0,376,0.63,1,1.3
+Pe499340b,Europe,2,11.5,10555,0.51,82,6.3
+P4d3c9e1a,Other regions,6,2.9,1438,0.75,10,2.7
+P4e62b21c,Other regions,4,1.0,4094,0.29,6,0.4
+Paa42d106,Tilal region,12,0.0,205,0.65,1,3.4
+P9d53f806,Tilal region,10,0.0,256,0.7,3,1.0
+P52f0359e,Tilal region,11,0.0,206,0.6,0,3.2
+P71d24936,Europe,2,12.4,7662,0.34,98,5.1
+P510a35e8,Tilal region,12,0.0,171,0.73,1,1.0
+Pcc1922c9,Tilal region,17,0.0,272,0.76,0,1.1
+P079749ed,Tilal region,16,0.0,138,0.83,1,1.4
+Pfea6e33d,Other regions,8,2.6,3689,0.22,3,0.3
+Pe0e7bd19,Tilal region,11,0.3,191,0.43,1,1.4
+P06502f09,Other regions,9,1.9,3813,0.09,6,0.8
+P67adfc1f,Europe,1,10.5,6340,0.54,43,5.7
+P9247622a,Tilal region,7,0.0,305,0.88,0,1.1
+P41d64054,Tilal region,15,0.0,104,0.73,2,2.3
+P97e54026,Tilal region,11,0.1,524,0.81,0,1.1
+Pc05da523,Other regions,6,1.5,4316,0.08,4,1.2
+Pd4ee82c2,Other regions,2,7.2,7008,0.28,75,5.3
+P0a9659c4,Other regions,3,2.2,1299,0.83,9,2.4
+Pc012e77e,Tilal region,13,0.0,281,0.82,1,1.4
+Pc9019264,Tilal region,15,0.2,372,0.6,1,2.3
+Pfb21d338,Other regions,4,2.5,1579,0.76,11,2.6
+Pa4bcf86e,Tilal region,15,0.1,298,0.8,1,1.1
+P0eda952b,Other regions,1,9.3,6405,0.32,30,7.1
+P94e4d1b0,Other regions,3,2.4,3085,0.8,7,2.6
+P91961dcb,Tilal region,6,1.3,2031,0.37,9,0.2
+Pd6d03e64,Tilal region,9,0.0,329,0.75,1,1.2
+P1a83c68e,Tilal region,13,0.0,183,0.86,1,1.2
+Pf9eca641,Gulf,7,2.9,3996,0.91,10,1.4
+Pe4ef0a8a,Gulf,3,2.0,1659,0.91,8,2.7
+P5ace375a,Other regions,1,5.0,5957,0.39,42,3.9
+Pce1d345d,Europe,1,10.1,8122,0.29,23,4.0
+P551cb851,Tilal region,13,0.3,243,0.5,1,1.1
+P7f5ba686,Other regions,1,7.7,14516,0.34,81,5.2
+P993a2381,Asia,4,3.0,1598,0.95,17,2.3
+P80fdebcc,Other regions,14,0.3,283,0.61,0,3.1
+Pd2f2dead,Tilal region,10,0.4,268,0.8,2,1.2
+P8e782300,Other regions,13,0.0,266,0.88,0,2.4
+P1ca11733,Other regions,13,0.0,232,0.93,4,2.2
+P21b894f9,Tilal region,14,0.2,226,0.87,0,1.2
+Pbdf4814d,Gulf,2,2.4,1868,0.58,14,2.6
+P34763da5,Other regions,4,2.4,1531,0.95,11,2.7
+P09adb13f,Gulf,3,3.0,1573,0.85,11,3.2
+Pd5b92651,Gulf,4,1.9,1986,0.95,17,2.5
+Pa81a6e63,Other regions,4,2.9,2025,0.98,16,3.3
+P0ac95c40,Tilal region,11,0.1,141,0.63,2,2.3
+P894c73fb,Other regions,1,11.2,17364,0.24,108,5.0
+Pa5905692,Other regions,4,2.7,2426,0.58,11,3.4
+Pc1478cfb,Tilal region,11,0.3,296,0.77,0,1.1
+Pba592b0f,Tilal region,5,3.3,1440,0.69,17,1.0
+P2c2cec85,Europe,1,5.3,13816,0.18,83,4.3
+P09cd7ccc,Asia,1,5.5,13346,0.15,61,5.9
+P0adf0215,Other regions,5,1.1,1727,0.97,11,1.7
+P80831bfa,Tilal region,16,0.2,230,0.75,2,2.2
+P3b8d6f19,Other regions,1,14.9,11969,0.54,44,6.2
+P567f6f61,Tilal region,9,0.2,216,0.81,0,1.1
+P19c59493,Tilal region,9,0.1,222,0.73,1,1.2
+P1c79d125,Europe,1,7.8,12021,0.5,80,4.4
+P78d35da4,Tilal region,13,0.3,248,0.85,2,1.1
+P0db1c920,Other regions,9,0.1,163,0.63,1,1.0
+Pe5d8b51b,Tilal region,18,0.0,352,0.84,0,1.1
+P78b9bf91,Other regions,2,1.9,1590,0.78,10,2.9
+P292d2ab5,Other regions,2,2.4,3463,0.63,8,2.6
+P89185092,Tilal region,12,0.0,173,0.69,1,2.5
+P9953bc06,Other regions,4,2.5,1901,0.75,11,3.3
+P6a63a964,Other regions,3,2.5,3270,0.9,10,2.3
+P7c3f76b6,Tilal region,13,0.2,148,0.95,3,2.3
+P22c5d0c0,Asia,1,12.4,14807,0.35,159,4.9
+Pd0080227,Europe,1,6.3,14782,0.12,63,5.5
+P5abbbcac,Other regions,11,0.4,141,0.73,1,1.4
+P0717f3d2,Other regions,7,1.4,5459,0.2,10,1.1
+P04df61f2,Other regions,1,10.9,6187,0.29,154,5.1
+P4558b64c,Tilal region,8,0.0,696,0.8,1,1.3
+P0b05c999,Gulf,4,2.4,1360,0.9,16,2.9
+P447cddeb,Tilal region,11,0.2,368,0.58,0,1.0
+Pd0077e1b,Tilal region,13,0.2,257,0.9,0,2.5
+P0e0d1904,Tilal region,11,0.2,202,0.75,1,2.2
+P81485531,Tilal region,7,0.1,224,0.6,1,2.2
+P733c5609,Other regions,9,0.0,405,0.84,0,1.5
+P6f421c68,Other regions,4,1.0,4895,0.09,5,0.7
+Pa8f62284,Europe,2,9.6,6346,0.63,47,4.4
+P713147cb,Other regions,2,2.8,1444,0.59,16,3.0
+P462a4112,Tilal region,12,0.2,169,0.86,1,2.2
+P254e2e0b,Asia,1,13.0,8918,0.35,108,5.9
+P2d18b646,Tilal region,16,0.2,194,0.79,0,2.5
+P0b1e7f27,Other regions,8,0.3,268,0.84,3,1.5
+P47e85094,Tilal region,14,0.0,142,0.66,0,1.1
+P86610ccd,Other regions,6,1.0,1750,0.78,13,2.7
+Pddc3e905,Gulf,2,1.8,797,0.93,13,3.6
+P7c4f1b51,Tilal region,10,0.0,166,0.9,0,2.3
+P7af0d1b1,Other regions,8,2.5,2840,0.79,14,3.2
+P3981dc72,Other regions,5,1.8,1705,0.81,9,2.8
+P43aebfa9,Tilal region,13,0.1,198,0.71,2,1.1
+Pe8943853,Other regions,2,6.5,8654,0.57,78,7.3
+P23c76bed,Europe,1,9.1,12263,0.18,138,6.2
+Pd187fe89,Tilal region,8,0.1,244,0.62,1,2.4
+P3fdb88e1,Other regions,3,2.1,4389,0.05,5,1.3
+Pdd8d2206,Other regions,1,11.1,9138,0.34,110,4.7
+Pcfabeb01,Tilal region,7,0.0,148,0.41,1,1.2
+P44ebf6df,Tilal region,11,0.3,195,0.67,0,1.5
+P2f7ca889,Tilal region,15,0.1,365,0.61,2,1.3
+P57fd3660,Europe,1,10.5,10556,0.4,41,3.0
+Pd980719e,Tilal region,10,0.0,181,0.82,1,2.3
+Pac1e0ff1,Other regions,5,1.0,3431,0.12,4,1.5
+P97d63840,Tilal region,12,0.3,145,0.83,0,1.1
+P87a6cab7,Tilal region,11,0.4,148,0.9,0,2.4
+P9007cd5d,Other regions,11,0.1,283,0.77,0,1.4
+P53c94173,Tilal region,12,0.1,313,0.89,2,1.2
+P4069c1c4,Tilal region,14,0.0,178,0.61,1,1.4
+Pec2dee35,Gulf,5,1.0,955,0.9,12,1.6
+P4c4ebfa9,Other regions,4,2.9,2353,0.98,10,2.5
+P12edf7f1,Other regions,4,2.5,1621,0.95,19,2.3
+P42366c6e,Europe,1,5.0,9658,0.26,65,4.1
+P89de4528,Other regions,13,0.3,149,0.73,0,1.2
+P884669eb,Tilal region,11,0.2,106,0.75,0,1.3
+P5115bbca,Other regions,1,5.3,12123,0.46,96,4.7
+Pc637ab23,Other regions,5,2.2,1789,0.86,12,2.9
+P2ce243b1,Other regions,3,1.6,2071,0.92,11,2.2
+P66055696,Tilal region,12,0.1,178,0.8,0,4.3
+P7d4dbb5f,Other regions,11,0.0,259,0.67,1,1.2
+Pf2412c6c,Tilal region,14,0.0,256,0.48,2,1.4
+P92b7e219,Tilal region,12,0.3,334,0.72,3,2.2
+Pd86cb9c6,Tilal region,13,0.0,160,0.85,0,3.2
+P05f6447b,Other regions,3,2.7,3198,0.98,13,2.8
+Pa4ecdd91,Tilal region,10,0.0,171,0.74,2,1.3
+P1959637f,Other regions,18,0.1,124,0.88,2,4.5
+P89fee5ad,Tilal region,11,0.0,196,0.88,0,1.3
+P08258318,Other regions,3,3.5,1778,0.6,15,1.3
+P5acc4a6f,Europe,1,6.8,11600,0.21,67,5.9
+P3b744cb7,Tilal region,11,0.1,330,0.92,1,2.1
+P208c5185,Tilal region,5,2.1,2229,0.85,15,1.7
+P6fa0e219,Tilal region,14,0.0,312,0.73,0,3.0
+P2bae6d95,Gulf,1,8.1,6772,0.65,49,4.9
+P4d79d9c4,Asia,1,10.9,9336,0.24,63,5.1
+P87bd5932,Other regions,3,1.4,2720,0.87,10,1.7
+P2d28f8de,Other regions,1,9.8,7975,0.32,59,5.3
+P5965173c,Gulf,2,2.8,1613,0.9,10,2.8
+Pec9a3847,Europe,4,1.5,3223,0.09,9,0.0
+P3e38fcc8,Tilal region,11,0.1,97,0.62,2,1.0
+P062165f7,Gulf,1,7.4,13313,0.34,44,6.5
+P4e63ab7b,Other regions,5,1.7,2350,0.12,2,0.5
+Pa507a24d,Other regions,3,1.3,2345,0.79,10,2.2
+P6b7cc9b4,Other regions,2,3.0,1680,0.73,13,1.5
+Pc6f26278,Tilal region,11,0.3,179,0.79,2,1.5
+P5a8eda85,Tilal region,4,1.5,2259,0.34,7,0.2
+Pc499b870,Tilal region,7,0.2,453,0.49,1,1.2
+Pc5877c8d,Gulf,2,3.5,1452,0.92,9,2.4
+P6f01ce5f,Tilal region,13,0.2,267,0.7,1,1.2
+P5647b800,Europe,12,1.5,3333,0.27,1,1.8
+Paa989c07,Tilal region,15,0.0,278,0.85,3,1.3
+P7f64445f,Other regions,13,0.1,238,0.95,1,1.2
+P6fe2069b,Tilal region,15,0.0,279,0.59,2,1.4
+Pb49b0f9d,Tilal region,10,0.1,70,0.82,1,2.1
+P6cd67fd4,Other regions,13,0.0,310,0.61,2,1.1
+Pc9ab7f07,Gulf,5,1.4,1633,0.21,7,0.5
+P4516d4ce,Other regions,6,1.7,2438,0.47,7,1.5
+Pd85da327,Other regions,3,1.3,2474,0.8,9,2.1
+Pccb7e6d4,Tilal region,13,0.1,175,0.77,0,1.1
+P7edc783f,Gulf,3,1.3,1908,0.85,8,2.8
+P22a1a403,Tilal region,14,0.0,282,0.85,1,1.4
+P352e405c,Tilal region,13,0.3,147,0.87,2,2.3
+Pcb0479dd,Other regions,6,1.0,4176,0.32,4,0.3
+Pf2a5ffaa,Tilal region,7,1.6,2583,0.27,7,1.3
+P222f1331,Asia,2,2.3,2542,1.0,12,2.2
+P00d86a77,Other regions,4,1.6,1513,0.73,10,1.9
+P79549cbb,Tilal region,16,0.2,261,0.83,0,1.2
+P3b3044be,Other regions,2,1.7,3615,0.85,9,2.6
+Pc5d5d282,Asia,3,2.6,1000,0.86,12,3.0
+P8c7dd303,Other regions,5,2.4,1810,0.85,11,2.2
+Pc9491c4d,Other regions,2,2.3,2739,0.86,12,3.1
+P57ae20cc,Other regions,4,1.2,3211,0.11,3,1.0
+P2e54015f,Tilal region,14,0.3,330,0.65,1,2.0
+Pce33eb5c,Gulf,1,6.9,10687,0.44,113,5.2
+Pd85a392d,Other regions,6,1.1,2000,0.87,10,2.4
+P9a6937ca,Other regions,1,7.5,9494,0.55,159,5.9
+Pb1aa15ac,Other regions,9,1.7,2889,0.16,2,0.7
+Pba99c116,Tilal region,15,0.2,171,0.56,1,2.0
+P1728caa5,Other regions,3,2.1,2341,0.92,14,3.2
+Pc1c987a7,Tilal region,13,0.2,206,0.87,0,1.4
+P4194e91e,Tilal region,14,0.1,286,0.72,0,3.2
+P3721efff,Asia,4,3.3,2272,0.58,10,2.9
+P8b18136f,Other regions,13,0.2,165,0.51,0,2.1
+P55159e6b,Gulf,3,3.0,1151,0.6,15,3.4
+Pc67a6595,Tilal region,5,2.9,978,0.78,10,2.5
+P4a108c79,Other regions,5,1.6,2362,0.22,8,1.0
+P70c5ddc7,Other regions,7,1.4,2970,0.24,4,0.7
+Pb0cd305d,Tilal region,9,0.0,200,0.7,2,1.1
+P7989c750,Other regions,11,0.3,274,0.84,0,2.2
+P5e147537,Tilal region,4,2.0,1777,0.93,10,2.4
+P1698917a,Asia,2,2.1,2865,0.66,10,1.2
+P71b33675,Other regions,4,2.3,3801,0.85,7,3.6
+P9fe3c185,Gulf,2,1.1,2082,0.81,14,2.5
+P123e5935,Other regions,8,0.0,163,0.64,0,2.1
+Pc455d53d,Other regions,7,2.9,2103,0.74,10,3.2
+P81e37bf8,Europe,1,8.5,6540,0.3,41,4.0
+P3898fc03,Other regions,6,2.7,2004,0.79,18,2.5
+P7aad7cfb,Other regions,5,2.6,1513,0.85,14,2.8
+Pd2cd9fc9,Other regions,14,0.0,232,0.72,1,1.2
+P86ba2663,Europe,1,9.5,17066,0.35,79,5.0
+P9e45df47,Asia,5,2.6,2148,0.71,13,2.9
+P0a89bb63,Other regions,2,11.2,17864,0.29,58,5.9
+Pd877cc8f,Other regions,2,1.3,1525,0.77,15,1.8
+P4866aead,Other regions,3,2.6,2982,0.94,13,3.2
+P448bd573,Tilal region,15,0.3,201,0.82,1,2.4
+P4a4f5f38,Other regions,9,0.1,164,0.48,1,1.1
+Pb1e69b66,Tilal region,11,0.3,198,0.64,0,1.5
+Pb9d34e7a,Gulf,1,5.4,9928,0.62,50,5.3
+P3eba4b5e,Tilal region,9,0.3,136,0.8,1,1.1
+Pc915633d,Asia,1,5.3,7403,0.38,71,4.8
+P15a91faf,Other regions,16,0.2,145,0.44,1,1.5
+P0785d271,Other regions,3,3.2,994,0.69,15,2.4
+Pf9be258a,Tilal region,10,0.2,91,0.78,1,1.2
+P0ff7ca5e,Asia,5,1.3,1113,0.89,12,3.4
+Pdd7258ff,Europe,2,5.0,7003,0.25,40,5.0
+P44b4cd3f,Tilal region,9,0.3,361,0.61,0,1.4
+Pae08ee8c,Gulf,4,2.2,1522,0.86,10,3.0
+P61305cd3,Other regions,2,3.0,1852,0.79,9,2.6
+Pa4b378b8,Tilal region,9,0.1,157,0.78,1,1.5
+P4ee643f9,Asia,2,9.3,7415,0.4,80,5.4
+P44ad0f57,Tilal region,10,0.3,293,0.59,0,1.4
+P2ad4e32e,Europe,1,10.7,5229,0.51,42,6.4
+Pe5857f96,Europe,1,7.3,7764,0.46,83,4.4
+Pe01525eb,Europe,1,6.8,3098,0.28,43,4.8
+Pd66cddc3,Other regions,15,0.0,207,0.67,0,1.2
+P20afe2f0,Tilal region,9,0.3,213,0.75,0,1.2
+Pc6cca60d,Other regions,1,8.3,8822,0.31,65,3.3
+Pe2712b50,Other regions,5,1.4,2425,0.15,6,0.7
+Pcb5d4193,Other regions,3,2.4,1706,0.91,9,2.3
+Pf2ba399f,Tilal region,8,0.0,242,0.74,4,1.3
+Pccd6ba88,Other regions,5,1.6,4799,0.8,11,3.2
+P4852d64d,Tilal region,5,1.7,1800,0.14,4,0.0
+P223454cc,Other regions,12,0.1,256,0.82,2,2.3
+Pbd13700e,Tilal region,8,0.1,425,0.9,3,2.1
+Pf114fe84,Gulf,2,2.8,1252,0.87,13,3.2
+P54a8598f,Other regions,16,0.0,178,0.65,0,1.1
+P0531fd97,Other regions,6,2.4,1663,0.76,14,1.9
+P73e8268e,Tilal region,12,0.1,223,0.85,1,2.4
+P59861bbb,Tilal region,12,0.0,129,0.91,1,1.2
+Pa7bf57be,Other regions,7,1.0,2974,0.06,5,0.5
+P9fe49350,Other regions,5,1.0,2811,0.27,4,0.8
+P69c88bad,Tilal region,15,0.0,179,0.51,1,1.2
+Pbc6d6d1f,Other regions,15,0.2,214,0.69,2,1.1
+P70c26ce5,Tilal region,12,0.3,274,0.93,2,1.1
+Pa58fe8e9,Tilal region,16,0.1,120,0.67,2,1.3
+P72a7f58e,Europe,1,10.8,5565,0.15,109,5.0
+Pae90c1d7,Gulf,5,2.1,1452,0.7,6,2.2
+P7c62124a,Tilal region,9,0.1,140,0.94,0,1.2
+Peaf88837,Gulf,3,2.9,1383,0.85,6,2.6
+P70f3093d,Other regions,16,0.1,167,0.7,1,1.3
+P93bb7fff,Tilal region,10,0.2,185,0.77,1,1.1
+P8107680f,Tilal region,12,0.2,349,0.86,0,1.4
+P63687a96,Gulf,4,2.0,1618,0.78,15,2.3
+Pb256b30a,Tilal region,6,1.7,4334,0.24,4,1.1
+P08275e9e,Other regions,6,1.2,4414,0.04,5,0.6
+P85fe12a1,Tilal region,13,0.1,152,0.75,0,1.3
+P26ea5205,Other regions,11,0.0,188,0.71,1,1.1
+P84951ac3,Other regions,5,3.1,1533,0.95,15,2.8
+P1224d44f,Asia,2,2.2,1606,0.8,20,3.0
+Pc237b026,Other regions,2,2.3,1784,0.83,11,2.3
+P49357b6f,Gulf,4,3.4,1726,0.94,15,2.0
+P6a68e0aa,Tilal region,17,0.1,351,0.87,2,2.3
+P36c02aae,Tilal region,11,0.0,263,0.78,0,1.3
+P69c104b6,Gulf,6,1.9,1990,0.25,5,1.4
+P7652580c,Other regions,4,2.6,4083,0.89,10,2.4
+P20d83b4f,Europe,1,6.2,16781,0.29,61,5.0
+P3967d701,Gulf,6,1.2,1796,0.9,15,3.4
+P2057959e,Asia,5,1.4,1938,0.14,8,0.7
+P9f8fe2be,Tilal region,10,0.0,208,0.7,1,1.0
+Pa2f0fced,Other regions,6,2.7,1243,0.91,9,2.7
+P3e7c4a14,Other regions,17,0.0,332,0.82,2,1.2
+P4197a329,Tilal region,15,0.1,326,0.5,1,1.4
+P2062e04d,Tilal region,11,0.1,152,0.61,1,2.1
+Pfa633ba5,Tilal region,9,0.1,254,0.66,0,3.1
+Pcae3c2c0,Tilal region,11,0.0,241,0.62,0,1.2
+P848e7b0a,Gulf,4,2.2,2334,0.91,13,2.9
+Pb5aa4962,Europe,1,8.8,7711,0.25,47,4.5
+Pc715d2e7,Europe,2,7.1,11617,0.26,94,5.2
+Pbbeee92f,Tilal region,11,0.1,207,0.55,0,1.3
+P64da348c,Gulf,8,1.1,2110,0.09,3,1.2
+P5e3cc4d7,Tilal region,16,0.2,299,0.75,1,1.2
+Pd85502d3,Tilal region,7,0.1,205,0.85,1,1.1
+Pae5d2b75,Europe,1,5.0,9888,0.21,95,5.1
+P97d84ccf,Tilal region,14,0.3,222,0.69,1,1.2
+P23b30f65,Tilal region,19,0.1,195,0.84,2,1.1
+P4ddb5831,Other regions,6,1.2,1023,0.97,14,2.4
+Pd7cb6179,Asia,1,8.4,7024,0.39,62,4.4
+P45684de9,Tilal region,16,0.1,242,0.59,0,2.1
+P128c284a,Tilal region,7,0.0,181,0.66,1,1.0
+P3e951b6d,Tilal region,11,0.1,298,0.63,0,1.1
+P1965f6c7,Gulf,4,1.7,1756,0.87,9,2.4
+P305162d7,Other regions,7,0.1,111,0.61,0,2.4
+P4bffb654,Tilal region,11,0.1,286,0.75,3,1.2
+Pcaba4505,Tilal region,3,2.6,1867,0.88,13,2.5
+P94e10e4d,Gulf,3,3.2,1577,0.9,8,3.8
+Pce028445,Other regions,3,2.3,2057,0.81,6,2.0
+Pecf84d76,Tilal region,12,0.0,363,0.47,0,1.2
+Pec898397,Tilal region,16,0.3,253,0.75,0,1.5
+P7468099d,Tilal region,12,0.2,215,0.83,1,2.1
+P42142ff0,Europe,1,7.2,23509,0.36,50,3.4
+Pbc7ea7af,Asia,4,2.2,3771,0.17,4,1.1
+P7639f47e,Tilal region,10,0.2,282,0.81,2,1.1
+Pdf09e5a0,Other regions,8,1.3,1439,0.24,3,0.6
+P6ab9294a,Other regions,4,2.5,2346,0.93,16,2.0
+P230f045a,Other regions,3,2.2,2114,0.99,11,2.2
+P7eec0ba3,Asia,3,1.0,1512,0.21,6,0.8
+P2ef90324,Other regions,1,15.5,8376,0.41,108,3.5
+Pa9fda67a,Tilal region,11,0.1,152,0.93,3,2.1
+P892a8754,Gulf,1,8.6,11962,0.34,107,5.6
+Pdad77aa8,Other regions,5,2.8,2607,0.99,12,2.5
+P17689826,Europe,1,9.7,11607,0.26,117,4.8
+P1101b5bf,Tilal region,14,0.1,196,0.74,1,1.2
+Pad204f04,Gulf,8,2.2,2352,0.1,5,0.3
+P9ad18703,Other regions,7,1.0,3027,0.15,4,0.7
+P7f879430,Tilal region,16,0.1,234,0.46,0,1.2
+P3ff8fe60,Asia,6,1.0,4604,0.16,4,0.0
+P32c1de03,Other regions,12,0.2,369,0.64,1,1.1
+Pbfae261e,Tilal region,14,0.1,332,0.73,1,2.3
+P9410f536,Tilal region,8,0.0,193,0.62,0,1.1
+P68630daa,Europe,2,10.2,7938,0.53,51,3.7
+P75820bbd,Other regions,12,0.0,235,0.67,1,2.0
+Pd392620d,Tilal region,7,0.1,216,0.79,2,1.5
+P39f58ce5,Tilal region,13,0.1,183,0.76,1,1.5
+P15425c14,Gulf,2,1.2,1369,0.92,9,2.7
+P587a0829,Gulf,3,2.5,1586,0.95,15,1.7
+P22a4409e,Europe,2,10.2,12800,0.11,112,5.5
+Pe1e54de6,Europe,1,9.9,22407,0.6,94,5.5
+Pa735ea38,Other regions,9,0.3,212,0.83,1,1.2
+Pc8020d16,Other regions,2,2.0,2673,0.71,8,3.8
+Peb010d08,Other regions,5,1.0,3213,0.83,12,2.4
+P9ac15e6e,Tilal region,10,0.0,252,0.64,0,2.4
+P99ebe476,Other regions,2,2.6,1669,0.81,9,3.0
+P8fec9353,Other regions,3,2.8,1854,0.8,10,2.6
+Pd82af10e,Other regions,2,2.4,2202,0.83,10,2.8
+P69bdb0bb,Gulf,4,2.9,1699,0.57,13,2.8
+P53f9e645,Gulf,1,14.5,17909,0.26,60,5.4
+Pa548b9b7,Other regions,3,3.0,1216,0.82,12,2.7
+P7c29a0c1,Tilal region,11,0.1,180,0.6,1,1.2
+P15a35d2e,Other regions,4,2.4,1318,0.72,7,2.1
+P3ce5c86e,Gulf,2,1.3,1483,0.92,12,3.0
+P95f91600,Other regions,1,10.6,15054,0.48,43,5.5
+P10164f18,Other regions,3,2.2,2209,0.67,13,4.6
+Pd78aa301,Tilal region,15,0.2,437,0.59,0,1.2
+P4696dd66,Tilal region,13,0.0,130,0.87,1,2.2
+Pa303585e,Gulf,3,1.3,2376,0.93,10,2.3
+P5b1fddfc,Tilal region,19,0.0,173,0.61,1,1.4
+P4abc25b1,Europe,1,8.3,9764,0.17,26,5.4
+Pd9cdd0d8,Other regions,1,11.9,14793,0.47,29,5.1
+P6b541236,Tilal region,11,0.0,178,0.74,1,2.3
+P47f19a1b,Tilal region,9,0.3,237,0.73,3,2.4
+P42ef5850,Other regions,13,0.1,268,0.84,0,1.1
+P8edbc6b1,Tilal region,12,0.3,231,0.73,0,2.4
+Pdb780ed8,Tilal region,10,0.3,322,0.75,0,1.3
+Pddd305b5,Tilal region,14,0.2,179,0.5,0,1.4
+Pd951f2f6,Asia,5,1.7,2771,0.21,8,1.1
+Pd2a1979d,Gulf,4,1.8,2055,0.81,9,2.8
+P2f16c97a,Asia,7,1.3,1455,0.2,5,0.7
+P5956b206,Tilal region,12,0.1,238,0.84,1,2.3
+P015cd316,Other regions,4,2.3,3992,0.17,3,0.8
+P96194bd4,Tilal region,9,0.0,136,0.75,1,1.0
+P53674b97,Tilal region,12,0.2,353,0.83,2,1.1
+P853326b1,Gulf,5,2.3,1813,0.96,9,2.4
+Paa9be904,Europe,1,9.0,11456,0.28,40,3.2
+Pbec09ef8,Europe,8,2.7,2866,0.09,9,0.0
+Pe8fb34e4,Gulf,5,2.6,1957,0.94,12,3.1
+P6f6633f9,Gulf,4,2.8,3926,0.96,12,2.4
+Pb5c3dbb7,Other regions,13,0.2,97,0.91,1,1.3
+Pbe10c4f6,Other regions,15,0.1,144,0.7,0,2.1
+Pbb4a9e5f,Tilal region,15,0.0,257,0.92,2,1.3
+P5d9ade92,Tilal region,11,0.3,204,0.76,0,2.4
+P59ffbca0,Tilal region,20,0.1,308,0.89,2,1.0
+P052e9062,Tilal region,15,0.1,281,0.7,1,2.4
+P938761ee,Asia,6,1.0,2794,0.53,5,0.0
+P7c2c92d4,Tilal region,9,0.0,208,0.7,1,1.2
+Pfe8ca178,Other regions,6,1.9,2345,0.91,16,2.6
+P95f666a4,Tilal region,14,0.1,310,0.74,3,1.1
+Pc39cfc1d,Other regions,3,2.6,2694,0.64,11,3.6
+Pc1ed29d1,Other regions,6,2.4,1361,0.9,9,1.9
+P1ff6d4bf,Tilal region,14,0.3,182,0.39,0,1.4
+Pfaf01167,Other regions,13,0.4,327,0.65,0,1.1
+Pdab7263a,Tilal region,14,0.0,245,0.78,1,3.2
+P0b208c11,Other regions,3,2.3,1533,0.77,10,1.8
+Pab033d66,Gulf,4,2.6,1211,0.6,16,3.3
+Pc0825a68,Tilal region,12,0.0,124,0.83,3,1.2
+P6a031653,Gulf,2,2.2,2019,0.76,12,3.1
+P2ab2d84c,Other regions,8,1.6,2666,0.2,5,1.0
+P87fc526e,Europe,1,10.4,14822,0.37,97,4.5
+P98e56915,Gulf,3,2.4,2207,0.93,10,2.1
+Pdf556a3c,Tilal region,14,0.0,135,0.71,2,2.5
+P6acf78d5,Tilal region,11,0.3,175,0.58,0,1.2
+Pb69f3bf9,Europe,1,8.7,5276,0.3,29,5.1
+Pc7e8869c,Tilal region,10,0.0,183,0.88,0,1.1
+P1c5e929b,Other regions,2,2.5,1147,0.99,8,2.1
+P19795ed8,Tilal region,12,0.1,324,0.63,0,1.1
+Pdb65b1d8,Europe,1,13.3,15338,0.18,26,4.5
+P117ec10f,Gulf,3,2.2,2059,0.92,17,2.4
+P5793144d,Asia,1,6.5,5293,0.5,30,4.8
+Pf920df11,Other regions,3,2.0,2533,0.75,10,2.3
+P749dfe9b,Other regions,10,0.0,345,0.61,1,1.2
+Pc351cfd3,Tilal region,9,0.0,231,0.72,0,1.1
+P2bd64e37,Tilal region,13,0.2,199,0.62,0,1.3
+P933bcec4,Tilal region,11,0.4,428,0.6,2,1.1
+Pb5d8e0f9,Tilal region,10,0.0,174,0.94,3,2.2
+P7522a5e4,Other regions,4,1.9,2092,0.77,17,3.2
+P5f22c715,Tilal region,12,0.0,239,0.81,0,1.4
+P31252a38,Europe,2,11.3,9008,0.55,47,7.1
+P16a654fc,Tilal region,15,0.1,142,0.51,2,2.3
+P67cc8277,Other regions,3,1.6,1119,0.63,9,3.1
+P2f1a4026,Other regions,5,3.4,1584,0.71,7,2.8
+P29756c85,Other regions,5,1.4,1906,0.58,15,2.6
+P43c61f0f,Other regions,2,3.2,3079,0.69,13,2.5
+P597885ad,Tilal region,11,0.4,328,0.83,2,2.4
+Pe0ceb489,Tilal region,7,0.3,239,0.67,2,2.4
+P9ea43067,Other regions,3,1.0,1852,0.07,4,1.0
+P186a21ac,Other regions,7,1.7,2723,0.22,5,1.6
+P5a1bec0d,Other regions,13,0.2,137,0.71,1,2.3
+Pddde1db9,Tilal region,8,0.2,272,0.76,0,1.0
+P2559db10,Tilal region,14,0.3,303,0.77,1,1.2
+P68310865,Gulf,6,2.2,1879,0.81,13,3.1
+P127e12b0,Gulf,2,2.2,1466,0.9,14,3.1
+P0bc6cef4,Other regions,3,1.9,1965,0.88,18,2.4
+P97d84698,Tilal region,13,0.0,90,0.79,0,1.2
+P5d845985,Other regions,5,2.4,2006,0.92,10,3.5
+P88e96a5b,Other regions,1,9.2,9057,0.66,73,4.4
+Pc9da3e92,Other regions,13,0.3,115,0.82,1,1.4
+Pfa8e08dc,Europe,1,6.6,6784,0.27,34,4.2
+P4f6950a3,Other regions,2,1.0,1865,0.86,19,2.5
+P93602f16,Tilal region,18,0.1,156,0.59,2,1.0
+P80214335,Gulf,3,1.9,1213,0.6,15,2.6
+P54ea8ec5,Other regions,8,1.1,1822,0.01,8,0.9
+P009ff1c0,Asia,2,6.3,7661,0.34,34,4.4
+Pb8ebda7c,Other regions,5,2.6,1494,0.64,10,2.9
+P12543fd1,Tilal region,13,0.0,234,0.6,0,1.3
+P76a462bd,Tilal region,12,0.2,211,0.78,0,1.4
+Pd28f5bc3,Tilal region,11,0.1,202,0.6,2,1.1
+Pfbc88bdc,Other regions,11,0.1,232,0.81,1,1.4
+Pe835cf30,Other regions,4,2.0,2076,0.88,11,3.5
+P146f374a,Tilal region,12,0.1,215,0.87,1,1.4
+Pac996575,Asia,1,8.9,9498,0.32,57,6.0
+Pcd966de5,Gulf,1,5.0,9299,0.41,98,3.1
+P187ed211,Other regions,3,1.6,4485,0.06,2,1.6
+P4536ec38,Other regions,3,2.3,2102,0.56,14,2.3
+P09548445,Other regions,1,10.2,8332,0.21,34,4.9
+P7172a8d6,Other regions,7,1.6,3612,0.23,9,0.4
+P71bbc7df,Europe,1,8.3,9732,0.18,90,5.7
+Pac11b0f4,Asia,1,7.3,8650,0.4,100,3.7
+Pa47db335,Other regions,6,1.9,978,0.91,13,2.7
+Pa6406d81,Europe,1,10.3,15974,0.14,70,3.0
+P15823f02,Gulf,6,1.9,2674,0.8,9,2.1
+Pac720a39,Other regions,2,8.1,7551,0.49,68,5.3
+Pa40700e8,Tilal region,9,0.0,160,0.83,4,1.3
+P442c5ab3,Other regions,13,0.3,350,0.89,3,2.2
+P9878f1ab,Tilal region,11,0.2,173,0.74,4,1.2
+P5fa92296,Asia,4,2.4,747,0.85,15,2.3
+P898d06da,Tilal region,17,0.1,197,0.68,3,1.4
+P2c5d21bd,Gulf,2,2.0,1290,0.77,16,2.8
+P3fc7ed3e,Tilal region,15,0.1,177,0.78,2,3.4
+Pd9ea81b1,Tilal region,12,0.0,178,0.81,1,1.4
+Pe2d2c025,Other regions,10,0.1,250,0.7,1,1.0
+P5c5da0cc,Other regions,5,1.3,1899,0.08,13,0.5
+P1bccbe63,Other regions,1,5.0,13790,0.27,17,4.6
+P5e873239,Tilal region,4,2.3,1444,0.64,7,2.3
+P5fcaefb6,Europe,3,1.9,3847,0.17,1,0.9
+P4089dd9b,Gulf,4,1.6,1052,0.78,9,1.8
+P7b5fbc8b,Other regions,8,1.7,3679,0.28,4,0.7
+P3503b97e,Other regions,7,1.4,2987,0.07,5,0.8
+P10f0b6b2,Other regions,1,7.2,8415,0.15,69,4.6
+Pcf6ec031,Other regions,6,2.0,2522,0.79,14,2.2
+Pb9c24f46,Other regions,6,1.1,2922,0.08,4,0.1
+P2c47fa74,Europe,5,1.4,2612,0.13,11,0.5
+Pf4a51c1d,Tilal region,12,0.0,184,0.68,1,1.4
+P41bf9197,Gulf,4,1.7,2011,0.76,12,2.3
+Pfdd47b51,Tilal region,12,0.0,185,0.77,0,1.5
+P75f5306a,Gulf,2,9.7,5936,0.36,29,4.3
+Pe28273c6,Tilal region,16,0.0,238,0.67,1,2.3
+Pfd8ebde1,Tilal region,15,0.0,337,0.74,1,1.1
+P9fb5ed5d,Other regions,1,7.9,8308,0.05,86,5.2
+P6f3dda44,Gulf,2,2.6,1016,0.96,6,2.8
+P60139ff4,Tilal region,12,0.0,157,0.75,2,1.1
+P31f14f35,Gulf,7,1.7,1700,0.27,5,0.8
+P07524510,Other regions,11,0.0,224,0.86,1,1.4
+P4fe346cd,Tilal region,12,0.1,86,0.52,0,1.1
+Pcb66d7e3,Tilal region,12,0.0,190,0.64,1,1.2
+P642c5435,Europe,1,6.8,9365,0.41,101,6.3
+P27deb45b,Tilal region,13,0.2,323,0.86,0,1.1
+Pb8cc7a78,Other regions,6,2.1,3760,0.73,11,3.9
+P1a25f959,Other regions,1,13.6,9192,0.54,19,5.6
+Pb9e016a9,Other regions,12,0.4,239,0.73,0,1.4
+P308709c5,Other regions,3,1.4,1393,0.72,10,3.1
+Pb5cb2a6d,Gulf,3,1.4,1838,0.68,7,3.0
+P130e311e,Europe,1,5.0,11446,0.56,35,5.1
+Pf16b7415,Tilal region,15,0.0,118,0.93,0,2.0
+Pd6b77f58,Other regions,4,2.8,1209,0.8,13,2.4
+Pdbd53095,Other regions,7,1.8,2748,0.08,5,1.4
+Pd17ec2f3,Other regions,4,1.8,3656,0.93,11,2.5
+Pa637ed54,Other regions,9,0.2,216,0.88,2,2.4
+P1b9ed7dd,Tilal region,9,0.3,300,0.78,4,1.0
+Pbc799ded,Tilal region,11,0.1,332,0.83,0,1.1
+P1452fb64,Tilal region,13,0.1,186,0.74,1,1.1
+P4b470e39,Tilal region,8,0.0,179,0.71,2,1.3
+Pb9b51e2a,Tilal region,13,0.0,171,0.63,3,1.0
+Pa4f1f5bc,Europe,2,5.8,7199,0.28,74,7.6
+P003c15cd,Tilal region,14,0.0,316,0.88,0,1.4
+Pca0cc7e7,Other regions,9,1.0,4406,0.09,2,1.2
+P29b370cf,Gulf,3,2.9,1486,0.68,10,1.9
+P72ef2486,Tilal region,6,1.9,2595,0.07,6,0.3
+P5153d0a8,Gulf,4,2.2,2602,0.87,14,2.9
+P13119632,Europe,1,5.0,13914,0.48,154,4.9
+P94e7a5c0,Other regions,2,2.2,1656,0.96,17,3.1
+P33adeaa7,Other regions,3,1.6,2157,0.9,14,2.4
+Pc4495e67,Other regions,11,0.0,199,0.54,2,1.1
+Pf8c2aed9,Tilal region,4,2.1,1777,0.83,13,2.0
+Pfeed6a54,Tilal region,11,0.2,245,0.75,1,1.2
+P03807e97,Other regions,4,1.7,2038,0.91,13,2.9
+Pd3a47c90,Europe,1,5.7,12877,0.22,54,3.4
+P0c46c458,Other regions,8,0.0,183,0.76,1,1.2
+Pe5c7b37b,Gulf,3,2.3,2654,0.72,15,1.8
+P8865bbba,Tilal region,13,0.3,269,0.83,2,1.4
+Pf3b92eba,Gulf,3,3.5,2405,0.78,14,3.0
+Pb9be8018,Other regions,1,5.5,13270,0.38,60,4.0
+P324ff508,Other regions,9,0.2,245,0.64,1,1.3
+P782a2929,Tilal region,13,0.1,197,0.83,0,1.0
+Pbd805f85,Tilal region,9,0.2,316,0.63,0,1.3
+Pdafc4adf,Other regions,6,1.3,4384,0.06,4,0.2
+P9b929ee4,Other regions,3,2.4,2593,0.91,11,1.3
+P978b56af,Gulf,5,2.4,2024,0.89,5,2.5
+P1aeece20,Tilal region,9,0.2,189,0.78,2,1.0
+Pa1d7a2d6,Tilal region,11,0.0,141,0.79,1,1.2
+P4d783a63,Other regions,7,1.8,3342,0.06,6,0.7
+P983e9b5d,Tilal region,13,0.2,252,0.89,0,3.0
+Pf6049344,Tilal region,12,0.2,213,0.74,1,2.3
+Pf9e431d2,Gulf,1,13.6,14792,0.35,42,3.2
+Pc06d1c85,Gulf,9,1.1,2486,0.25,7,0.4
+Pa715b8bd,Tilal region,16,0.0,240,0.44,0,1.2
+P4c040063,Tilal region,11,0.0,289,0.62,1,2.1
+P7bae2cee,Asia,1,9.6,4478,0.28,129,4.6
+P74d539e5,Asia,1,6.5,3675,0.46,101,4.4
+Pb60ecb09,Europe,1,5.0,7716,0.31,39,4.8
+P836188bf,Other regions,2,2.9,3218,0.8,11,2.8
+Pf71b5646,Other regions,4,3.5,2289,0.68,10,4.2
+Pd7503fc5,Other regions,3,2.6,3080,0.72,10,2.3
+P2e07555c,Other regions,5,1.4,6603,0.17,7,2.0
+Pd920db94,Tilal region,16,0.0,230,0.82,1,1.0
+P34d6b627,Gulf,9,2.2,2701,0.15,5,0.7
+P840c3400,Other regions,6,1.0,4782,0.17,1,0.2
+P7fe6faab,Tilal region,13,0.0,180,0.61,0,1.3
+P80a88c1c,Europe,1,14.0,11040,0.63,79,4.8
+P278144fe,Gulf,1,9.9,12383,0.26,128,6.6
+P44f50511,Other regions,10,0.3,202,0.72,1,1.1
+P93c4c1f7,Gulf,4,2.6,1103,0.87,15,2.3
+P2ddbf946,Tilal region,7,0.2,189,0.59,1,1.5
+P5f9a07ed,Tilal region,11,0.1,152,0.57,0,1.3
+P7dd662c1,Tilal region,3,1.1,3756,0.1,6,1.2
+P96fec52a,Other regions,1,7.4,9570,0.29,80,3.3
+Pe2bdc2a8,Asia,1,10.4,8209,0.31,98,5.5
+P15d17f43,Tilal region,15,0.1,184,0.88,1,2.0
+P8ba2d06e,Tilal region,3,3.4,1220,0.78,9,3.0
+P2b4a3913,Other regions,5,2.4,1445,0.45,11,2.4
+Pc8eafd79,Tilal region,10,0.2,156,0.72,1,1.4
+Pdfe67d5e,Europe,5,1.0,3361,0.22,5,0.9
+P1a7573c9,Other regions,16,0.1,194,0.6,0,2.4
+P6d3faa5c,Other regions,4,2.4,1348,0.98,15,2.6
+Pd6cca113,Other regions,2,14.1,5271,0.46,49,5.6
+P57e525f8,Tilal region,7,0.0,174,0.65,1,2.1
+Pdd239569,Other regions,1,12.1,12663,0.29,116,4.0
+P53a201b0,Tilal region,14,0.2,217,0.94,1,1.4
+Pe6aa6feb,Gulf,6,2.6,1321,0.74,11,3.7
+P275cb1e8,Asia,1,8.0,7681,0.43,21,4.9
+Pc77c1ba1,Tilal region,17,0.0,101,0.65,0,1.3
+P6af8de9b,Asia,5,1.0,1987,0.09,4,1.2
+P5c580bd0,Other regions,11,0.1,262,0.41,1,1.2
+P772c5410,Gulf,3,2.5,1039,0.79,14,2.6
+Pe743b454,Tilal region,21,0.2,214,0.78,2,2.1
+P0fc55b2c,Europe,2,9.0,14746,0.38,106,5.3
+P3f9b6e3e,Other regions,3,3.3,2333,0.91,11,2.2
+Pb622468e,Gulf,2,2.1,1783,0.92,12,2.7
+P3fbf72d6,Tilal region,11,0.0,338,0.82,0,1.2
+P270c0e27,Gulf,5,1.7,2382,0.84,11,2.9
+P1951fd4c,Gulf,3,1.4,1872,0.89,13,1.6
+P4b373cd7,Asia,1,8.7,6076,0.53,56,3.8
+P68e28c50,Other regions,3,1.9,1356,0.93,14,2.9
+P48076933,Gulf,6,2.4,1390,0.76,9,2.4
+Pd47b50ad,Tilal region,2,1.8,1907,0.92,14,3.5
+P815b02c6,Tilal region,12,0.0,183,0.76,3,1.4
+Paa390575,Other regions,1,5.0,21941,0.35,45,5.1
+P4f26902f,Tilal region,10,0.2,310,0.51,0,2.3
+P80579715,Tilal region,7,0.1,163,0.78,1,2.5
+P501c2278,Gulf,5,2.9,1540,0.74,11,2.7
+P36e77c34,Tilal region,10,0.0,185,0.67,1,1.1
+P03ae8532,Tilal region,5,0.2,206,0.6,0,1.2
+P8c5a4e40,Gulf,3,2.9,1816,0.72,12,2.6
+P3ef835fe,Other regions,1,6.0,7227,0.37,65,5.4
+P7b1d1062,Other regions,15,0.0,246,0.8,1,1.1
+P71f7ba67,Asia,1,10.8,9342,0.34,44,4.1
+Pa2e4638c,Other regions,3,2.6,1472,0.49,12,3.0
+P5d21db64,Other regions,3,2.7,1257,0.88,14,3.9
+Pab078ee8,Tilal region,4,1.6,925,0.85,12,3.7
+Pd1976e79,Gulf,4,2.2,1256,0.72,9,2.0
+Pc1b2075c,Other regions,11,0.2,230,0.93,1,2.2
+P759ea14b,Tilal region,13,0.3,173,0.62,3,2.2
+P0a6e8789,Other regions,7,1.2,3737,0.06,7,0.5
+P471d295f,Europe,1,8.8,12285,0.19,67,4.9
+P0cf4314c,Other regions,6,1.4,2340,0.89,17,2.1
+P11380698,Tilal region,12,0.1,190,0.82,0,1.4
+Pf5f9a34d,Other regions,6,1.4,2029,0.08,4,0.3
+Pda9caca7,Europe,2,8.2,4598,0.26,48,5.3
+P6889d573,Other regions,3,3.1,2826,0.8,18,2.6
+Pdf994368,Other regions,3,2.8,1080,0.94,10,2.5
+P2d563d0d,Other regions,3,3.1,2741,0.85,22,3.2
+Pc8845c0c,Asia,1,9.0,8969,0.24,158,3.1
+P72aac966,Tilal region,12,0.2,227,0.38,0,2.0
+Pd43bc60b,Gulf,2,1.3,1411,0.82,11,2.3
+P7e2878dc,Other regions,4,1.1,2670,0.81,11,1.1
+Pa2f8d7cd,Tilal region,22,0.0,389,0.44,1,3.2
+P15051389,Tilal region,6,0.2,137,0.79,2,2.1
+P2cf4afef,Gulf,4,1.8,1942,0.78,17,2.9
+P0afa6b26,Tilal region,13,0.2,160,0.42,1,1.0
+P642c42cd,Asia,4,1.4,1845,0.06,5,1.1
+Pe2a31096,Other regions,13,0.2,169,0.62,0,2.4
+P2ccbf8b1,Tilal region,7,0.2,215,0.78,3,2.1
+P24db5dec,Gulf,6,1.4,3135,0.15,3,1.2
+P63ab6ac8,Asia,7,2.0,2655,0.15,6,1.2
+P420d49e2,Tilal region,6,0.1,142,0.74,0,1.1
+P207a8bbc,Other regions,6,1.9,3764,0.4,2,0.7
+P2e5db8d2,Tilal region,12,0.2,170,0.84,1,1.4
+Pa61837e1,Other regions,1,10.7,9975,0.43,51,3.5
+Pa352257e,Tilal region,9,0.2,146,0.86,2,1.3
+P03524414,Other regions,2,2.7,2615,0.78,14,3.3
+P20eb4cdb,Other regions,4,3.2,1249,0.82,11,3.0
+P81059dda,Tilal region,9,0.2,157,0.61,2,1.1
+P0cd7bff9,Tilal region,14,0.2,160,0.74,1,3.3
+P09613411,Tilal region,12,0.1,226,0.77,2,1.3
+Pf12cf836,Tilal region,12,0.2,219,0.82,2,1.4
+P8db281a1,Tilal region,14,0.4,236,0.49,1,1.4
+P212bc563,Other regions,4,1.3,1901,0.92,9,2.5
+Pc3836d8f,Tilal region,10,1.3,1966,0.27,1,1.4
+P0d1018e3,Other regions,6,2.8,899,0.77,8,2.3
+Pb873419a,Other regions,3,1.4,1252,0.9,16,2.8
+Pf90ddf72,Europe,1,14.4,8135,0.08,39,3.9
+P0e0646b2,Gulf,3,2.5,3707,0.77,11,3.3
+P751b7362,Other regions,3,3.2,1706,0.79,11,3.1
+Pff9fd2df,Asia,1,8.6,8739,0.48,58,5.6
+Pf5fc824c,Tilal region,10,0.1,280,0.72,0,1.4
+P84d4bd02,Tilal region,12,0.2,221,0.86,1,2.2
+Pba4cf050,Other regions,8,0.2,256,0.8,1,1.1
+Pbe33c349,Other regions,2,3.0,3025,0.79,13,3.1
+P59f8d13c,Gulf,2,2.0,2696,0.74,15,2.5
+P934e2aa4,Tilal region,11,0.1,156,0.84,1,1.3
+P3468c210,Other regions,4,2.8,1500,0.74,8,2.7
+Pa5e90c7a,Asia,1,10.7,6588,0.18,90,4.6
+Pc8b98a38,Europe,1,10.7,10028,0.6,36,5.1
+Pf1edbf79,Other regions,2,3.0,1930,0.76,8,3.1
+P7af92071,Other regions,8,1.0,1885,0.05,4,0.1
+Pfdb82765,Tilal region,12,0.1,177,0.66,0,1.1
+P9aecc3d7,Tilal region,12,0.1,211,0.94,0,1.1
+Pa3f5a656,Asia,1,6.5,7615,0.23,27,6.2
+P98265097,Other regions,8,1.8,4503,0.49,8,0.3
+P2efb7269,Other regions,15,0.0,193,0.87,2,1.5
+P71f8602b,Other regions,2,2.8,1703,0.86,7,2.3
+Pbb74b423,Other regions,2,10.4,21722,0.22,24,5.0
+P2a7001c9,Europe,2,8.4,9218,0.19,50,5.3
+P49009683,Gulf,4,2.5,3549,0.93,12,2.3
+Pac505bc1,Tilal region,11,0.2,140,0.75,0,2.1
+Peb7715da,Asia,1,8.9,10380,0.21,95,4.1
+P81d2f9ae,Tilal region,10,0.0,147,0.72,1,1.2
+P63696a72,Other regions,5,1.0,3921,0.09,10,0.0
+Pfde1cb31,Other regions,7,1.5,5127,0.11,4,0.7
+P7d833826,Europe,1,13.5,10510,0.48,82,3.1
+P47203bc5,Other regions,5,2.2,2732,0.88,10,3.8
+Pe6881d97,Tilal region,2,2.8,1612,0.86,14,2.5
+P1745b2c5,Tilal region,15,0.1,225,0.63,1,1.5
+P547271ee,Other regions,2,1.6,1496,0.93,10,2.0
+P58490ac1,Other regions,4,1.8,1592,0.71,9,3.3
+Pd69afa57,Other regions,6,1.7,1338,0.87,15,2.9
+Pf20279a3,Other regions,5,2.4,1510,0.81,13,2.4
+P6d78cf20,Tilal region,11,0.1,194,0.7,0,1.5
+P4d4eb62a,Tilal region,14,0.2,424,0.85,1,1.2
+P42e177da,Tilal region,12,0.2,121,0.57,0,2.4
+P0b46e46e,Tilal region,14,0.0,156,0.68,3,1.0
+Pe6e377a0,Tilal region,11,0.2,231,0.56,0,1.2
+P577958c6,Other regions,15,0.0,318,0.87,2,1.3
+P99bf4dbc,Tilal region,9,0.3,380,0.69,0,1.0
+Pf5246174,Other regions,3,2.5,1988,0.94,12,2.5
+Pe6baa131,Other regions,13,0.4,254,0.77,0,1.1
+P26860014,Other regions,8,1.4,3454,0.31,7,0.3
+P7c90cff8,Other regions,3,1.4,1822,0.8,10,3.0
+P17888010,Other regions,2,1.0,1543,0.92,13,3.5
+Pbed26f7c,Tilal region,2,2.3,2243,0.82,9,1.3
+Pbc30e9e0,Other regions,1,6.0,16031,0.66,62,5.1
+P8847ea06,Europe,1,14.1,6357,0.52,147,4.2
+Pbcee7e45,Tilal region,17,0.2,185,0.84,2,1.4
+P93803880,Tilal region,12,0.1,138,0.87,2,1.3
+P5cf22fd4,Tilal region,9,0.4,193,0.71,3,2.1
+P22e9f7cd,Tilal region,9,0.1,100,0.85,1,1.2
+P9239d8a3,Europe,2,10.3,5664,0.44,58,3.8
+P1ba1ab1c,Europe,1,8.5,16615,0.27,57,5.6
+P2702eec2,Tilal region,14,0.3,361,0.7,1,1.1
+Pf27e2cf7,Tilal region,14,0.0,170,0.93,0,1.5
+Pedf1e4d7,Other regions,2,1.8,1673,0.79,11,1.8
+P47ce56c7,Other regions,1,6.5,19093,0.26,51,3.8
+P943df8af,Tilal region,12,0.3,151,0.82,1,1.2
+P0fbf5462,Tilal region,15,0.0,117,0.73,2,2.3
+P75f11a2a,Other regions,8,1.2,3224,0.11,3,0.6
+P7d9e7f79,Other regions,4,1.3,1202,0.76,4,3.7
+P14634dbf,Other regions,4,2.0,916,0.88,9,3.7
+Pa09b9c25,Other regions,2,3.2,1830,0.81,6,2.6
+Pfd95510a,Tilal region,13,0.2,202,0.66,1,2.4
+Pa014cb6a,Tilal region,12,0.5,191,0.79,1,1.1
+P386d75a8,Other regions,3,1.0,1230,0.76,17,2.3
+P81221ce6,Tilal region,15,0.0,233,0.92,3,2.4
+P8160bc65,Gulf,2,2.9,1819,0.75,14,3.6
+P6a847ba3,Tilal region,9,0.3,63,0.92,3,1.3
+P2cf65e6b,Other regions,5,2.6,1930,0.74,17,2.6
+P9f454126,Tilal region,8,0.0,132,0.89,3,2.2
+P14029563,Asia,1,6.6,9034,0.52,57,4.9
+Pb7c25ea1,Europe,1,8.4,16290,0.57,58,5.4
+P5b5b7eb3,Other regions,3,1.6,1627,0.98,8,2.2
+P811dd8a4,Other regions,7,1.0,2248,0.14,6,0.4
+P46b73a18,Asia,1,8.9,5896,0.22,52,3.8
+P5378d5da,Other regions,6,2.3,1647,0.81,14,3.1
+Pc184c071,Other regions,12,0.1,170,0.79,0,2.3
+Pf952e9e0,Asia,1,11.6,5563,0.23,103,5.2
+P4b8ded75,Gulf,5,1.2,2097,0.9,19,2.8
+P4936b522,Other regions,4,1.4,1611,0.24,2,1.5
+P100c31b9,Tilal region,17,0.1,294,0.77,0,2.5
+P8b9ccdba,Tilal region,6,0.0,209,0.67,2,1.3
+Pc8736d0e,Other regions,16,0.4,406,0.77,1,1.3
+Pb9f8c36b,Other regions,13,0.1,223,0.81,0,1.5
+P9bcd5de7,Tilal region,15,0.2,175,0.81,1,2.2
+P1664fd38,Gulf,3,1.8,1459,0.85,15,3.2
+P8486afd1,Tilal region,14,0.0,325,0.8,0,1.4
+P2834b088,Asia,4,1.8,2582,0.03,4,0.0
+P687a563e,Tilal region,10,0.2,130,0.71,1,1.4
+P1378a62f,Other regions,6,1.2,1476,0.05,6,0.6
+Pfbc01fe1,Tilal region,15,0.3,141,0.76,2,1.1
+Pd68e5bd1,Asia,4,1.7,2280,0.23,11,0.7
+Pa77e3f6c,Gulf,4,2.6,1367,0.91,10,3.6
+P08dd6167,Tilal region,6,0.4,259,0.64,1,2.1
+Pc6651915,Other regions,4,1.1,3183,0.23,5,0.9
+P3c99dc45,Tilal region,7,0.1,233,0.99,1,1.1
+Pfba0f12b,Other regions,10,0.0,151,0.76,0,1.4
+P80bc2769,Tilal region,10,0.2,198,0.83,0,2.4
+Pf99894d1,Tilal region,11,0.0,194,0.58,2,1.1
+P05ad99af,Tilal region,10,0.0,367,0.68,1,1.4
+P8ee7f217,Tilal region,10,0.0,269,0.59,0,1.2
+Pa4579d82,Other regions,4,1.9,2114,0.9,11,2.2
+P5ede84fc,Tilal region,11,0.2,201,0.73,0,1.4
+P539a1f61,Other regions,5,2.0,2556,0.14,6,0.4
+P369ecb6f,Other regions,12,0.0,245,0.81,0,2.3
+P10de2d74,Tilal region,12,0.3,113,0.77,2,1.0
+Pad375b1d,Tilal region,12,0.1,467,0.63,2,1.0
+P6567299a,Tilal region,4,3.9,3279,0.87,10,2.7
+P4c565eee,Other regions,2,1.5,2532,0.89,8,2.2
+P28914caf,Tilal region,10,0.4,165,0.61,1,3.5
+P809b15b0,Gulf,4,1.7,1363,0.89,16,2.1
+Pf9e00051,Other regions,10,0.3,230,0.88,0,2.3
+P72bdb8a9,Tilal region,8,0.2,320,0.83,1,1.1
+Pf443f65b,Asia,1,8.9,11332,0.46,62,4.5
+Pcee3ddb8,Other regions,2,2.0,2056,0.82,7,2.8
+P49d8fa25,Other regions,5,1.6,2781,0.89,16,3.3
+P5b63bb16,Other regions,3,2.9,1604,0.9,11,2.1
+P13bd3726,Other regions,9,0.0,251,0.69,3,1.2
+Pa8cec831,Tilal region,13,0.1,201,0.57,0,2.1
+Pfbc8ac21,Europe,2,12.4,11349,0.48,39,4.0
+Pf784cdf4,Other regions,2,1.5,1651,0.78,13,2.4
+P908c21a9,Tilal region,7,0.4,294,0.49,0,1.2
+Pe4c1a95a,Gulf,7,1.8,1673,0.08,5,1.1
+P59ae4ee1,Asia,1,7.7,13822,0.38,85,4.7
+P85523de7,Tilal region,7,0.0,182,0.71,1,1.4
+P47b3aa14,Other regions,7,1.2,2821,0.12,4,0.0
+Pde2ddeac,Tilal region,9,0.0,247,0.68,1,1.3
+P583327d6,Other regions,1,10.2,21843,0.51,126,5.3
+P75befa5a,Other regions,3,2.1,1736,0.91,13,2.0
+P643898e7,Other regions,4,1.0,1529,0.89,11,1.9
+P5171d678,Gulf,5,1.1,1427,0.96,10,2.2
+Pc9301536,Other regions,3,3.2,1431,0.86,18,2.4
+P76882ea5,Europe,1,6.3,10276,0.37,27,6.4
+P6420d1a5,Asia,5,1.3,3693,0.04,4,0.7
+Pbc5d27c0,Other regions,1,8.6,6472,0.18,50,5.3
+P22d187cf,Tilal region,12,0.1,167,0.61,0,1.2
+P95087916,Europe,1,5.0,6200,0.57,35,4.6
+Pa227a9d1,Other regions,3,2.3,1317,0.92,14,2.8
+P2bb27064,Tilal region,11,0.1,173,0.82,1,1.3
+Pdf4bc245,Asia,1,6.2,12826,0.24,90,5.0
+P569a6f7f,Asia,2,2.7,3083,0.65,8,2.6
+Pd677d097,Tilal region,10,0.1,287,0.52,0,2.2
+Pd684ca93,Tilal region,13,0.0,217,0.82,3,2.4
+Pe5fdb5e8,Tilal region,14,0.0,150,0.7,0,1.5
+P67679bae,Tilal region,9,0.0,194,0.77,0,1.3
+Pf6a112c6,Other regions,10,0.0,97,0.8,0,1.5
+Pc4c8f285,Other regions,9,0.0,213,0.4,3,1.4
+P0df5c507,Tilal region,14,0.4,307,0.62,2,1.5
+P93268c7e,Europe,1,11.1,5562,0.51,57,5.4
+P8e9ea920,Other regions,4,2.8,1995,0.82,5,2.0
+P097fba56,Other regions,4,2.5,2169,0.67,13,2.6
+Peeb1fbe4,Tilal region,9,0.1,183,0.61,4,1.1
+P144c4e17,Other regions,3,2.3,1490,0.67,13,3.3
+P3f8279dc,Europe,1,8.4,4147,0.24,136,3.9
+P42c3f1ab,Tilal region,9,0.2,283,0.72,0,1.1
+P7f790f06,Asia,3,2.8,1739,0.88,7,2.4
+P6104e195,Gulf,4,1.5,1668,0.92,15,2.3
+P8db02be0,Other regions,1,7.2,6632,0.27,26,6.7
+Pcd960729,Europe,1,11.7,6583,0.25,42,4.1
+P7dca1716,Europe,1,7.5,11625,0.24,36,5.9
+P3f5719f5,Other regions,3,2.7,1637,0.73,10,2.1
+P674968a2,Europe,1,11.1,12343,0.6,73,5.6
+Pf455c12e,Tilal region,13,0.2,198,0.62,1,1.1
+Pb7c45aef,Other regions,2,7.2,16156,0.63,97,6.5
+P2275a9fe,Other regions,7,1.9,2370,0.38,3,0.5
+Pbb27247b,Asia,1,11.2,11679,0.38,89,5.4
+P48eb5616,Other regions,2,2.3,1222,0.91,15,1.8
+P4e885391,Asia,6,1.9,2578,0.37,7,1.3
+P3bf2f20e,Europe,1,14.0,6529,0.22,25,5.4
+P77554a43,Tilal region,12,0.0,325,0.6,0,1.4
+Pd51615b7,Other regions,3,1.5,1350,0.66,12,2.2
+P99c2bcf9,Gulf,1,13.1,9019,0.33,55,5.5
+P3e717639,Other regions,4,2.3,1662,0.69,17,2.4
+P4662fb04,Tilal region,14,0.0,212,0.8,0,2.3
+P4c043817,Europe,1,5.0,8142,0.14,78,2.9
+Pcd56366f,Tilal region,8,0.0,471,0.87,1,3.3
+Pf89b3458,Asia,6,1.6,2480,0.16,6,1.0
+P087fc198,Tilal region,13,0.0,231,0.68,1,1.1
+P3f964c0f,Tilal region,12,0.0,263,0.48,2,1.3
+P1fa48fe5,Tilal region,13,0.0,176,0.72,1,1.2
+P22c43d18,Tilal region,13,0.1,338,0.6,2,2.1
+Pe2bcd9c1,Tilal region,12,0.0,297,0.76,1,3.4
+P79487f95,Tilal region,18,0.2,173,0.83,1,3.3
+P4ab5ad04,Other regions,6,1.6,3238,0.19,5,0.3
+P46f52cb6,Tilal region,13,0.3,295,0.89,1,1.2
+P75cd3aa5,Asia,1,10.0,9859,0.13,73,4.7
+P61abc517,Tilal region,3,2.8,2083,0.69,15,1.7
+Pc7e5f65f,Gulf,4,3.2,832,0.73,15,1.5
+P3bc8314b,Other regions,10,0.1,163,0.9,0,1.3
+P7cee3175,Asia,7,1.8,2116,0.05,8,1.2
+Pf16068b5,Tilal region,12,0.2,171,0.77,0,1.4
+Paf1b2839,Tilal region,5,1.7,4813,0.33,6,1.4
+Pe5b870c4,Other regions,5,2.4,1685,0.58,8,2.7
+P01d60b64,Other regions,10,0.1,130,0.7,1,1.1
+Pd84a632b,Europe,2,9.9,10606,0.3,58,6.9
+P98504aeb,Other regions,3,2.8,1210,0.87,14,2.7
+P91de9124,Tilal region,14,0.1,127,0.66,1,1.2
+P93ee8de5,Other regions,6,2.1,2030,0.86,18,2.1
+P91b49d20,Other regions,1,11.0,14277,0.58,35,4.7
+Pe8259f2c,Tilal region,9,0.1,274,0.75,0,2.1
+Pc6a55a83,Other regions,6,2.5,2720,0.74,13,3.7
+P11239a4f,Other regions,2,1.8,2217,0.8,18,2.1
+P091b4e28,Europe,7,1.4,2869,0.03,4,0.6
+Pdbe314c6,Gulf,1,8.6,16505,0.51,26,5.3
+Pde4727d4,Asia,5,1.0,2574,0.13,9,0.5
+Pe97cce36,Gulf,2,5.1,23769,0.16,86,6.5
+P007bb4ce,Tilal region,10,0.0,210,0.85,1,1.1
+P1dda9033,Asia,1,5.0,8634,0.59,69,3.9
+Pb2f91834,Other regions,10,0.1,207,0.62,1,2.5
+P6b070c36,Europe,1,10.0,12624,0.37,28,3.4
+P7b4060e0,Gulf,4,2.0,1977,0.82,16,2.3
+P738d203b,Gulf,1,8.2,14704,0.3,42,5.4
+Pc50dc5e9,Gulf,2,1.9,2572,0.74,10,2.2
+Pf21b831e,Tilal region,14,0.1,174,0.56,1,1.1
+P036882a8,Gulf,3,2.3,3022,0.94,16,1.7
+P158d435d,Asia,6,1.2,1685,0.1,7,1.2
+P1da72bc1,Tilal region,10,0.1,256,0.71,1,1.2
+P938b4394,Gulf,7,1.8,4493,0.02,8,1.0
+P73e63850,Tilal region,13,0.4,229,0.7,0,1.5
+P7dea2206,Other regions,9,0.0,155,0.83,0,2.3
+Pb68ac821,Tilal region,16,0.0,168,0.96,2,2.5
+P327f89d8,Other regions,3,2.8,1193,0.85,17,2.3
+Peb550cb1,Other regions,1,11.3,5095,0.22,63,4.6
+P36532f32,Other regions,4,2.4,1463,0.85,13,2.3
+P3bb56e5e,Other regions,9,0.1,229,0.75,1,1.1
+Pbf4a187e,Gulf,1,9.7,4595,0.08,69,3.5
+Pe930dc0a,Other regions,5,2.2,1822,0.9,4,2.8
+P2219e18c,Tilal region,14,0.2,247,0.58,0,1.5
+P1675c0a4,Europe,3,2.4,2665,0.3,5,0.7
+P5844b1a5,Other regions,3,2.5,1477,0.6,7,1.9
+P610cd777,Tilal region,11,0.0,177,0.59,1,1.4
+Pf4a5a233,Europe,1,10.4,12296,0.55,60,4.4
+P03bd1715,Tilal region,11,0.3,204,0.65,3,2.2
+P58bd480c,Other regions,1,5.3,9894,0.72,115,5.8
+P7fcca114,Tilal region,17,0.0,168,0.62,0,2.1
+P3350c0c4,Tilal region,13,0.4,215,0.67,1,1.4
+P58061d43,Other regions,1,8.1,9536,0.07,45,3.8
+P93c938fe,Tilal region,18,0.3,162,0.73,0,1.3
+Pc30c9b4b,Tilal region,9,0.3,273,0.75,0,1.3
+Ped416d9f,Tilal region,10,0.2,233,0.77,2,1.5
+P47e9c969,Asia,7,1.4,4244,0.32,4,0.8
+P2c20f1bc,Other regions,4,2.6,544,0.8,9,2.4
+Pa34c94fe,Other regions,4,1.6,1535,0.87,9,2.0
+P15d9e888,Tilal region,14,0.1,290,0.8,1,2.3
+Pc7bc7a2e,Asia,1,10.1,5789,0.69,119,4.7
+Pd8d65adb,Other regions,3,2.3,2329,0.81,16,2.6
+Pe0e048f7,Other regions,2,1.7,1408,0.96,10,2.5
+P8b8ec17d,Other regions,3,1.5,2134,0.86,12,3.2
+P13ac42ad,Other regions,6,2.0,2500,0.11,9,0.9
+P52cb6318,Gulf,3,3.1,1774,0.77,20,3.0
+Pa2bf059f,Gulf,2,2.2,1937,0.79,11,3.4
+Pd886faac,Other regions,9,0.1,269,0.62,1,4.1
+Pd510b5c5,Tilal region,8,0.2,294,0.78,0,2.0
+Pa9272ad2,Other regions,3,1.3,1585,0.64,13,2.3
+P727f7df3,Europe,1,7.6,16699,0.51,39,5.4
+Pb616efc2,Tilal region,9,0.4,208,0.94,2,2.5
+Pdd7d1090,Tilal region,17,0.0,356,0.76,0,2.3
+P061dba8a,Europe,1,10.8,4089,0.48,87,4.8
+P524c3d1b,Tilal region,15,0.4,304,0.75,0,2.3
+P498dbc17,Tilal region,11,0.3,222,0.84,2,1.3
+P9b0cd5f6,Tilal region,11,0.0,177,0.55,3,1.2
+P06e652b0,Gulf,3,2.3,2117,0.79,10,1.6
+Pcc95fc14,Other regions,3,2.0,1959,0.92,22,2.9
+P06cc4de0,Tilal region,16,0.2,356,0.59,1,1.1
+Pe0a20017,Tilal region,12,0.1,164,0.78,1,1.2
+P5e36336a,Gulf,6,3.3,1547,0.73,7,2.0
+P47f586e8,Asia,1,9.0,6203,0.31,91,5.0
+P7420e789,Asia,1,10.8,13085,0.33,59,6.8
+Pc394bcbd,Other regions,1,15.5,11074,0.23,40,5.1
+P8bdf48b4,Gulf,3,3.2,1313,0.83,17,2.2
+P886f27de,Other regions,5,3.2,1394,0.75,12,2.4
+Pca97b990,Other regions,6,1.0,3635,0.35,3,0.5
+Pc445c0b9,Asia,9,1.7,1325,0.05,5,0.0
+Pf4bf64fa,Tilal region,7,0.1,257,0.39,2,2.0
+Pfeee7f55,Gulf,1,7.3,9303,0.29,38,2.9
+P8d1adde6,Gulf,3,2.5,1431,0.93,13,2.8
+P056d12ce,Tilal region,14,0.1,225,0.73,1,1.2
+Pb0b8afcf,Other regions,13,0.2,200,0.51,0,1.1
+P76735d31,Europe,1,5.0,10295,0.38,43,4.4
+Pdb08c282,Tilal region,17,0.3,301,0.97,2,1.3
+Padbe5c9d,Gulf,5,2.5,2111,0.78,16,2.3
+P9d89c0e2,Tilal region,11,0.0,189,0.51,2,1.3
+P1a738bea,Asia,7,1.9,1149,0.01,10,2.0
+P414197dc,Tilal region,9,0.3,159,0.72,0,2.0
+P27c0247d,Asia,6,1.5,2544,0.05,2,1.2
+P40a1f54b,Other regions,4,2.0,2005,0.86,10,2.6
+P13151a1f,Tilal region,6,1.2,2789,0.14,10,2.0
+Pa7a9491f,Asia,3,1.9,1555,0.75,8,2.2
+P215706bf,Tilal region,15,0.1,246,0.69,0,2.1
+Pc3a40451,Other regions,3,1.8,3384,0.66,21,2.1
+Pefe98f03,Other regions,4,2.8,1249,0.93,13,3.2
+Pd8e610e2,Gulf,4,1.2,1619,0.83,12,1.8
+Pbd1647b6,Other regions,5,3.4,1602,0.82,8,3.3
+Pc16031ee,Other regions,4,1.3,2086,0.93,15,2.1
+Pa5f080bf,Gulf,3,1.6,1093,0.94,6,2.0
+P3b247db3,Other regions,9,0.0,216,0.83,2,2.3
+P5e5bc005,Gulf,3,2.4,1311,0.95,12,2.4
+P4416a62d,Other regions,13,0.2,180,0.53,1,1.0
+Pb9fb829f,Tilal region,14,0.2,337,0.79,3,1.2
+P64756953,Tilal region,12,0.5,186,0.71,0,2.5
+Pe388fc14,Tilal region,9,0.1,160,0.66,1,1.1
+Pa6b44da0,Tilal region,7,1.0,804,0.2,8,0.3
+Pffea86fb,Gulf,1,10.7,9618,0.37,33,4.4
+P8798686a,Other regions,4,2.2,2300,0.74,11,1.5
+P169bf631,Gulf,5,1.6,1380,0.08,6,0.0
+P6c0a641a,Asia,6,1.0,5016,0.07,4,1.8
+Ped77c967,Europe,2,10.5,5415,0.45,68,5.5
+P01937d54,Asia,1,8.1,9514,0.11,86,4.8
+P2038f999,Other regions,6,2.0,1421,0.76,15,1.7
+P1c16d2c8,Europe,1,7.4,12844,0.28,111,3.7
+Pf69b40d6,Other regions,3,2.3,1252,0.91,7,2.3
+P345f1abf,Other regions,6,1.3,2040,0.02,6,0.9
+P3bbc095e,Asia,2,7.5,4527,0.35,89,5.5
+P870aa682,Tilal region,11,0.2,238,0.78,0,1.4
+P081f561c,Europe,1,6.4,4223,0.31,113,4.5
+Pd4793301,Europe,1,11.2,6599,0.42,75,4.8
+P3b2e1798,Tilal region,12,0.4,261,0.85,0,1.4
+P51e93485,Tilal region,14,0.0,184,0.88,1,3.1
+Pacdbf912,Tilal region,10,0.3,124,0.74,1,1.1
+Pbbada2bb,Other regions,5,2.6,832,0.76,14,2.8
+Pea19177c,Tilal region,11,0.0,296,0.36,3,1.2
+P7810f3ce,Tilal region,13,0.1,181,0.89,3,1.1
+P6a274904,Other regions,1,7.9,13095,0.6,106,3.5
+Pfcd53b79,Other regions,4,2.2,2708,0.72,11,2.8
+P485830b9,Other regions,3,2.8,2579,0.96,14,2.5
+P19b9bf33,Tilal region,15,0.1,203,0.5,1,1.2
+P3a40c695,Asia,2,7.1,13404,0.48,32,5.7
+Pe04d2ab3,Tilal region,11,0.1,197,0.7,1,1.0
+P3e854918,Asia,6,1.6,2305,0.01,5,1.1
+P51a02866,Other regions,10,2.4,3311,0.24,4,1.3
+P8185df85,Tilal region,13,0.2,252,0.73,1,1.3
+P332016fd,Other regions,5,1.0,1155,0.74,11,2.6
+P13a884ba,Gulf,3,1.5,1163,0.73,9,2.1
+P44f77346,Other regions,4,1.8,718,0.94,12,2.4
+P0041a985,Tilal region,16,0.4,143,0.94,1,1.4
+Pad8facae,Tilal region,18,0.0,302,0.73,0,1.4
+Pe03c56f8,Other regions,1,7.5,10593,0.33,36,6.0
+Pbe9cb42d,Other regions,4,2.5,1488,0.79,14,1.6
+P151a847c,Other regions,3,1.3,1789,0.63,9,3.0
+P01ffcd4d,Tilal region,14,0.3,350,0.65,1,1.2
+P2cd44e78,Other regions,1,5.5,13763,0.35,39,5.0
+Pd375e9a2,Asia,1,13.1,8818,0.61,55,5.8
+Pcdd24fb7,Asia,7,1.0,2009,0.46,5,1.0
+P1118e605,Tilal region,12,0.0,271,0.77,1,1.1
+Pc68e4ef2,Europe,3,1.8,1435,0.06,6,0.6
+P931d4433,Other regions,3,1.5,1871,0.83,12,3.3
+P0b45e223,Tilal region,11,0.2,190,0.78,2,1.3
+Pb43c6518,Tilal region,14,0.3,204,0.69,1,1.5
+P1305da32,Tilal region,12,0.0,169,0.79,1,1.3
+P16156068,Tilal region,7,1.0,1563,0.38,2,1.2
+P7e44ebcd,Asia,1,8.4,3484,0.13,23,6.1
+P425ad355,Other regions,5,1.7,1553,0.68,12,2.5
+P58912738,Other regions,5,2.2,1448,0.77,16,1.7
+Pcb3f25f3,Other regions,3,2.1,3161,0.72,9,2.6
+P62225b65,Tilal region,14,0.0,188,0.78,0,1.2
+Pe65ffc63,Asia,1,8.7,6024,0.43,41,4.8
+P30dc0468,Tilal region,15,0.0,361,0.68,0,1.4
+P2d73ce50,Tilal region,9,0.2,238,0.78,1,1.3
+P91fd8326,Other regions,5,1.1,2865,0.26,8,0.7
+P4880a243,Other regions,4,1.2,2331,0.86,8,2.7
+P7e8d9954,Tilal region,13,0.0,247,0.82,0,2.3
+Pfae9e76a,Tilal region,7,0.0,245,0.87,1,1.1
+Pdd62c8eb,Tilal region,10,0.0,182,0.51,0,1.1
+P20658cd1,Other regions,6,1.4,3934,0.16,7,0.4
+P3b27780c,Other regions,2,6.5,7656,0.44,106,5.8
+P1e661225,Gulf,1,9.1,8757,0.56,57,7.1
+P270c07c0,Europe,1,11.1,5658,0.66,55,6.3
+P074c588f,Tilal region,12,0.3,377,0.67,1,1.1
+Pe43e2193,Asia,6,1.5,1900,0.29,5,0.6
+P2a479b58,Gulf,3,3.1,2673,0.96,12,2.8
+P8d40c53c,Asia,1,8.1,7410,0.31,74,6.4
+Pa477ddc8,Asia,9,1.8,1555,0.19,5,0.2
+Pf8bf2ea6,Tilal region,8,1.4,2877,0.04,4,0.9
+Peea09ae6,Other regions,3,2.1,3038,0.88,9,2.2
+Pfb6fa504,Tilal region,15,0.1,241,0.66,3,1.1
+P7ddd743d,Tilal region,12,0.1,161,0.61,2,1.5
+P354a885f,Other regions,4,2.8,1853,0.94,7,2.7
+P519185da,Other regions,4,2.1,2194,0.89,17,2.9
+P97663575,Tilal region,12,0.3,316,0.88,2,4.3
+Pb8383ec0,Other regions,2,2.5,1235,0.67,19,2.8
+Pd5b92abf,Other regions,1,12.6,6873,0.31,123,5.4
+Pc674d014,Other regions,8,1.6,2103,0.17,6,0.9
+P40cd94fa,Gulf,6,1.3,2629,0.34,4,0.8
+P6ab74ac5,Other regions,10,1.0,2479,0.09,3,0.2
+Paa751d3c,Asia,1,8.9,9633,0.47,59,6.4
+P88329345,Other regions,11,0.0,191,0.67,1,1.4
+P33de9404,Other regions,14,0.3,124,0.72,1,2.1
+Pec0b7991,Tilal region,9,0.1,140,0.75,1,1.3
+Pb062c7be,Gulf,5,2.2,966,0.79,13,2.8
+Pf86634cf,Europe,2,8.5,8445,0.26,104,5.1
+Pbdfabf3b,Tilal region,8,0.2,91,0.88,0,1.4
+P3deacd4b,Gulf,2,2.3,2253,0.67,14,3.8
+P813f1a72,Tilal region,12,0.0,230,0.96,0,2.2
+Pb6592266,Tilal region,10,0.1,128,0.91,1,3.4
+Pdc7f724f,Gulf,3,1.3,2917,0.76,13,2.6
+Pca375ff1,Asia,1,7.8,8035,0.26,64,6.5
+P5c86b3a1,Other regions,13,0.1,318,0.93,2,2.4
+Pa30c2aeb,Tilal region,11,0.2,177,0.79,1,2.2
+Pe9b83c8f,Other regions,2,2.5,3212,0.93,22,3.5
+Pdcdc0114,Tilal region,13,0.0,251,0.7,0,1.4
+Pf5d3dbf6,Gulf,5,2.9,2001,0.94,18,2.3
+Pf65918dc,Tilal region,12,0.0,189,0.66,0,2.4
+Pb5098fa6,Tilal region,9,0.0,128,0.9,1,1.3
+Pbf24b16a,Other regions,8,1.0,2271,0.05,3,0.2
+P2b03629d,Asia,1,6.0,13914,0.46,162,3.8
+P99f9fab9,Tilal region,12,0.0,145,0.67,4,1.1
+P87237f19,Other regions,13,0.2,199,0.83,1,2.3
+P2b969bdd,Other regions,3,1.1,1651,0.79,10,2.2
+P962752a2,Asia,2,1.8,1578,0.98,12,2.9
+P89962e9f,Asia,4,1.0,1315,0.62,15,3.3
+P4e0060a5,Other regions,3,3.0,2208,0.75,9,2.9
+Pc1c23ca3,Other regions,11,0.1,286,0.41,0,2.1
+Pf889b08d,Other regions,4,1.6,3075,0.0,2,0.6
+Pf9ed5be1,Other regions,11,0.3,280,0.95,1,1.2
+P807873c3,Other regions,7,1.7,1990,0.86,11,2.1
+Pe05130d0,Other regions,4,1.8,2258,0.88,10,2.6
+P6482342c,Tilal region,13,0.0,310,0.81,1,1.0
+P82006b47,Other regions,3,1.6,2349,0.9,6,2.4
+P9575e695,Other regions,5,2.5,1575,0.99,13,3.9
+P55aad47e,Other regions,6,2.5,1754,0.76,9,1.7
+P13691e75,Tilal region,4,2.2,1685,0.18,4,1.5
+P37fb5cfb,Other regions,6,2.2,2076,0.95,13,2.0
+P290b526c,Tilal region,11,0.2,161,0.85,1,2.2
+Pf6b33c4c,Tilal region,15,0.1,125,0.65,2,1.1
+P6fefbcc1,Asia,2,9.2,12058,0.51,50,4.6
+P2a01614c,Tilal region,16,0.1,215,0.66,1,1.1
+P812ab458,Other regions,4,1.6,1498,0.83,16,3.2
+P05061ead,Tilal region,9,0.1,190,0.8,0,2.3
+P4d2f4bec,Other regions,11,0.2,178,0.7,1,1.4
+P03f79198,Tilal region,15,0.3,334,0.7,1,1.0
+P6f094380,Other regions,9,0.2,241,0.88,3,1.2
+Pacc100f4,Other regions,3,1.6,1281,0.73,9,2.5
+P2c372df2,Tilal region,10,0.1,208,0.62,1,2.2
+Paba97f97,Other regions,2,12.0,15364,0.4,90,4.5
+P3e487854,Tilal region,14,0.4,102,0.7,2,1.3
+Pfa73d6f3,Other regions,7,3.3,1038,0.87,20,3.0
+P7d9321f2,Other regions,5,1.0,4128,0.17,7,0.9
+Pa0584855,Tilal region,11,0.3,168,0.89,3,1.4
+Pf8a66744,Other regions,6,1.0,3790,0.44,0,0.1
+Pda88ef4c,Europe,1,8.5,6418,0.25,37,4.9
+P8c6adb38,Gulf,2,2.2,2046,0.86,13,3.3
+Pca282d30,Other regions,2,2.7,1841,0.74,7,2.6
+P9445db14,Asia,7,2.3,2626,0.07,5,1.3
+P856f82b6,Other regions,11,0.1,326,0.77,0,1.2
+P3601ddb8,Tilal region,12,0.0,407,0.83,2,2.1
+P8dda744c,Gulf,3,2.5,984,0.73,10,2.6
+P6d2b9569,Tilal region,12,0.0,142,0.87,0,1.2
+Pa7b20071,Asia,8,1.6,2052,0.06,3,0.7
+P1bce6c36,Tilal region,17,0.0,588,0.61,1,1.2
+P6dde02dc,Other regions,11,0.1,232,0.9,2,1.4
+Paee8bdd0,Other regions,4,1.1,3014,0.13,10,1.3
+P2bc10bd6,Tilal region,14,0.0,237,0.58,2,2.3
+P10569bb0,Gulf,5,1.5,3310,0.95,14,2.5
+P3ead0dcc,Tilal region,14,0.4,295,0.74,2,1.3
+P00d58b0c,Other regions,3,3.0,1582,0.93,10,3.6
+Pa71fee4b,Tilal region,11,0.1,137,0.49,2,1.0
+P520d7541,Tilal region,8,0.0,117,0.6,1,1.5
+Pe1332125,Other regions,5,3.0,1694,0.86,8,2.2
+Pa0af93c2,Europe,2,6.5,16669,0.39,32,5.5
+P36670a29,Other regions,8,2.3,3899,0.16,6,1.3
+P62351cd7,Tilal region,8,0.0,140,0.74,2,2.3
+P3298ad95,Tilal region,13,0.1,523,0.83,2,1.2
+P0b9ba4f2,Other regions,3,2.3,2212,0.75,17,1.9
+P1996bec4,Europe,1,11.6,16780,0.34,71,5.3
+P358cf223,Europe,6,1.1,2918,0.39,4,0.7
+P4db16a07,Tilal region,16,0.5,174,0.8,1,1.1
+P7df993f0,Tilal region,13,0.2,223,0.86,0,1.1
+P096b86d9,Other regions,1,9.6,5562,0.3,99,5.0
+Pc7e5fd7a,Other regions,13,0.0,145,0.42,2,2.4
+Pc8f75235,Asia,2,9.1,5284,0.34,56,4.1
+P5bafcec2,Europe,1,10.1,7321,0.23,67,3.8
+P4119a2ec,Gulf,2,1.7,3014,0.83,19,1.5
+P1626185c,Tilal region,10,0.1,158,0.84,1,2.0
+P29b012c5,Other regions,4,2.2,2541,0.1,3,0.9
+P1c3f8ba1,Tilal region,14,0.1,390,0.48,0,1.4
+Pf76d560b,Tilal region,11,0.2,230,0.68,1,1.4
+Pb9df248c,Gulf,1,9.2,3778,0.48,65,4.6
+Pd5843741,Gulf,5,2.7,2371,0.95,2,3.0
+P5df51193,Tilal region,11,0.2,187,0.75,1,2.1
+Pcc24ef4e,Other regions,16,0.1,308,0.56,3,1.2
+P08b7b389,Other regions,2,2.0,1984,0.68,11,2.4
+Pa1c27241,Europe,2,8.0,14156,0.41,91,4.6
+P902e5742,Europe,2,10.7,6077,0.65,102,5.4
+Pe5c6193b,Tilal region,11,0.2,361,0.79,3,1.3
+Pa1dec368,Other regions,3,1.7,1823,0.32,6,1.7
+Pfb2a3875,Tilal region,14,0.3,187,0.69,0,2.4
+Pd53da588,Other regions,10,0.0,178,0.77,2,1.1
+P9a379378,Other regions,1,11.2,6107,0.42,34,2.0
+Pdfcd4934,Other regions,3,2.0,1849,0.55,17,2.1
+P4d323981,Other regions,2,1.4,1648,0.88,11,2.7
+P3290726a,Gulf,2,3.4,1314,0.71,12,3.9
+P28500655,Tilal region,8,0.0,369,0.59,1,2.0
+P481ffdd1,Tilal region,13,0.1,128,0.62,1,1.1
+Pe087f98b,Gulf,2,5.0,13192,0.52,61,4.9
+P202617d8,Tilal region,18,0.1,163,0.62,2,1.5
+P5718b6fb,Asia,1,7.0,6556,0.45,102,4.3
+Pb96083bd,Asia,2,9.4,10391,0.54,71,5.7
+P076ff386,Tilal region,9,0.1,386,0.82,1,1.2
+P66a699f5,Other regions,5,2.5,1343,0.93,13,2.3
+P5d61488c,Tilal region,8,0.2,178,0.55,2,1.2
+Pe702eefe,Tilal region,14,0.3,168,0.58,4,1.0
+P2c6db49f,Other regions,1,10.6,11089,0.58,55,3.3
+P6c937425,Other regions,1,9.9,12181,0.35,21,5.4
+Pdfcc2047,Tilal region,10,0.0,134,0.7,0,1.1
+P753c33e7,Asia,4,2.9,1627,0.84,16,2.5
+Pf49cff01,Other regions,3,2.4,1603,0.92,17,2.7
+P2348aea0,Tilal region,15,0.0,369,0.72,0,1.4
+P6405e880,Asia,1,9.7,19641,0.33,57,4.2
+P7795b28a,Other regions,5,1.9,2171,0.76,14,2.6
+P9f0cf789,Asia,2,7.9,9089,0.2,70,5.4
+P5fff67bb,Asia,1,9.7,4551,0.45,50,2.8
+P8fe66696,Tilal region,14,0.0,294,0.73,0,2.3
+P0edeec99,Tilal region,13,0.1,288,0.7,1,1.2
+P0e1628ab,Other regions,3,2.4,2357,0.78,20,3.1
+P58845a8f,Europe,1,8.2,18276,0.48,30,4.0
+Pb66cac6d,Other regions,3,2.1,2357,0.55,8,2.5
+P8571c91f,Tilal region,10,0.2,351,0.78,1,2.3
+Pc21d7852,Europe,1,10.3,8929,0.35,76,5.6
+Pc609b487,Other regions,3,2.8,2224,0.78,14,2.9
+P96990a74,Other regions,6,1.3,1944,0.22,5,0.6
+Pe539cf48,Gulf,2,2.1,1912,0.92,15,2.5
+P20ca95aa,Other regions,5,2.1,1937,0.82,14,3.1
+P7d2e4e2a,Other regions,3,2.7,1445,0.81,13,3.3
+P739df5a4,Europe,1,12.2,9150,0.33,46,5.8
+P2270708c,Europe,1,11.4,11891,0.57,45,6.0
+Pedd9d498,Tilal region,12,0.0,269,0.82,1,2.2
+P00348569,Asia,5,2.3,1728,0.27,5,0.8
+P55c1de92,Other regions,2,2.2,1784,0.89,5,3.2
+Pc1e98351,Other regions,16,0.1,332,0.62,1,2.2
+P814d28e2,Other regions,5,2.3,2886,0.78,7,2.8
+P45a8e9e6,Other regions,5,1.3,1330,0.84,14,1.4
+P511ea01c,Other regions,3,1.5,1458,0.96,8,1.8
+Pb4b23b82,Tilal region,12,0.1,414,0.89,0,1.3
+Pd5c34795,Other regions,3,1.0,986,0.55,8,2.4
+Pe77c20ea,Tilal region,13,0.1,349,0.73,0,1.2
+P52e6007e,Europe,2,10.6,8851,0.1,43,3.2
+Pf7800569,Tilal region,16,0.1,242,0.65,2,1.3
+P94fcda75,Other regions,2,2.5,1322,0.89,11,2.3
+P202833f1,Other regions,10,1.9,4322,0.31,5,0.4
+Pdd8adc71,Asia,3,1.8,2352,0.92,17,4.1
+P11c23368,Tilal region,17,0.1,260,0.74,0,2.4
+Pd47fb312,Other regions,5,1.2,4106,0.17,6,0.7
+P88096cf8,Other regions,1,11.6,16577,0.54,63,5.6
+P550416a3,Other regions,4,1.0,1384,0.11,9,0.8
+Pafb3152c,Tilal region,20,0.3,264,0.78,0,1.2
+P73170010,Tilal region,13,0.0,239,0.52,1,1.3
+P788adec9,Other regions,3,1.4,717,0.72,13,2.9
+P6e1f8ecd,Tilal region,11,0.2,252,0.91,0,2.1
+P55c68aba,Other regions,10,0.0,232,0.95,0,1.1
+P198051f4,Tilal region,10,0.3,330,0.65,3,1.1
+Pf27545ff,Other regions,3,2.5,2544,0.9,12,2.6
+P913ba20c,Gulf,2,2.2,1686,0.8,14,3.2
+P12299dd5,Tilal region,8,0.1,337,0.8,0,2.2
+Paf8fb2a5,Tilal region,15,0.2,297,0.85,1,2.1
+Pc67ff011,Gulf,3,2.5,1855,0.93,7,2.0
+Pae1566f6,Gulf,1,6.5,9802,0.64,40,4.0
+Pe48b4ed5,Other regions,11,0.0,271,0.71,2,2.0
+P95a6a1ca,Tilal region,14,0.4,159,0.64,0,2.0
+Pbd720b48,Other regions,5,1.5,3525,0.24,8,0.7
+P2e8d96f7,Asia,4,1.4,4723,0.15,10,1.3
+Pc686de8a,Asia,2,1.2,2158,0.79,11,3.0
+Pa7441e9d,Europe,2,10.9,6211,0.23,70,6.1
+P07e4d748,Other regions,5,2.3,1170,0.94,12,2.7
+Pef15b8f3,Tilal region,9,0.4,349,0.89,0,2.0
+P4f2a1bc2,Other regions,4,1.9,1563,0.57,10,2.4
+P4854631c,Other regions,6,2.6,1314,0.8,13,2.0
+P2179721e,Gulf,6,1.7,3048,0.19,8,0.0
+Pa63af645,Europe,1,9.6,8680,0.6,56,4.6
+P68b71f1c,Tilal region,13,0.1,283,0.59,2,1.1
+P4beb3759,Gulf,4,2.8,1517,0.62,12,3.7
+P318b249b,Tilal region,7,0.2,180,0.51,1,1.4
+Paf09e135,Tilal region,17,0.4,225,0.66,0,1.4
+P32e63d20,Other regions,1,7.7,9878,0.52,72,4.8
+Pc4bc6429,Tilal region,17,0.4,271,0.85,2,3.5
+Ped343db0,Europe,2,9.7,9087,0.36,44,5.5
+P5a3b46eb,Tilal region,10,0.0,112,0.92,2,3.2
+P52365947,Tilal region,8,0.2,274,0.56,1,1.3
+Pb4dc2203,Tilal region,9,0.1,121,0.71,2,1.4
+P5795e67f,Tilal region,12,0.1,145,0.86,2,2.1
+P27d5058d,Tilal region,12,0.0,149,0.91,1,2.0
+P0fe4b56a,Asia,2,9.2,5353,0.19,44,4.3
+P34264df3,Asia,4,1.5,2687,0.2,8,0.9
+P09a08491,Other regions,3,2.8,2786,0.92,14,3.6
+Pb24b9911,Other regions,5,1.9,1505,0.98,9,2.8
+P1442cd68,Asia,1,9.0,11168,0.31,107,4.8
+P0c2500a4,Europe,1,13.8,9662,0.28,49,4.6
+P3699c176,Tilal region,11,0.1,454,0.71,0,1.4
+P77881101,Gulf,3,2.2,1972,0.68,11,2.8
+P7ffcced7,Gulf,5,1.7,3181,0.05,7,0.6
+Pdae9fb1f,Tilal region,9,0.0,210,0.85,1,1.2
+Pe35fe392,Other regions,3,2.6,1649,0.7,7,2.6
+Pd973ab72,Other regions,3,2.1,1671,0.79,9,1.2
+P34746830,Other regions,1,12.1,13711,0.3,68,3.1
+P4aaf1e03,Tilal region,14,0.0,185,0.73,0,4.1
+Paf7bc44d,Other regions,7,1.3,2334,0.84,14,1.9
+P1f663546,Tilal region,12,0.2,441,0.67,4,2.2
+P31e62e45,Tilal region,16,0.0,291,0.86,0,2.0
+Pe76d9279,Other regions,4,1.5,1982,0.68,14,2.0
+P19741f3e,Gulf,2,2.5,1299,0.91,8,3.9
+P4f76a892,Other regions,3,2.1,1703,0.84,12,2.3
+Pf07ebdf1,Other regions,6,1.0,2407,0.11,2,1.1
+P09ca731f,Tilal region,12,0.2,184,0.57,1,1.2
+P6dbdd1b7,Asia,4,2.6,1088,0.77,7,2.5
+P97e5e1b2,Other regions,7,0.2,214,0.55,3,1.3
+Pe5e9c8ab,Tilal region,11,0.1,253,0.71,0,1.5
+P96b62466,Other regions,8,2.1,1609,0.2,5,1.5
+Pa04f8c9f,Tilal region,9,0.2,229,0.53,0,1.5
+Paf535cbb,Gulf,7,1.4,2827,0.07,5,1.0
+P55cca1f6,Other regions,11,0.2,218,0.66,0,1.2
+Pa3ec7404,Other regions,5,2.5,2163,0.77,10,3.2
+P7980f518,Tilal region,13,0.0,147,0.67,2,1.2
+P8383a103,Gulf,4,2.0,2754,0.88,14,2.6
+Pc88e5c9b,Tilal region,14,0.3,159,0.8,0,1.2
+P91ca539b,Tilal region,4,1.7,1163,0.22,3,1.3
+P6fcec983,Gulf,2,11.7,7732,0.25,109,4.8
+Pe821e0ec,Tilal region,12,0.2,374,0.88,1,1.0
+P73b67bc3,Other regions,2,2.6,1161,0.85,12,2.9
+P9f5f3de5,Tilal region,13,0.0,277,0.8,1,2.4
+P5f83299f,Other regions,12,0.0,339,0.87,1,2.1
+Pabf69072,Gulf,1,8.7,8630,0.08,29,5.3
+P28708daf,Other regions,4,2.7,2740,0.53,14,2.4
+P3c17b3e8,Asia,2,2.7,1650,0.93,9,2.4
+P783487fb,Tilal region,3,2.2,2179,0.96,9,3.4
+P82c62702,Tilal region,11,0.1,324,0.65,0,1.1
+P08d7f1dd,Europe,2,10.9,7408,0.46,47,4.8
+Pe7a7993e,Asia,6,2.0,2165,0.21,8,1.4
+P007a9281,Asia,10,2.1,1845,0.07,8,1.4
+Pf1696881,Other regions,3,2.7,3629,0.78,14,2.5
+P1c9fa76f,Other regions,5,1.5,1912,0.85,12,2.4
+P6e1e775d,Gulf,5,2.5,2335,0.91,11,3.1
+P00624021,Tilal region,12,0.1,199,0.63,1,2.2
+Pf2eb9ccc,Gulf,1,5.0,9945,0.47,92,4.8
+P08e847be,Tilal region,8,0.2,181,0.3,1,1.4
+P0a8ae948,Other regions,2,2.8,1514,0.83,12,2.7
+P67b91d8e,Asia,1,8.7,3861,0.35,76,5.7
+P5cd67ab1,Gulf,4,3.0,1791,0.91,15,2.0
+P843d7cca,Other regions,12,0.0,247,0.75,1,3.3
+Pec014077,Tilal region,12,0.0,159,0.78,2,1.0
+Pb55532f6,Asia,6,1.7,4019,0.6,3,1.1
+Pb7279585,Asia,3,2.5,1433,0.93,6,2.7
+Pad869f06,Other regions,2,2.7,1373,0.88,17,2.8
+Pa11ca785,Tilal region,4,1.9,3054,0.87,10,2.5
+P7bd7ee4a,Asia,1,10.2,12556,0.15,24,5.1
+P9a42cffa,Gulf,2,1.5,2427,0.95,10,2.0
+Pa32cd1f4,Gulf,4,2.6,1238,0.92,22,3.1
+Pae537ae9,Europe,1,6.5,12222,0.53,26,5.0
+Pa2a2a8f0,Other regions,1,6.3,5502,0.74,156,4.5
+P922e4f57,Other regions,10,0.0,181,0.7,0,1.4
+P2e66b87d,Tilal region,15,0.1,141,0.8,2,1.1
+P0b19404f,Tilal region,8,0.1,177,0.66,1,3.4
+P9d307564,Tilal region,7,0.2,141,0.92,0,1.4
+P5c0a6295,Tilal region,14,0.1,273,0.66,1,2.4
+P562d3b0b,Asia,1,13.9,9641,0.52,48,3.5
+P465afdf5,Asia,5,1.6,1499,0.91,14,1.5
+Pecb1cf97,Tilal region,11,0.1,341,0.57,2,2.4
+P258a0ed3,Gulf,6,1.3,2611,0.31,3,1.2
+Pbe5fb65b,Gulf,1,8.4,16112,0.38,73,4.5
+Pd3c53047,Other regions,5,2.1,3197,0.93,10,2.9
+P33fc2571,Other regions,12,0.4,205,0.63,0,1.1
+P69613281,Tilal region,12,0.6,307,0.74,0,2.2
+Pfef8b4a5,Other regions,10,0.0,290,0.79,4,1.3
+Pe889d0fc,Gulf,1,9.5,9020,0.29,115,4.5
+Pfe0f0644,Other regions,4,1.3,1768,0.17,9,1.0
+P6742a2d5,Other regions,3,1.7,1773,0.9,12,2.3
+P998dd29d,Tilal region,12,0.0,262,0.92,0,1.4
+Pc0573f1e,Other regions,4,2.1,2000,0.66,14,2.7
+P9407f1f2,Other regions,4,2.5,1347,0.72,15,2.7
+P0776572f,Other regions,3,2.4,1265,0.77,11,3.1
+Pb22c635e,Tilal region,8,0.0,177,0.74,1,3.0
+P4c5a8e7d,Europe,9,1.0,1923,0.32,2,0.9
+P1eba0e78,Tilal region,8,0.4,180,0.59,2,1.2
+Pbbb72847,Other regions,3,2.1,1717,0.76,17,2.4
+P9655fc84,Other regions,2,7.5,7874,0.71,55,5.8
+Pab3a5b13,Tilal region,6,2.2,1218,0.82,13,2.4
+Pa7756378,Other regions,1,8.7,9198,0.12,27,4.3
+P7564b6e3,Tilal region,13,0.2,190,0.85,0,1.3
+P55169038,Other regions,17,0.1,277,0.53,2,1.5
+Pee323bfb,Tilal region,12,0.2,152,0.58,0,2.1
+P6c45ec26,Other regions,1,6.9,7721,0.2,123,4.8
+Pfb3849a6,Other regions,4,2.4,1913,0.92,14,3.1
+P44cd9079,Other regions,2,2.8,2180,0.93,16,2.6
+Pb1d674ea,Europe,1,11.0,10833,0.5,65,3.3
+P753c47c1,Gulf,5,2.5,2008,0.76,10,4.1
+P54d526b5,Asia,7,1.5,3594,0.2,4,0.1
+P86b57840,Tilal region,13,0.0,263,0.72,0,1.3
+P14891ec9,Gulf,5,1.8,1680,0.87,11,2.7
+Paceb119d,Tilal region,12,0.1,178,0.59,1,1.4
+Pbe08f664,Other regions,1,5.0,13215,0.36,44,5.0
+P272f9ac1,Other regions,3,2.7,1158,0.76,9,3.6
+Pdc7ab164,Tilal region,13,0.3,265,0.58,0,1.4
+P1fa1f8a8,Tilal region,13,0.1,157,0.9,2,1.5
+Paaa331f3,Gulf,2,10.8,7509,0.47,74,4.1
+P65b0ec74,Other regions,5,2.3,2543,0.99,18,2.7
+P38e57072,Tilal region,15,0.0,367,0.82,1,1.4
+Paff7721d,Tilal region,7,0.1,227,0.56,1,1.1
+P680a3a3d,Other regions,1,10.8,8666,0.26,45,4.0
+Pdd254c88,Tilal region,12,0.0,230,0.75,0,1.4
+Pe9578325,Tilal region,13,0.0,452,0.5,0,1.3
+P1e0fefc1,Other regions,13,0.0,192,0.88,0,1.1
+Pa74f5d69,Tilal region,16,0.2,133,0.94,1,1.1
+Pe4481aaf,Other regions,2,2.8,1803,0.92,12,3.1
+P66d51f5e,Other regions,4,2.6,1607,0.73,11,3.4
+P9d981db7,Tilal region,9,0.2,333,0.84,1,1.1
+Pa1a2de22,Asia,1,8.9,10510,0.36,83,6.1
+P1bf6fa36,Other regions,1,8.0,7881,0.21,149,5.9
+P2ba09201,Tilal region,15,0.0,279,0.48,1,1.2
+P2812e514,Asia,2,2.3,2426,0.77,9,1.6
+P900d949e,Asia,6,1.8,2811,0.27,8,0.5
+P033731fe,Tilal region,12,0.1,217,0.62,1,1.1
+Pe6de467a,Tilal region,17,0.2,258,0.6,0,2.3
+Pf8fb56aa,Other regions,1,10.6,11256,0.39,45,5.8
+Pfa9581b8,Other regions,3,2.8,1922,0.84,9,3.2
+P9681067a,Europe,1,8.0,5213,0.44,65,5.5
+P57d64d1e,Other regions,5,2.3,1650,0.62,10,3.8
+Pd329b746,Tilal region,14,0.0,141,0.82,0,1.2
+Pa016af9b,Other regions,6,2.3,2308,0.68,16,2.3
+Pfab093ff,Other regions,4,4.2,2716,0.9,14,1.9
+Pdb488fa9,Other regions,1,8.0,7612,0.47,30,4.6
+P134b1991,Gulf,4,2.2,1919,0.73,11,2.5
+P5dcc1eb8,Gulf,5,1.2,1927,0.28,5,0.8
+Pbb889824,Other regions,3,1.8,1461,0.84,10,2.8
+Pd200519f,Tilal region,11,0.0,326,0.89,4,1.1
+P9f1b3781,Tilal region,14,0.1,183,0.75,2,2.1
+P5d282a56,Gulf,1,8.8,11132,0.19,60,3.7
+P14648be1,Tilal region,12,0.2,168,0.68,1,1.1
+P683b2449,Gulf,4,2.1,1162,0.9,14,3.0
+Pc1c33e54,Tilal region,11,0.3,255,0.7,3,1.1
+Pa5012797,Other regions,8,0.2,241,0.56,1,2.2
+P2bc77d91,Asia,7,1.3,734,0.28,4,1.0
+P1d74b557,Tilal region,3,2.9,1567,0.89,15,2.8
+P4cf34c1a,Asia,1,6.4,8591,0.43,36,5.0
+P7e25df5b,Tilal region,13,0.1,183,0.75,0,1.3
+P5f7141cf,Other regions,3,3.0,1011,0.94,17,3.8
+P05702060,Tilal region,8,0.2,192,0.8,0,4.3
+P72b27ca7,Gulf,3,2.6,2177,0.73,15,2.4
+P5dc936dc,Tilal region,14,0.2,196,0.94,1,1.2
+P773e83c2,Europe,1,7.5,11890,0.24,20,5.4
+P28635b54,Other regions,8,0.3,189,0.91,0,1.5
+P5e5fb259,Gulf,7,1.0,2384,0.4,5,0.6
+P9e18527a,Other regions,2,8.3,11648,0.33,114,4.6
+Pc12a943a,Tilal region,11,0.4,153,0.82,0,1.0
+P7f92599b,Tilal region,14,0.1,293,0.88,1,1.2
+Pa26ed5e8,Asia,6,1.0,4972,0.09,3,1.1
+P62ef88d3,Tilal region,9,0.2,157,0.63,0,1.0
+Pad8b2a8a,Gulf,4,2.7,1136,0.92,9,3.1
+P3021c57b,Other regions,9,0.0,159,0.87,0,1.3
+Pa7af6741,Tilal region,11,0.1,155,0.5,0,1.4
+P8bd60a2a,Tilal region,15,0.0,275,0.83,0,2.2
+Pb3ad5f4b,Europe,1,7.1,18577,0.33,40,4.4
+Pbfac0b38,Gulf,5,2.8,4458,0.9,11,2.9
+P895c4cb4,Gulf,2,2.1,1876,0.68,13,3.4
+P368eed05,Tilal region,11,0.1,145,0.69,1,2.2
+Pfc888e61,Tilal region,9,0.1,190,0.81,1,2.2
+P0583eebe,Tilal region,11,0.0,270,0.75,1,2.3
+Pd055c6ed,Gulf,9,1.2,1922,0.07,4,0.8
+Pceb19d7a,Other regions,4,1.5,2266,0.69,8,2.8
+P75c73c68,Other regions,7,1.3,5274,0.16,2,1.0
+Pf53846ba,Tilal region,13,0.1,168,0.8,1,2.1
+P421f01e6,Other regions,4,2.3,869,0.89,8,2.1
+P5f98fe78,Asia,6,1.5,4770,0.25,9,1.1
+P7d619939,Europe,2,10.2,8953,0.32,123,4.8
+P9589429a,Tilal region,12,0.0,179,0.78,1,1.5
+Pf6a0f09b,Other regions,5,1.7,1702,0.01,11,0.3
+P2f15552b,Other regions,1,10.3,3161,0.26,39,4.9
+P66ad3245,Other regions,3,1.2,2817,0.87,8,1.8
+Pb5db2b4d,Tilal region,11,0.0,194,0.6,1,1.4
+P9c98e69e,Other regions,7,1.4,2866,0.19,9,0.3
+P02be032e,Other regions,2,1.9,1704,0.92,11,2.5
+Pe0da63a7,Other regions,6,1.4,2563,0.09,2,0.2
+P28ff9ff7,Other regions,11,0.2,194,0.8,0,1.4
+P12b66935,Other regions,1,8.6,18238,0.28,82,5.8
+Pc3baa521,Other regions,3,2.2,2301,0.87,15,1.6
+P52a614b6,Other regions,4,2.3,1305,0.95,7,2.9
+P6172ec6e,Gulf,3,2.3,1962,0.96,12,1.4
+Pe28a8dc7,Tilal region,15,0.1,287,0.77,0,1.3
+P0c58f399,Gulf,6,1.4,3259,0.24,4,0.4
+P2098516d,Tilal region,3,1.1,2495,0.84,8,1.5
+P12cee968,Tilal region,12,0.1,402,0.82,4,1.2
+P206070d4,Gulf,3,2.8,3556,0.98,7,2.5
+P9a58b83b,Other regions,3,2.3,1978,0.7,13,2.0
+P752b9d15,Tilal region,13,0.0,321,0.26,1,2.2
+Pf2acc3de,Tilal region,15,0.0,216,0.69,2,2.0
+P4834d92e,Europe,1,6.0,4029,0.07,81,6.1
+Pab1521e9,Tilal region,9,0.0,360,0.58,0,1.1
+P1effc083,Tilal region,9,0.0,210,0.74,0,2.4
+P1734769c,Gulf,2,2.6,944,0.92,9,2.2
+P3ec68ea2,Other regions,3,2.5,1032,0.72,8,2.2
+P609cf269,Asia,8,2.1,3067,0.16,6,0.5
+Pea45a935,Other regions,10,0.1,467,0.92,2,2.5
+P88e148e2,Tilal region,12,0.2,154,0.61,1,1.2
+P9c52d900,Tilal region,15,0.1,184,0.43,2,3.2
+P4f89e8eb,Asia,4,3.3,4150,0.77,13,2.9
+P4beba846,Other regions,3,1.5,2424,0.79,8,3.3
+Pe704c265,Europe,1,14.2,3629,0.37,77,7.1
+P9a7f5116,Other regions,6,1.4,1921,0.06,3,0.9
+P3c352147,Other regions,7,1.4,3293,0.15,2,1.0
+P20d7c651,Tilal region,10,0.3,203,0.84,0,1.1
+P118b4f3a,Tilal region,14,0.0,182,0.81,1,1.5
+P1dc7bf2f,Tilal region,12,0.0,305,0.69,0,2.2
+Pab941fd1,Tilal region,12,0.0,233,0.57,2,1.0
+P4683353b,Asia,1,10.7,9746,0.16,66,2.9
+P38998370,Tilal region,11,0.0,193,0.9,2,1.1
+P9114cbdf,Other regions,4,2.8,1859,0.63,10,2.7
+Pab8e3b9f,Tilal region,12,0.3,212,0.69,1,2.1
+P34bd1602,Europe,1,8.9,8903,0.29,134,3.3
+Pebb2d215,Other regions,2,2.4,1921,0.99,16,2.6
+P1eea1c5c,Tilal region,10,0.0,198,0.82,2,2.5
+P9ac9a633,Asia,1,10.5,17727,0.25,80,3.6
+P8072d982,Tilal region,13,0.0,241,0.61,3,1.3
+Pd3510afe,Tilal region,8,0.2,204,0.75,1,2.0
+Pe08d1a32,Europe,2,10.3,8459,0.46,51,4.8
+P1aa69053,Tilal region,10,0.0,105,0.49,2,1.1
+P3993f76b,Other regions,1,8.2,6937,0.23,79,5.1
+Pdf5d4494,Gulf,2,1.8,1716,0.83,12,3.8
+Pfd8e3bec,Tilal region,12,0.1,245,0.83,1,1.2
+Pda49342b,Tilal region,14,0.0,182,0.62,1,1.3
+P62902677,Europe,1,7.7,13660,0.51,88,2.7
+P057d680c,Other regions,2,7.3,12589,0.14,85,3.4
+P627d07ba,Tilal region,15,0.2,406,0.86,4,1.2
+Pb8e328e3,Other regions,10,0.0,302,0.66,1,1.5
+P451d0412,Tilal region,14,0.2,153,0.56,0,1.1
+P34bc5c30,Asia,2,5.0,7184,0.73,59,6.7
+P36388476,Other regions,9,1.7,2705,0.05,3,0.4
+P1a98db1e,Tilal region,18,0.2,264,0.72,0,1.1
+P611cf06a,Tilal region,15,0.1,338,0.82,0,3.2
+P36072999,Asia,5,1.0,3133,0.24,6,2.2
+Pd646f9ea,Gulf,4,1.6,1662,0.82,18,1.8
+P0d6fc37b,Gulf,3,2.4,913,0.87,8,2.7
+Pa29aad76,Asia,5,1.0,3312,0.3,4,1.4
+Paf22edbb,Asia,4,1.4,1892,0.16,3,1.6
+Pe506fa01,Gulf,3,3.9,1294,0.94,14,2.1
+P02d2e137,Tilal region,13,0.0,309,0.93,1,2.0
+P72ac58a1,Other regions,2,2.6,3059,0.73,18,2.9
+Pfe7caf94,Other regions,3,1.6,2077,0.67,13,2.9
+P6eb3f903,Gulf,4,1.6,1719,0.96,11,3.0
+P6c7604e9,Tilal region,9,0.0,164,0.52,1,1.5
+P6971f29d,Gulf,2,1.4,1798,0.97,10,1.7
+Pf14cd375,Asia,1,8.8,6727,0.39,25,4.9
+P82803cb9,Tilal region,12,0.0,263,0.69,1,1.1
+Pd91bb21c,Other regions,6,1.7,1983,0.11,4,0.8
+Pf077569b,Asia,1,8.1,5712,0.11,66,5.8
+Pd3f26f47,Other regions,6,1.5,2754,0.08,4,0.5
+P3576ab43,Asia,5,1.7,997,0.75,17,1.8
+P6dbbbce3,Gulf,4,1.7,1841,0.85,14,1.4
+P06e4b486,Other regions,7,2.9,2091,0.84,12,2.4
+P463ddbcc,Asia,6,1.4,3597,0.15,3,0.8
+P6dca379c,Tilal region,10,0.0,280,0.77,2,1.0
+Pdc1e890f,Tilal region,11,0.2,193,0.55,0,1.2
+Pe0b753ca,Tilal region,13,0.0,233,0.63,1,1.2
+P2ef98960,Asia,1,10.0,5433,0.39,89,7.2
+P750621af,Tilal region,4,2.0,4224,0.16,2,0.4
+P2dd0084f,Other regions,4,2.5,1633,0.81,16,1.3
+Pcfb78b39,Europe,2,5.0,9312,0.75,72,5.0
+P3a3e8d24,Asia,5,1.8,2664,0.26,5,0.9
+P091043c4,Tilal region,13,0.2,249,0.73,0,1.1
+P913d1dfa,Other regions,3,2.6,1549,0.87,10,3.6
+P3ac45248,Tilal region,14,0.2,241,0.79,2,2.2
+P87a185e2,Gulf,1,12.8,6673,0.36,140,5.1
+P407e9f73,Tilal region,5,3.2,2492,0.84,10,1.9
+Pab4dfdf4,Tilal region,13,0.2,95,0.79,2,1.4
+P4b81bdc2,Gulf,4,1.6,2130,0.83,18,1.9
+P23874a89,Tilal region,12,0.1,233,0.65,4,2.2
+P7827cade,Other regions,7,1.2,3325,0.09,5,1.5
+P800a1b58,Europe,5,1.9,2076,0.1,7,1.9
+P965af90b,Gulf,3,2.9,1864,0.9,12,2.5
+P6af87622,Gulf,5,2.1,3250,0.74,18,2.4
+P64da14b4,Tilal region,16,0.1,221,0.65,0,1.0
+Pd7c5b246,Gulf,4,2.1,1943,0.95,13,2.9
+Pd2491546,Gulf,1,8.5,7825,0.42,53,5.8
+P7051a9ef,Other regions,2,3.4,1946,0.91,8,2.3
+P4a587907,Other regions,5,2.7,1446,0.94,11,3.8
+Pe7d76c80,Other regions,3,2.4,1775,0.9,12,1.8
+Pd6735852,Other regions,17,0.3,307,0.7,0,1.3
+P0d67ce72,Asia,1,13.2,11095,0.29,150,5.7
+Pd39397b3,Other regions,11,0.0,242,0.59,1,1.4
+P7c925465,Tilal region,16,0.0,373,0.75,1,2.2
+P7047c750,Gulf,3,1.2,1771,0.8,21,2.5
+P1e41ef8c,Asia,1,8.4,7739,0.42,52,4.6
+Pfbc02ac9,Europe,1,10.1,11509,0.4,141,3.5
+P911d0bb8,Tilal region,2,2.2,946,0.9,11,2.3
+Pad9297fd,Tilal region,13,0.2,178,0.56,0,1.4
+P04c3b62f,Tilal region,10,0.1,254,0.6,0,1.2
+P5c3ffe15,Gulf,5,2.0,2110,0.65,18,3.2
+Pa6f0b741,Tilal region,12,0.1,328,0.57,1,1.2
+P5c8c8088,Tilal region,12,0.1,171,0.83,1,2.4
+P097f994b,Tilal region,15,0.0,124,0.81,0,2.3
+Pf8adc772,Other regions,9,0.1,409,0.54,2,1.0
+Pbdd76b53,Europe,2,8.4,5815,0.15,90,4.8
+Pc00213dd,Tilal region,15,0.2,270,0.62,0,2.0
+P76e1fbea,Asia,1,12.3,10541,0.25,62,6.0
+P6be18115,Asia,2,7.1,7980,0.36,86,5.0
+P35b5fabc,Tilal region,9,0.1,206,0.67,0,3.2
+P57bd8c18,Europe,1,10.9,10580,0.18,57,4.8
+P6c51bd43,Gulf,7,1.0,3259,0.13,2,0.7
+Pbf4881e5,Other regions,3,2.2,1703,0.84,12,1.8
+P8777f1fd,Tilal region,12,0.1,208,0.65,0,2.1
+P7db7f7d2,Tilal region,20,0.0,449,0.74,2,1.4
+P6f72beea,Tilal region,9,0.0,180,0.77,2,1.0
+P6653f698,Other regions,4,1.2,1781,0.88,14,1.7
+Pfc0f2c21,Other regions,3,3.1,1010,0.7,11,3.7
+Pba483031,Other regions,17,0.3,311,0.8,1,1.2
+Pbd6fd17a,Tilal region,16,0.0,231,0.78,1,2.3
+Pa3ebea5f,Asia,1,7.3,12616,0.48,33,3.8
+P24177fe2,Tilal region,16,0.0,383,0.84,2,1.3
+P7fe6eedf,Tilal region,13,0.0,137,0.9,3,4.0
+Pae1f1b86,Other regions,5,2.7,1084,0.83,11,2.5
+Pea7a173d,Gulf,4,1.3,1547,0.85,12,2.7
+Pe71a5988,Tilal region,9,1.0,2806,0.34,5,0.6
+P55e2d8bf,Gulf,9,1.4,3783,0.27,4,0.0
+P93159d3b,Other regions,2,1.2,1456,0.9,12,2.4
+P752456a6,Gulf,3,3.1,1970,0.89,11,3.5
+P1235e569,Tilal region,13,0.0,242,0.78,0,1.4
+Pc58299fb,Tilal region,14,0.0,208,0.93,0,1.3
+P1e8776f0,Other regions,3,3.1,1316,0.71,13,2.6
+P943da932,Other regions,1,8.4,19611,0.4,33,4.8
+Pc7a0eaba,Asia,1,8.9,9063,0.43,118,6.2
+Pd2346917,Tilal region,8,0.1,275,0.66,0,1.4
+P1595cd94,Asia,1,13.0,9536,0.47,28,5.8
+P1a146ac6,Other regions,1,9.4,5787,0.23,113,5.5
+P6d725ff4,Tilal region,14,0.1,204,0.89,1,1.0
+P5c266509,Tilal region,11,0.1,109,0.81,0,1.1
+Pc16d227c,Other regions,7,1.0,1980,0.13,3,0.7
+P2ee5a455,Other regions,1,11.2,5478,0.2,154,5.5
+P65ef3fba,Other regions,3,2.0,2225,0.86,15,2.5
+Pe9c37141,Other regions,2,2.5,3309,0.82,18,2.3
+P95a69c75,Other regions,10,0.2,309,0.56,2,1.3
+P6e9695ee,Europe,1,14.9,5946,0.35,32,5.1
+P636e986c,Other regions,1,8.9,12410,0.43,117,5.8
+P37b61a08,Europe,6,2.0,2103,0.14,6,0.6
+P648388c8,Other regions,9,0.2,319,0.87,0,1.1
+Pf5303c38,Other regions,4,1.7,3433,0.71,12,2.7
+Pdc9e69a2,Other regions,4,1.7,1836,0.85,12,2.4
+Pdafdea7d,Other regions,6,1.7,3186,0.65,14,3.4
+P7f48b067,Other regions,4,1.8,3299,0.93,19,2.3
+P26b100db,Other regions,1,5.6,15066,0.26,36,4.6
+Pe4ab44ac,Gulf,4,2.2,1202,0.58,11,1.6
+P59d1a8fd,Europe,1,10.8,10385,0.32,55,4.7
+Pae8b043d,Europe,1,9.8,11717,0.36,62,3.3
+P3a0ac0a5,Gulf,4,1.5,1590,0.33,3,0.9
+Pb75a0135,Tilal region,17,0.0,311,0.93,0,1.1
+P282b3253,Tilal region,13,0.0,110,0.98,1,1.3
+Pc4a689c1,Tilal region,8,0.1,179,0.52,0,1.3
+Pbb218edd,Other regions,7,1.0,2112,0.09,6,1.1
+P5c38351a,Tilal region,15,0.1,211,0.73,1,2.4
+P0d68a361,Other regions,9,0.3,131,0.56,0,1.3
+Pa1dff021,Other regions,1,10.6,8261,0.58,33,5.3
+Pb9753dbb,Other regions,10,0.1,303,0.65,0,1.2
+P68db1d96,Tilal region,14,0.0,288,0.51,1,2.2
+P0b587107,Tilal region,14,0.0,377,0.7,1,1.2
+Pa6bb7575,Gulf,3,2.2,2277,0.95,13,2.9
+P2f943a68,Other regions,1,10.4,11912,0.41,61,6.4
+P7373bab5,Tilal region,15,0.0,148,0.73,0,1.1
+Pe674870d,Other regions,5,2.2,3771,0.7,12,2.1
+P3736949b,Other regions,4,2.2,2445,0.84,15,2.6
+P1530d05f,Other regions,2,4.4,1638,0.87,8,3.1
+Pfc9d3404,Other regions,4,1.0,1473,0.69,12,2.6
+Pff9fc0f4,Other regions,13,0.1,315,0.68,0,1.5
+Pafd1c6f4,Other regions,1,12.5,8580,0.18,96,4.5
+Pdd081c62,Other regions,2,2.3,2003,0.81,13,2.7
+Pb12d30fa,Asia,4,1.6,4487,0.69,8,2.0
+P8a95efed,Tilal region,12,0.1,269,0.75,2,1.2
+Pdb933b51,Europe,1,9.0,9064,0.53,82,4.6
+Pac1a5a9c,Gulf,2,1.5,1668,0.75,13,3.2
+Pb49825b2,Asia,6,1.8,2256,0.03,3,0.7
+P68a56d45,Other regions,2,2.3,1125,0.91,16,2.0
+Pf3eb46df,Tilal region,11,0.3,276,0.45,2,1.4
+Pa23d2bd9,Gulf,2,1.2,1509,0.88,6,2.3
+P9d71a91b,Tilal region,11,0.1,188,0.72,1,1.0
+Pe96dd498,Europe,1,5.1,23179,0.44,137,4.3
+P194cf31d,Tilal region,10,0.0,87,0.69,0,1.5
+P6f8b4a40,Other regions,4,2.6,2517,0.84,9,2.9
+P58c3ab8b,Tilal region,8,0.2,334,0.96,2,1.2
+P4946c364,Tilal region,12,0.1,213,0.69,4,1.5
+Pa0c78485,Tilal region,14,0.3,211,0.4,0,2.2
+P63294f46,Tilal region,12,0.0,238,0.66,0,2.5
+P6032bf05,Tilal region,11,0.3,223,0.68,1,2.4
+P08bb303e,Tilal region,16,0.0,197,0.73,1,1.2
+P77626213,Other regions,8,1.6,2566,0.09,1,1.1
+P62eafe6a,Other regions,5,1.5,2824,0.08,3,1.2
+Pbca164a2,Tilal region,14,0.0,181,0.91,1,1.5
+P23f17a6a,Tilal region,12,0.0,118,0.87,0,1.4
+P70976178,Other regions,3,1.8,2038,0.95,11,1.7
+P4be590dc,Tilal region,10,0.1,174,0.74,1,2.5
+Paef4921f,Asia,2,2.4,1880,0.92,16,2.8
+P48fc5887,Europe,1,9.3,5558,0.27,53,5.0
+P384faf5c,Tilal region,15,0.1,151,0.59,0,2.3
+P79ca62fc,Other regions,4,2.1,1586,0.92,17,3.2
+P10fc87b6,Asia,7,1.3,2174,0.08,5,0.8
+P7e654d01,Tilal region,4,1.0,1607,0.92,10,3.5
+P64a1c64c,Tilal region,13,0.0,109,0.5,2,1.0
+P1cfc0662,Asia,1,5.1,11816,0.47,40,5.6
+Pfa2e02e6,Tilal region,13,0.3,174,0.71,1,1.1
+P41d0c11e,Tilal region,11,0.2,255,0.76,1,1.1
+P2befd548,Europe,1,7.7,3670,0.47,72,4.9
+P25a8fa04,Tilal region,14,0.0,269,0.83,0,2.2
+P90768b70,Asia,7,1.2,3762,0.03,4,0.6
+Pe08779a3,Other regions,5,1.0,4679,0.11,6,1.1
+P9f90157c,Asia,1,9.0,9495,0.35,51,5.9
+P80279479,Gulf,4,2.7,1359,0.71,13,2.5
+Pccb43836,Other regions,2,3.6,1804,0.93,9,2.6
+Pde711398,Tilal region,11,0.5,265,0.6,0,1.5
+P1f45c817,Tilal region,11,0.2,185,0.82,1,1.2
+Pe6362f20,Tilal region,3,1.5,2465,0.81,16,3.1
+P732376e9,Asia,1,14.8,7607,0.56,54,4.9
+Pfb5bcfa4,Tilal region,11,0.0,193,0.55,1,2.2
+Pd52ee1b4,Other regions,2,1.0,620,0.8,13,2.4
+P6a6c265b,Tilal region,14,0.3,227,0.76,0,1.3
+P8e983c78,Europe,2,13.9,9621,0.18,143,4.2
+P965ac043,Tilal region,9,0.0,255,0.55,2,2.0
+P68001d90,Gulf,4,1.4,1233,0.87,7,1.7
+Pf0766d5e,Tilal region,12,0.1,189,0.74,2,1.5
+P479a6dd1,Other regions,4,1.8,1092,0.62,7,1.9
+P77ac65b2,Tilal region,11,0.1,198,0.76,0,3.2
+P4bf76092,Other regions,4,1.7,2337,0.82,10,2.3
+P39681894,Gulf,2,2.3,2667,0.85,12,3.2
+Pe4e46350,Tilal region,9,0.1,460,0.86,1,4.3
+P6b772b5e,Gulf,3,2.2,3422,0.9,10,1.9
+P57b65263,Other regions,3,2.0,2182,0.93,12,2.6
+P2b05770b,Other regions,5,2.1,1832,0.89,14,1.9
+P330841d9,Tilal region,12,0.0,226,0.92,0,2.3
+P852d5c32,Other regions,14,0.0,175,0.62,0,1.4
+P4ef373f9,Other regions,11,0.0,246,0.86,0,2.1
+P2b0e4fea,Other regions,2,2.8,2637,0.9,10,2.9
+Peb75c53f,Tilal region,16,0.0,321,0.8,1,2.2
+Paba58107,Tilal region,15,0.3,232,0.76,0,1.5
+P2fb9514f,Tilal region,10,0.2,228,0.41,0,1.3
+P5e2b30bf,Tilal region,3,2.3,2117,0.87,10,1.9
+Paeedfd63,Tilal region,9,0.1,157,0.68,0,1.3
+P91a5831b,Tilal region,13,0.3,307,0.78,1,1.4
+Pb7f04a4a,Tilal region,11,0.0,221,0.86,1,1.4
+Pbbe801f5,Gulf,4,2.5,1038,0.91,15,2.0
+P9357547a,Tilal region,16,0.1,344,0.92,1,1.1
+P0d47991d,Other regions,3,2.6,1553,0.81,9,1.7
+P0dd02704,Tilal region,11,0.1,202,0.74,0,3.4
+P6084f20d,Tilal region,11,0.3,113,0.67,1,3.3
+P56877ead,Other regions,14,0.0,233,0.46,0,1.5
+Pcea185bd,Europe,1,8.2,7784,0.25,41,5.6
+P56326309,Tilal region,10,0.0,491,0.67,1,1.3
+P8cfeabb4,Tilal region,13,0.0,115,0.84,1,1.4
+P3bf7ba00,Tilal region,11,0.0,81,0.65,1,3.3
+P59b23c4a,Tilal region,10,0.0,127,0.65,0,1.1
+Pee739d88,Tilal region,16,0.0,129,0.65,2,1.2
+Pce20590e,Other regions,10,0.1,189,0.75,2,2.3
+Pf67d69a2,Tilal region,16,0.3,204,0.76,2,2.1
+P78cdd122,Tilal region,9,0.0,143,0.82,3,2.0
+Pd43538e8,Tilal region,16,0.2,218,0.83,1,2.2
+P95c5d667,Tilal region,17,0.4,258,0.85,1,1.4
+P5bd46300,Asia,2,13.4,10587,0.35,63,7.6
+Pcc7e3e33,Other regions,2,2.5,1605,0.85,9,2.8
+Pb3879961,Tilal region,12,0.3,331,0.71,1,1.5
+Pa5b1d1ee,Gulf,1,8.9,5176,0.41,59,4.2
+P6b6733b1,Other regions,5,1.9,5205,0.06,5,1.7
+P3a44b429,Other regions,9,1.4,2309,0.2,3,1.0
+P3dde22ff,Tilal region,9,0.0,303,0.64,1,1.4
+Pc6407e8b,Tilal region,9,0.0,177,0.8,0,1.0
+P8b57caf8,Asia,3,2.1,2089,0.94,12,2.5
+Pd0c14228,Gulf,3,2.1,2139,0.79,10,1.9
+Pfe6676b4,Other regions,6,0.3,235,0.59,1,1.4
+Pfb996a5d,Other regions,4,2.5,1815,0.86,11,2.6
+Pebd1f5da,Other regions,4,2.2,1739,0.96,13,3.1
+P4960bb05,Tilal region,12,0.2,287,0.75,0,2.4
+Pe94c66d5,Asia,2,6.3,11585,0.05,45,6.1
+P586775fb,Tilal region,9,0.0,131,0.89,0,1.5
+Pab7ce45e,Other regions,2,2.4,1263,0.92,14,3.6
+Pf6d1fa41,Tilal region,12,0.3,206,0.77,3,1.0
+Pcde3ff4b,Gulf,3,2.2,2040,0.79,19,2.4
+Pdf305c5a,Tilal region,11,0.0,243,0.79,0,1.1
+P5a31b51b,Tilal region,10,0.0,204,0.74,3,1.1
+Pab61f4e4,Europe,10,1.6,2236,0.14,6,0.7
+P46551f55,Europe,1,13.4,10194,0.53,26,4.6
+Pf2bb4c26,Asia,1,5.4,8785,0.32,50,4.2
+P90b2fe60,Tilal region,14,0.2,198,0.85,1,3.4
+Pd1895c15,Europe,10,1.0,2412,0.16,6,1.6
+P798bd3c9,Tilal region,6,0.1,188,0.45,1,2.3
+P95f20a02,Other regions,3,2.0,2306,0.94,8,2.4
+Pbb4eac45,Other regions,5,1.3,1878,0.84,18,3.1
+P4631235b,Asia,5,1.4,2457,0.15,1,0.1
+P23fc5fa7,Asia,1,7.8,5047,0.22,44,6.8
+Pe7da5288,Europe,1,6.1,5513,0.25,24,5.3
+P55cc7bc5,Tilal region,15,0.3,183,0.82,0,1.4
+P87786ebf,Other regions,4,2.9,1424,0.65,6,1.9
+P2db4f89f,Other regions,2,11.1,9989,0.4,71,5.7
+P48bb6cbb,Gulf,5,1.0,2998,0.22,5,1.7
+P2a11e5d1,Other regions,3,2.2,1804,0.92,13,2.1
+P5c4a759b,Tilal region,4,1.0,3561,0.83,15,2.2
+Pc6a29618,Europe,1,11.6,19173,0.39,138,6.7
+P868e18d6,Tilal region,14,0.1,218,0.79,0,1.5
+P032b0fad,Tilal region,13,0.0,278,0.94,0,1.5
+P2b449b5c,Gulf,4,2.5,1470,0.87,16,3.4
+P2a62380c,Tilal region,11,0.3,223,0.78,2,1.3
+P048f2d2d,Other regions,4,1.5,3078,0.97,6,3.1
+Pe01a71b8,Other regions,5,1.0,2715,0.06,5,1.2
+Pb33fd32d,Tilal region,14,0.1,268,0.86,4,1.1
+P018673ab,Other regions,4,2.2,2725,0.65,12,3.5
+P64d7bb57,Tilal region,11,0.2,140,0.74,1,1.0
+Pfb0bd4f1,Other regions,1,10.1,5550,0.32,34,4.6
+P8ef7c908,Other regions,5,1.3,1673,0.96,13,2.8
+Pbb0eb88c,Tilal region,16,0.1,231,0.73,2,1.2
+Pf8808165,Tilal region,2,1.6,2982,0.93,9,2.2
+Pd148d322,Tilal region,14,0.0,253,0.5,0,1.1
+P1226bd66,Other regions,12,0.1,260,0.83,1,1.3
+Pa5125b1e,Europe,1,7.3,9205,0.22,113,5.0
+P0c6df77d,Other regions,3,2.3,2083,0.79,10,1.7
+P45667410,Gulf,3,1.2,2636,0.64,10,2.6
+P6e3cfb18,Other regions,6,1.7,2565,0.29,4,0.8
+P42fa447c,Asia,1,9.5,9267,0.52,172,4.9
+Pee8e0802,Europe,1,9.2,8801,0.29,39,6.7
+P42ac7451,Tilal region,13,0.0,191,0.74,0,1.5
+P197cf026,Europe,1,8.7,11645,0.13,55,4.2
+P979299f4,Tilal region,12,0.3,143,0.91,0,2.3
+Pef8642c0,Other regions,6,1.5,1852,0.03,7,0.9
+Pd8073b2f,Other regions,4,1.8,2823,0.83,12,4.0
+P01275ec0,Gulf,1,8.4,4180,0.49,79,4.1
+Pa6fa3cb0,Tilal region,11,0.0,115,0.82,2,2.3
+P17e07527,Tilal region,9,0.2,199,0.6,1,3.1
+P539c5444,Europe,1,7.0,7622,0.47,61,4.7
+Pc1c56a62,Europe,1,8.4,14449,0.36,95,5.6
+P1090dbe8,Other regions,1,5.0,6846,0.29,87,6.5
+Pab4eb61c,Other regions,4,3.2,2291,0.79,16,3.1
+Pee4b12c8,Other regions,4,2.7,3168,0.95,13,2.9
+Pb2960fbc,Tilal region,14,0.2,197,0.87,0,1.4
+P0b9aa689,Tilal region,12,0.0,177,0.7,0,3.4
+Pfb91dbf4,Gulf,8,1.7,2727,0.1,8,0.9
+Pcc4b4758,Asia,1,14.2,9325,0.28,90,5.5
+P1aef1b79,Other regions,12,0.3,200,0.75,0,1.4
+P372532df,Tilal region,10,0.2,82,0.85,1,1.1
+Pabe79904,Other regions,2,2.1,2219,0.83,9,2.9
+Pa83e9e27,Tilal region,15,0.0,405,0.82,2,2.1
+P393f3dfb,Europe,1,6.2,9357,0.39,47,5.1
+P597c2dd3,Other regions,3,1.8,2261,0.79,10,2.9
+Pc855a808,Europe,1,9.4,10546,0.42,177,4.8
+Pe581e67e,Tilal region,6,0.1,341,0.71,1,2.0
+Pc91c14da,Europe,1,9.0,13558,0.36,28,3.6
+P3d71f585,Other regions,1,6.7,7555,0.31,139,4.1
+P3ccb4814,Gulf,4,1.4,3281,0.67,13,2.7
+P3a1290de,Tilal region,15,0.2,270,0.91,1,1.4
+P85c070a8,Other regions,3,1.6,2334,0.78,16,2.0
+Pd853c590,Other regions,5,1.8,1872,0.9,15,3.0
+P555c193f,Other regions,3,2.4,2943,0.73,17,2.4
+Pb818324e,Tilal region,5,2.3,1677,0.95,8,2.6
+P36967c64,Tilal region,15,0.1,258,0.88,1,1.1
+P333e2724,Tilal region,8,0.0,264,0.95,2,2.5
+P873d78dd,Tilal region,8,0.1,136,0.66,1,1.2
+P4fdc9ef1,Asia,1,13.6,7860,0.32,77,4.6
+P8ecaeb3a,Gulf,4,2.4,1330,0.87,11,1.0
+Pf7088e7c,Tilal region,12,0.1,291,0.78,0,1.5
+Pa93f47f5,Other regions,9,0.3,328,0.79,0,2.4
+P34223291,Tilal region,8,0.3,546,0.81,0,1.2
+P5bff905e,Europe,1,11.9,6564,0.43,137,4.6
+Pd1328bc6,Other regions,3,1.9,1543,0.57,12,1.8
+P2c7aa25b,Europe,1,9.2,7488,0.51,102,5.5
+P1135e8cb,Tilal region,12,0.0,107,0.72,2,1.1
+P39349fba,Europe,1,8.4,9711,0.48,66,4.5
+P24dd1600,Gulf,3,1.3,1661,0.19,5,0.6
+P776e092c,Tilal region,10,0.0,198,0.74,1,2.1
+P695c4f2a,Tilal region,8,0.0,405,0.83,0,1.2
+Pd5886e96,Tilal region,15,0.1,172,0.76,2,1.1
+Pbd48b583,Europe,6,1.2,3232,0.03,3,1.3
+P6caa874c,Asia,1,11.9,6450,0.04,49,5.6
+Pae472415,Gulf,3,1.9,1282,0.93,11,3.3
+Pe59aa88b,Other regions,5,1.2,2420,0.3,0,0.7
+Pf4ecbf84,Tilal region,10,0.1,153,0.78,1,1.5
+P5004c867,Other regions,1,9.3,3572,0.64,89,3.7
+Pfa00f513,Europe,1,9.7,3427,0.3,23,4.8
+Pf04b0a6a,Tilal region,16,0.0,188,0.55,0,3.2
+Pd41af249,Other regions,3,2.3,1614,0.5,14,2.6
+P239300fd,Other regions,3,1.1,1860,0.97,9,2.9
+P3b175ebb,Tilal region,10,0.3,254,0.68,0,1.1
+P3fd84117,Other regions,6,1.0,2463,0.09,4,0.8
+Pcbc695b8,Gulf,4,1.8,3507,0.08,2,0.3
+Pa74c25b4,Tilal region,10,0.0,207,0.93,2,1.0
+P8a1f6b5f,Other regions,4,2.0,1448,0.97,11,3.0
+P113b9768,Tilal region,7,0.1,171,0.86,1,1.0
+P09f5da15,Tilal region,14,0.1,115,0.86,0,1.3
+P95a57644,Europe,2,7.5,6892,0.19,58,4.2
+P89131672,Tilal region,9,0.0,205,0.58,1,1.1
+Pd2cce442,Other regions,2,8.8,10783,0.26,43,3.3
+P740fa20c,Other regions,12,0.0,178,0.91,1,1.2
+P146dc356,Europe,1,8.4,17000,0.39,77,4.4
+P04c39650,Europe,2,7.7,3885,0.45,44,5.2
+P22320931,Other regions,6,1.6,2838,0.01,7,1.0
+Pb03114d9,Tilal region,13,0.4,205,0.22,1,1.0
+P290950ad,Other regions,4,1.7,1516,0.76,14,2.6
+Pac049bda,Other regions,3,1.0,1864,0.96,14,3.6
+Pd4177531,Other regions,2,1.7,2560,0.84,18,2.4
+Ped2e33c2,Tilal region,13,0.1,94,0.68,1,1.2
+P7016435f,Asia,1,8.3,10400,0.35,40,4.8
+P300f25ed,Asia,5,1.4,2825,0.39,7,0.1
+Pbec67ba2,Asia,7,1.7,2440,0.05,6,0.9
+P39f10b0e,Other regions,3,2.1,2784,0.89,13,2.8
+P80e0e00a,Tilal region,11,0.0,120,0.69,0,1.5
+Pfca5cc65,Tilal region,11,0.1,154,0.52,0,1.4
+P00ac47b7,Other regions,2,2.4,2111,0.79,13,2.8
+P86b53be9,Gulf,2,2.5,2250,0.76,11,2.9
+P3a93bd5c,Europe,2,12.2,4075,0.47,74,4.2
+Pee11526b,Europe,1,11.8,9604,0.53,42,5.1
+Paad784a8,Other regions,3,3.1,2322,0.84,12,3.2
+P1b08aebb,Other regions,3,2.2,2507,0.78,16,2.1
+Pb223f414,Gulf,2,12.3,6533,0.71,46,6.4
+P91b0bd97,Tilal region,16,0.3,239,0.82,1,1.3
+P8d4522db,Tilal region,18,0.2,215,0.76,0,3.2
+Pbad09095,Tilal region,12,0.4,405,0.55,0,1.3
+P2a0d5731,Asia,1,8.9,5997,0.68,93,5.4
+P8287ad96,Gulf,4,2.7,880,0.59,13,2.3
+P2fef5abf,Europe,6,1.9,9558,0.14,6,0.9
+P33a65ebd,Other regions,2,2.3,2452,0.89,14,2.5
+Pfa49b653,Tilal region,18,0.0,220,0.71,2,1.2
+P389afd02,Other regions,3,1.5,1648,0.73,14,2.7
+P06e68b13,Gulf,6,2.5,1126,0.63,7,2.3
+Pb56549e5,Tilal region,12,0.2,141,0.5,1,1.2
+P6f12c1d8,Other regions,2,2.4,2066,0.82,8,2.7
+Pf0cbfd67,Tilal region,13,0.2,253,0.4,3,1.2
+P7ee5b3ca,Europe,1,10.9,7910,0.17,53,4.1
+Pc82e9ee1,Other regions,3,1.8,1420,0.83,7,2.8
+P42f7ec72,Gulf,4,2.2,2009,0.61,11,3.1
+Pe54511d2,Other regions,1,8.9,17182,0.48,124,2.7
+Pf0b45d16,Tilal region,17,0.2,173,0.69,1,1.2
+P0bedf392,Other regions,4,1.4,1438,0.98,9,3.3
+P39fb22e2,Tilal region,9,0.1,169,0.53,1,1.4
+Pbe2305fd,Other regions,7,1.5,2307,0.31,5,1.2
+Pb7f3bf83,Other regions,1,6.9,8858,0.34,56,4.3
+P9ba8514e,Other regions,2,2.0,1572,0.9,9,1.8
+Pc3323798,Asia,5,2.0,2874,0.07,5,0.0
+P08517b6d,Other regions,9,1.6,3020,0.07,5,0.8
+P87d974d2,Tilal region,9,0.2,237,0.4,4,2.2
+P483669f7,Tilal region,8,0.1,242,0.5,1,2.3
+P2eabf0c0,Gulf,5,1.7,2631,0.79,10,3.7
+P409c5716,Europe,1,10.9,12050,0.1,103,4.0
+P80d5ae93,Tilal region,13,0.3,288,0.77,0,3.2
+P432590ba,Other regions,2,2.8,1047,0.83,11,2.6
+P3b24b444,Other regions,2,1.6,2561,0.82,13,1.9
+P3e11c346,Tilal region,14,0.5,240,0.71,3,2.0
+Pdef43792,Tilal region,14,0.0,224,0.77,0,1.1
+Pddbe4e4a,Tilal region,12,0.1,387,0.86,1,2.2
+P61b4d90f,Tilal region,13,0.0,312,0.81,0,1.4
+P89058f11,Other regions,2,1.7,1965,0.7,10,2.2
+Pc042e02a,Other regions,3,1.8,1620,0.75,10,2.3
+P71eaee44,Other regions,3,1.6,1869,0.83,9,2.8
+P2b5fcbb2,Tilal region,7,0.0,201,0.63,2,1.4
+Pe0438e34,Tilal region,10,0.1,295,0.83,0,3.1
+Pf6a09bbd,Tilal region,16,0.0,180,0.88,2,3.2
+P5b690349,Other regions,2,10.4,7520,0.33,57,4.7
+Pf5bfa821,Europe,1,5.0,5201,0.3,83,5.0
+Pae590ab3,Europe,5,2.5,2250,0.05,7,0.3
+P2ecbfded,Other regions,14,0.1,264,0.66,0,3.2
+P55593320,Tilal region,14,0.1,312,0.75,0,2.1
+Pc0df745b,Tilal region,13,0.0,348,0.95,0,1.1
+P7049b498,Other regions,3,2.3,2500,0.7,16,2.1
+Pa1a02283,Other regions,11,2.0,2707,0.04,3,1.2
+Pe61b722c,Other regions,4,1.9,1884,0.79,8,2.4
+Paf68661a,Other regions,5,1.8,2932,0.12,3,0.9
+P0fe2ee41,Tilal region,13,0.1,181,0.73,0,1.2
+P56db23ad,Tilal region,14,0.3,381,0.89,0,1.1
+P4988dda9,Europe,2,10.1,8743,0.15,88,6.8
+P6dbfc91e,Tilal region,10,0.3,135,0.45,0,1.4
+Pefcbd490,Tilal region,5,0.1,345,0.83,2,1.1
+P1fd80261,Tilal region,8,0.4,387,0.75,0,1.1
+P2700829d,Tilal region,18,0.0,187,0.52,1,2.2
+P21a1b4bc,Tilal region,9,0.0,317,0.53,3,3.2
+Pb27da0b8,Other regions,7,1.3,2469,0.16,7,1.3
+P462c59c8,Gulf,3,2.4,2449,0.83,9,3.7
+P36166055,Other regions,2,8.3,3682,0.31,91,5.7
+Pff4a9899,Tilal region,16,0.0,125,0.71,0,2.5
+P324bc100,Europe,1,12.2,13984,0.21,65,4.4
+Pb83083b2,Other regions,4,1.2,1256,0.01,6,1.0
+Pb252c3ca,Other regions,2,2.7,2321,0.85,14,2.8
+P732fb9c0,Asia,2,3.0,1274,0.82,12,1.6
+Pfda11b27,Tilal region,16,0.2,327,0.69,1,1.2
+Pd0f2c772,Tilal region,13,0.1,176,0.79,1,2.2
+P98c61c4e,Other regions,12,0.0,231,0.82,1,1.0
+P5f0aed5f,Asia,4,3.3,1930,0.92,10,2.2
+Pef76545c,Other regions,14,0.2,159,0.52,2,1.3
+P9b8aa91c,Other regions,2,1.8,1301,0.71,16,2.4
+Pc40e64bc,Tilal region,10,0.0,130,0.71,2,1.4
+P3b39fadd,Tilal region,3,1.9,3611,0.74,11,2.2
+P077f3a11,Other regions,14,0.0,264,0.97,2,1.4
+Pd116d757,Asia,1,11.5,4851,0.77,49,5.9
+Pa67dfead,Other regions,2,1.6,1709,0.88,8,2.6
+P8dd67283,Tilal region,8,0.1,186,0.58,0,1.1
+Pe93887f8,Asia,1,10.4,9240,0.44,71,4.4
+P6116ee83,Tilal region,6,0.1,289,0.85,0,1.4
+P0f62dcb5,Tilal region,11,0.1,183,0.86,1,3.4
+Pdd48cc2c,Other regions,3,3.3,2903,0.89,8,3.3
+P6bbe903f,Europe,2,10.7,13652,0.3,93,5.5
+Pa696b8f7,Other regions,3,1.1,1465,0.89,7,3.5
+P4cecd336,Other regions,2,1.3,1449,0.95,16,1.8
+Pd6a18a94,Asia,4,1.0,3104,0.19,2,0.2
+P5902b03b,Other regions,5,2.3,2269,0.12,2,1.1
+P14b98a38,Tilal region,8,0.2,342,0.9,3,2.2
+Pb9a693b9,Other regions,3,2.6,2220,0.64,16,3.4
+Pea4ca525,Other regions,3,2.0,1143,0.7,6,1.6
+P0e46b29a,Other regions,10,0.1,465,0.64,1,1.5
+P7f3a6f08,Gulf,3,2.2,1477,0.71,12,2.1
+P59500717,Other regions,3,2.8,1372,0.83,10,2.6
+P7e79e559,Tilal region,8,0.1,147,0.83,1,1.0
+P7cd27c81,Tilal region,10,0.3,321,0.86,0,1.3
+Pa009edb3,Europe,1,11.3,6892,0.61,89,4.3
+P7a27cca2,Tilal region,17,0.1,331,0.63,1,1.3
+P6090a1f6,Tilal region,10,0.1,290,0.54,0,1.1
+P305350f7,Other regions,3,2.0,1898,0.94,10,3.2
+P48501e95,Tilal region,13,0.1,353,0.73,0,2.2
+P5d312c2e,Other regions,3,1.9,1639,0.87,10,2.7
+P97f911e6,Tilal region,12,0.0,166,0.86,1,1.0
+Pab3a853a,Other regions,1,11.9,11513,0.28,39,3.0
+Pd7fd8ea1,Other regions,3,2.2,3141,0.86,7,1.9
+Pb33a1af3,Other regions,5,2.7,1940,0.72,10,2.3
+Pd9eae56d,Europe,1,11.0,18191,0.38,83,6.5
+P9a514308,Other regions,2,2.0,2828,0.73,19,2.2
+P405cf80f,Other regions,3,1.4,3256,0.16,5,0.9
+P98730544,Europe,4,2.1,2848,0.22,3,0.0
+P62b256fa,Tilal region,13,0.0,338,0.44,1,2.2
+P90b13203,Other regions,5,2.1,2202,0.04,3,1.5
+Pa97752f9,Gulf,2,1.9,2563,0.91,10,1.8
+P0bdb0fba,Asia,2,2.5,1715,0.89,10,3.1
+P56eaf375,Other regions,2,1.4,2375,0.95,13,2.3
+P6328e258,Other regions,14,0.0,238,0.73,2,1.2
+P5bf7e862,Tilal region,13,0.0,209,0.82,0,2.4
+Pd01100ac,Tilal region,11,0.3,270,0.69,0,1.4
+P47215fb8,Other regions,2,2.8,1675,0.87,12,2.8
+P80e3b3c0,Europe,2,9.7,5960,0.12,46,4.4
+P0b1af8e4,Other regions,1,7.9,6292,0.39,60,4.3
+P183ec662,Europe,2,5.0,9994,0.3,59,5.2
+P6e0d06be,Tilal region,14,0.0,294,0.75,3,1.3
+P12bf8827,Tilal region,10,0.0,138,0.71,2,2.2
+Pe898a1c8,Gulf,6,1.6,2209,0.97,8,2.4
+Pac2ec64c,Other regions,1,8.2,7812,0.44,90,6.8
+P177f1dd8,Gulf,6,1.0,3521,0.2,5,0.1
+Pc8e3ff50,Other regions,5,2.7,920,0.8,14,2.7
+P5283bfea,Other regions,1,6.7,12202,0.29,61,6.6
+Pcf068c35,Tilal region,18,0.2,142,0.68,2,2.1
+P7b1e686e,Gulf,5,1.0,3261,0.22,4,0.9
+P802733e9,Tilal region,16,0.3,182,0.92,2,2.5
+P7ca39508,Tilal region,14,0.1,413,0.77,1,2.3
+P2fea269c,Other regions,6,1.7,1164,0.11,5,0.9
+P3e074c87,Other regions,1,8.9,7570,0.19,27,5.4
+Pdf71b667,Europe,1,8.4,10675,0.25,41,5.2
+P6fd3e32a,Other regions,4,1.3,1413,0.84,6,2.6
+P9f38f6fe,Gulf,4,2.0,2376,0.71,9,2.2
+P77a12c8a,Europe,1,7.5,7756,0.37,72,7.0
+P15ef8687,Other regions,5,2.5,1654,0.89,14,2.4
+Pcf6c4982,Tilal region,9,0.3,270,0.86,1,1.3
+P74fbd528,Other regions,13,0.3,361,0.68,0,1.1
+P661bd62c,Other regions,4,1.0,4416,0.19,7,0.6
+Pd18a3ea0,Tilal region,13,0.0,204,0.66,3,1.0
+P2f7904ef,Asia,1,13.3,7088,0.75,89,3.4
+P432e9aa5,Tilal region,16,0.1,210,0.73,1,1.4
+Pf2e2f9ce,Other regions,3,1.8,1533,0.79,13,3.2
+P4c3285ee,Other regions,4,3.2,2562,0.89,11,2.5
+P5ce72788,Asia,3,1.0,2014,0.13,8,1.4
+P32b80dd4,Other regions,4,2.7,2762,0.82,15,2.4
+P2f6cd6c0,Tilal region,17,0.0,192,0.67,0,1.1
+Paa8b4556,Asia,3,1.7,3781,0.77,8,2.1
+Pa6d16333,Gulf,3,2.0,3138,0.82,12,2.2
+Pe896710d,Gulf,2,1.6,1424,0.82,22,2.8
+Pd29df2ad,Other regions,5,1.0,1352,0.81,11,3.7
+P89a612e3,Other regions,2,11.0,11951,0.25,78,4.1
+Pd8d959fb,Tilal region,10,0.2,101,0.86,3,1.4
+Pbe9f86ac,Other regions,1,12.0,9139,0.6,81,5.2
+P46a35cde,Asia,6,1.0,4022,0.2,6,0.3
+P91661720,Tilal region,9,0.1,332,0.52,1,2.1
+P0ab388bb,Gulf,3,2.1,2310,0.96,16,1.7
+P94d08b14,Tilal region,14,0.2,260,0.75,0,1.3
+P9c6c6e19,Asia,5,2.1,1714,0.54,13,2.9
+P577a13d0,Tilal region,4,2.2,2421,0.87,11,2.5
+P0d6fa610,Tilal region,15,0.2,209,0.82,1,1.5
+P9baa76f2,Gulf,1,6.7,10937,0.32,100,5.4
+P17f00394,Tilal region,15,0.2,131,0.67,3,2.4
+Pe67632e1,Other regions,3,2.7,2858,0.73,17,2.8
+P31d281f3,Tilal region,11,0.0,168,0.51,0,1.4
+Pc0970010,Other regions,9,0.1,244,0.45,1,1.1
+Pf95691c8,Tilal region,8,0.3,247,0.7,0,1.1
+P6ede0c7b,Tilal region,14,0.3,145,0.56,0,2.5
+Peeb16f8e,Tilal region,12,0.0,145,0.77,1,1.2
+P91b0f98f,Other regions,8,1.0,2736,0.24,3,1.2
+Pe3de1072,Tilal region,12,0.0,150,0.83,1,2.5
+P9348b77c,Asia,7,1.6,2494,0.4,4,0.3
+P782b4df3,Tilal region,9,0.0,257,0.78,1,1.1
+P8858f2ca,Other regions,12,0.1,223,0.58,1,2.3
+P3493bb3b,Tilal region,11,0.0,224,0.82,3,3.2
+Pe203993d,Tilal region,9,0.2,310,0.74,0,1.4
+P1e48a1b0,Tilal region,10,0.0,205,0.76,1,1.1
+Pcf42ec98,Other regions,8,0.3,370,0.74,1,1.5
+P3eae7a9a,Gulf,5,1.7,3969,0.21,3,1.5
+P3e79160b,Gulf,3,2.0,1383,0.97,7,2.1
+P63ae8cd1,Other regions,10,0.1,161,0.74,1,3.4
+P68af4133,Gulf,1,12.2,6482,0.29,84,4.5
+P27f9a3ad,Europe,1,7.3,14536,0.71,190,4.3
+Pab2c88dc,Other regions,5,2.5,1713,0.89,13,3.6
+Pbc07b2ba,Europe,1,9.8,5098,0.18,121,5.5
+Pe8b7705d,Tilal region,12,0.2,217,0.55,1,1.4
+P3e3053c4,Other regions,3,1.6,3361,0.73,16,3.8
+Paf7e6933,Other regions,5,2.4,2156,0.97,14,2.8
+P9ff651d2,Tilal region,13,0.1,352,0.72,1,1.4
+Pa441dabb,Tilal region,9,0.2,230,0.69,1,1.1
+P210d9bbf,Europe,2,7.8,5338,0.31,30,4.0
+P79415c06,Other regions,8,0.3,224,0.63,1,2.4
+P95d41844,Other regions,1,6.2,13050,0.47,71,3.7
+Pebf60ece,Other regions,2,18.1,9585,0.14,224,6.5
+Pb497e582,Gulf,6,1.0,2497,0.05,2,0.6
+P4bedf291,Other regions,4,2.4,1678,0.89,11,2.7
+Pbd1c61d8,Tilal region,11,0.0,190,0.89,1,1.4
+Pd917c27a,Tilal region,10,0.3,225,0.53,0,1.5
+Pfd7b8657,Other regions,3,2.0,1482,0.89,12,2.4
+P89fde74c,Other regions,9,0.1,197,0.51,0,1.4
+Pe140e06c,Tilal region,17,0.1,149,0.63,1,1.2
+Pfcf5470b,Tilal region,15,0.0,406,0.93,1,3.5
+P62f4b7f1,Other regions,3,2.8,2366,0.82,13,2.3
+P35eb38ce,Gulf,2,2.3,1117,0.8,19,2.5
+P8ac8b0a4,Other regions,12,0.0,269,0.89,2,1.4
+P8723db6d,Other regions,3,2.5,1847,0.65,3,2.4
+P81a2069c,Europe,1,13.2,4618,0.28,55,6.6
+P9f8aaeb3,Other regions,4,2.7,966,0.85,10,3.1
+P0b959b9b,Gulf,6,2.8,2784,0.72,14,2.6
+P8c087df3,Europe,8,1.5,3197,0.05,8,0.3
+Pd5542b0d,Tilal region,6,1.9,2272,0.9,18,3.4
+Pe3e7485d,Gulf,1,10.6,16252,0.46,116,4.4
+P86f5ed0a,Other regions,3,1.6,3044,0.86,13,1.8
+Pd2792930,Tilal region,13,0.0,200,0.77,0,2.0
+P1f6a300a,Tilal region,11,0.1,173,0.71,2,1.3
+P8dc8197d,Other regions,4,1.9,1276,0.69,17,3.3
+Pc42aee55,Tilal region,12,0.2,132,0.69,1,2.2
+P7525c3b5,Asia,5,2.1,3085,0.05,6,1.4
+P3d7636bc,Gulf,1,9.5,7112,0.4,78,4.5
+P095bb40f,Other regions,4,1.4,4778,0.0,4,0.7
+P6cb0cdb8,Asia,1,9.3,8445,0.26,149,6.1
+P288c4690,Tilal region,14,0.0,317,0.74,1,1.0
+P9b67b9db,Tilal region,13,0.1,401,0.66,0,1.2
+Pee7e8367,Tilal region,15,0.0,288,0.92,0,1.5
+Pc370bb54,Europe,1,12.0,6707,0.42,107,5.7
+P43d9c3fb,Other regions,4,2.3,2250,0.56,6,3.4
+P59c63b8f,Tilal region,7,0.1,148,0.72,1,2.4
+P495ceba1,Tilal region,13,0.1,114,0.69,1,1.3
+Pf152756e,Tilal region,11,0.0,283,0.9,0,1.3
+P00746e8e,Gulf,7,1.4,1961,0.16,3,1.0
+P67e6e928,Other regions,2,2.4,2759,0.95,10,1.7
+P551cf835,Gulf,2,2.1,1822,0.82,12,2.8
+Pb7678652,Tilal region,18,0.2,278,0.78,3,1.4
+P5c74fc68,Europe,1,10.7,9387,0.28,39,5.8
+Pf073b117,Other regions,4,1.6,2249,0.8,10,3.2
+P92a35ea9,Tilal region,15,0.1,363,0.82,2,1.0
+Pb5f7aba2,Tilal region,12,0.2,361,0.77,1,2.5
+P017e0ca5,Other regions,3,2.6,3256,0.9,10,2.1
+P37dbb0d0,Asia,1,12.2,7638,0.4,23,4.4
+Pcc4cef8f,Europe,1,9.3,7698,0.19,49,4.9
+Pb78a4791,Tilal region,15,0.2,180,0.71,3,1.3
+P378a3056,Gulf,3,2.4,1364,0.92,8,2.9
+P5d09eebc,Tilal region,11,0.2,372,0.87,2,1.3
+P4185a26b,Tilal region,7,0.2,174,0.77,0,2.0
+P8c6c2ff7,Europe,1,7.8,6242,0.33,113,4.5
+P10e07e82,Tilal region,14,0.0,461,0.85,2,1.3
+Pbfeddeb6,Gulf,4,2.2,1541,0.95,11,3.2
+Pc9fa1d81,Other regions,3,1.7,1591,0.81,13,2.1
+P22600fc6,Other regions,10,0.0,188,0.72,2,1.2
+P135c897f,Tilal region,14,0.3,93,0.66,1,3.4
+Pa97cf812,Tilal region,14,0.1,156,0.81,2,2.2
+P44bad4e0,Gulf,3,1.2,1393,0.71,12,2.4
+P2544bbd7,Tilal region,14,0.0,111,0.54,2,2.1
+P0356247d,Tilal region,13,0.1,117,0.63,1,1.2
+P41c3aa43,Tilal region,6,0.0,264,0.72,1,1.1
+P9c5fc2f9,Tilal region,18,0.0,214,0.78,1,2.4
+Pc147fbae,Other regions,1,7.1,11187,0.28,51,5.6
+P42e3a470,Asia,4,1.8,2587,0.02,4,1.0
+Pc8464858,Tilal region,7,2.1,4417,0.01,4,1.6
+Pe2dc5aa8,Other regions,15,0.1,178,0.56,0,2.1
+P42216f4f,Other regions,4,2.6,1724,0.77,23,3.1
+P8e98bfb3,Europe,1,12.4,9067,0.27,46,4.4
+P909f2802,Gulf,5,1.4,2146,0.54,7,2.4
+P9101c19a,Other regions,7,0.0,203,0.58,0,1.5
+Pea597483,Tilal region,13,0.0,175,0.55,2,1.2
+Pc462e0d4,Tilal region,8,0.2,228,0.66,2,2.4
+Pbe519da4,Europe,2,11.7,8213,0.63,51,3.6
+Pdee9fdee,Tilal region,7,0.1,217,0.71,1,2.1
+Pc613b504,Gulf,3,3.0,1085,0.89,12,3.3
+P0c300192,Tilal region,13,0.0,224,0.8,2,1.1
+Peb35dcec,Tilal region,10,0.1,393,0.58,0,1.5
+Pbe4c0ac8,Asia,3,2.3,3293,0.83,14,2.5
+P0e210b19,Tilal region,6,0.0,254,0.63,2,1.3
+P4634d898,Tilal region,12,0.2,512,0.87,0,2.4
+P123f3ddb,Tilal region,16,0.2,211,0.61,1,2.2
+P3bb1ea9d,Other regions,5,1.4,3618,0.94,8,2.3
+P149589a2,Tilal region,6,3.3,2254,0.79,10,2.7
+Pda2ae1ac,Other regions,16,0.3,218,0.52,2,1.2
+P01551945,Other regions,5,1.1,2302,0.09,7,0.5
+P6792db8d,Other regions,7,1.8,3941,0.16,6,0.7
+Pd78c214e,Asia,1,9.2,7615,0.31,46,4.1
+P5ad75f42,Asia,1,8.1,5296,0.55,75,4.6
+P307ab905,Other regions,12,0.3,165,0.88,1,2.2
+Ped090924,Other regions,5,2.9,2073,0.97,19,1.7
+P8b441b94,Tilal region,11,0.0,81,0.83,0,1.2
+P9fff7594,Tilal region,15,0.2,167,0.86,0,1.3
+P5c3130b2,Gulf,6,1.4,2257,0.26,8,0.4
+Pac3e0b8f,Tilal region,15,0.0,180,0.63,0,1.5
+Pcafa4b43,Tilal region,18,0.1,197,0.7,2,1.2
+P7dd8d311,Gulf,3,2.8,1335,0.84,10,3.9
+P4eef1f50,Other regions,1,10.0,12923,0.44,78,5.6
+P384ead6d,Tilal region,16,0.3,223,0.6,4,2.1
+P914256fd,Tilal region,12,0.1,206,0.58,0,2.4
+P690c6794,Europe,1,5.5,13037,0.47,35,4.7
+P2c797ebd,Europe,1,11.3,4816,0.55,90,5.9
+Pe4b443dd,Other regions,3,2.1,3307,0.87,12,2.7
+P2ff74731,Tilal region,15,0.0,285,0.68,2,1.4
+Pd58ead0d,Asia,1,6.3,13102,0.07,56,4.9
+P81e652bf,Tilal region,14,0.1,221,0.65,1,1.3
+Pa2ff498a,Tilal region,4,1.0,1271,0.08,4,0.0
+P7c855b49,Europe,1,5.6,11115,0.15,48,5.3
+P7e910fd0,Gulf,2,8.8,15284,0.83,41,5.2
+P577f2a4c,Tilal region,13,0.0,168,0.72,1,2.4
+P3709124c,Tilal region,13,0.0,311,0.68,1,1.1
+P542c7d1d,Other regions,3,2.7,2819,0.91,9,3.0
+P98f26297,Tilal region,9,0.1,184,0.64,0,3.3
+P40589e19,Europe,1,8.4,6899,0.13,49,6.2
+P90e577a1,Other regions,8,1.0,3452,0.27,7,0.6
+P30b1a1a2,Other regions,4,2.9,2637,0.95,12,1.5
+P3f13197c,Tilal region,14,0.2,308,0.92,1,1.3
+P6759cd2d,Other regions,5,2.5,2556,0.48,21,3.3
+Pe798df5e,Tilal region,10,0.0,265,0.72,1,1.4
+P4d9c95fe,Gulf,1,7.2,14296,0.14,70,4.9
+Pbb6daeba,Europe,2,14.8,12092,0.14,20,6.0
+P70776ef2,Gulf,4,1.0,1353,0.79,8,2.9
+P86324b74,Tilal region,17,0.0,134,0.74,3,3.1
+Pbabf47ea,Other regions,3,2.9,1476,0.74,10,2.2
+P502cbc73,Gulf,4,1.0,3532,0.14,5,0.6
+Pba184f5f,Other regions,4,2.0,1277,0.86,11,2.5
+Pe7138779,Other regions,5,2.1,1718,0.91,18,1.5
+Pcea6cc0d,Other regions,9,0.0,168,0.81,0,1.1
+P2103d762,Tilal region,16,0.0,355,0.9,1,1.1
+P24c613e3,Other regions,5,1.1,3865,0.02,5,0.6
+P7b663a2f,Tilal region,10,0.1,172,0.61,3,1.3
+P443a2265,Tilal region,13,0.0,223,0.59,0,2.4
+Pd2e91012,Tilal region,17,0.2,247,0.72,0,2.0
+Pa7afc1ba,Other regions,5,1.7,3214,0.35,8,0.4
+P0cf35e5e,Gulf,4,2.2,1792,0.86,9,2.5
+P4afeea28,Asia,1,11.1,8140,0.53,32,4.9
+Pfb8166a2,Asia,1,11.5,12368,0.09,50,5.3
+P3d72e974,Other regions,3,1.9,4049,0.8,8,2.6
+P294ac0e6,Other regions,3,1.2,1231,0.57,17,3.0
+P6a7712a9,Europe,1,8.6,12882,0.37,34,5.7
+P215216db,Tilal region,14,0.1,131,0.62,0,2.1
+P4287b5ff,Europe,8,1.5,2643,0.32,9,0.7
+P57c01e84,Other regions,4,1.2,3195,0.13,9,0.9
+P6043f6eb,Tilal region,13,0.3,199,0.8,0,1.1
+P86fa72f6,Asia,1,9.0,6918,0.52,50,5.9
+P6d1fef9d,Gulf,2,2.0,3086,0.96,11,3.3
+P3901620e,Gulf,2,2.1,1121,0.72,13,2.9
+Pe186fa6d,Tilal region,3,2.9,1042,0.94,11,3.6
+P47ebc4a1,Tilal region,9,0.0,326,0.68,1,1.4
+P0fbfaacc,Tilal region,16,0.0,290,0.72,1,2.3
+P507abfc5,Tilal region,11,0.0,234,0.95,0,1.1
+Pf0a4592a,Gulf,3,2.2,2143,0.88,17,3.0
+P8a8d3e85,Gulf,4,2.9,1235,0.83,6,2.1
+P224420b7,Gulf,6,2.2,1763,0.92,11,2.6
+P2ecd5341,Tilal region,8,0.0,226,0.74,1,2.2
+Pf9940768,Other regions,1,6.9,12689,0.43,33,6.4
+P60fdc6d0,Gulf,2,7.5,7636,0.19,66,4.4
+Pcd17719a,Gulf,7,1.7,1609,0.95,14,2.9
+P0b66c9d5,Europe,1,8.5,5580,0.34,84,3.6
+P64fcb010,Europe,2,7.1,3513,0.23,87,4.9
+Pe09d8d0a,Gulf,4,3.8,1806,0.77,8,1.4
+P1aea6a04,Tilal region,13,0.2,193,0.87,1,1.3
+P208d2b8a,Other regions,3,2.1,2174,0.73,7,2.0
+P2b5f3844,Other regions,2,2.3,3950,0.63,12,3.0
+P94063465,Tilal region,14,0.0,175,0.71,5,1.4
+P6e20345a,Other regions,3,2.8,3022,0.82,8,2.2
+P81635e85,Tilal region,17,0.1,229,0.78,0,1.0
+P3bc3fce2,Europe,1,12.5,11982,0.61,30,4.7
+P9b87c2f4,Other regions,5,2.1,1278,0.87,11,1.6
+Pcf0d0169,Gulf,2,2.3,2185,0.78,11,2.7
+P86d15eb8,Tilal region,16,0.2,180,0.74,0,1.4
+P586b2aa4,Tilal region,20,0.0,169,0.77,1,1.3
+P70154173,Asia,1,10.1,14431,0.29,51,6.1
+P2b9adef1,Gulf,5,3.0,1724,0.99,15,2.4
+Pb018fadd,Tilal region,9,0.2,223,0.68,0,3.0
+Pb640324b,Tilal region,5,1.1,972,0.88,9,3.7
+P28dcbbf9,Tilal region,8,0.2,329,0.75,0,2.3
+P14a3ba35,Tilal region,15,0.3,377,0.73,0,1.3
+Pbaae343e,Other regions,14,0.1,173,0.87,1,1.2
+Pbd0385fa,Other regions,4,1.6,1710,0.63,8,2.9
+P1259787a,Europe,2,10.6,6491,0.36,72,3.6
+Pbc3f9825,Asia,1,9.0,11504,0.5,69,5.2
+P8d29a87b,Tilal region,8,0.1,191,0.94,1,1.4
+Pe0a096d2,Tilal region,11,0.0,150,0.62,1,1.2
+P599ef0db,Other regions,10,0.2,193,0.76,0,1.4
+P890eeb2e,Tilal region,10,0.0,235,0.76,1,2.2
+P93aeebd8,Tilal region,12,0.0,196,0.77,0,1.4
+P1caa15cd,Other regions,4,3.2,2184,0.95,20,1.8
+P275ba51e,Tilal region,13,0.2,307,0.36,0,1.1
+P711e9445,Other regions,14,0.2,187,0.6,0,2.1
+Pc01cefc7,Tilal region,10,0.0,210,0.87,2,4.1
+P5ef6ae0f,Tilal region,10,0.2,215,0.77,1,1.2
+Pbb8ff222,Asia,1,10.6,13309,0.33,56,6.6
+P3ce2bdf3,Other regions,3,2.2,1980,0.86,16,3.2
+P092f9d55,Gulf,3,2.4,1152,0.88,13,2.2
+Pa886e6ee,Tilal region,11,0.0,108,0.52,1,2.2
+P735626bc,Other regions,13,0.1,111,0.78,0,1.2
+Pbd315373,Other regions,4,2.3,1304,0.72,6,3.4
+Pad29cf8f,Other regions,3,2.8,1059,0.92,6,2.9
+Pc1c804cd,Tilal region,13,0.1,182,0.95,1,2.4
+P79a1648d,Tilal region,16,0.1,261,0.93,1,1.1
+P01e338ca,Other regions,1,13.5,10544,0.34,42,4.9
+Pe6612c06,Tilal region,10,0.1,232,0.6,1,1.4
+Pc87cf4ca,Asia,4,1.2,2464,0.05,12,0.8
+P28a6688e,Tilal region,12,0.0,201,0.85,0,1.4
+Pca2d24a6,Tilal region,13,0.0,202,0.53,1,1.4
+Pe5dfdbe3,Other regions,4,3.2,1733,0.76,14,2.6
+P2f2329be,Tilal region,13,0.0,190,0.88,0,2.5
+P5218d3a2,Other regions,2,8.3,8568,0.27,148,5.8
+Pbc9e6b67,Asia,6,1.8,1999,0.13,2,1.2
+P2e44e2da,Other regions,2,1.1,1687,0.71,7,2.6
+Pf743764c,Other regions,4,2.5,3030,0.71,16,2.8
+P1fb07795,Asia,1,8.6,5632,0.37,73,6.3
+P33c4a1c5,Gulf,3,2.1,1716,0.92,8,1.9
+Pdd3e7203,Gulf,2,3.3,1038,0.98,12,3.2
+Pd863772c,Gulf,4,2.3,1602,0.75,15,1.8
+Pbd038a09,Tilal region,12,0.2,159,0.69,0,2.5
+P14d73045,Other regions,1,10.0,10274,0.23,54,5.1
+Pac785b42,Other regions,13,0.1,279,0.63,0,1.1
+P1ebf5044,Other regions,6,1.9,1554,0.69,12,2.7
+Pc5ea92a0,Asia,1,10.0,6432,0.39,77,4.9
+P283617be,Tilal region,7,0.0,237,0.48,3,1.3
+P7919103a,Other regions,3,2.9,1498,0.88,14,1.8
+P85393862,Tilal region,14,0.1,130,0.5,1,1.2
+P56608d7c,Other regions,13,0.1,255,0.77,0,1.2
+P79ae3d44,Other regions,4,2.2,3164,0.75,13,2.9
+Pc9caa637,Other regions,2,2.3,1753,0.84,15,2.5
+Pff5d3609,Tilal region,8,0.2,288,0.71,1,1.2
+P9e75fdf5,Tilal region,12,0.0,185,0.72,1,1.3
+P65c90b65,Other regions,6,1.0,2887,0.13,9,1.0
+P9e1c6662,Tilal region,12,0.2,110,0.93,2,1.3
+P5151abd3,Other regions,7,2.0,2171,0.13,5,0.9
+P2f5dac83,Tilal region,12,0.2,349,0.82,2,1.0
+Pb54e737e,Tilal region,11,0.1,307,0.72,0,1.2
+P4a9f99c6,Tilal region,18,0.2,224,0.8,0,1.2
+Pe229ad75,Tilal region,14,0.1,292,0.76,1,2.4
+P90b2b46d,Asia,1,8.6,7892,0.23,36,7.7
+P62acfb4f,Other regions,2,2.4,1390,0.95,14,3.1
+P9c1c1188,Other regions,2,12.6,9369,0.21,44,5.2
+Pb66a5c4f,Tilal region,17,0.0,227,0.81,0,1.2
+P9968b27f,Tilal region,8,1.6,2460,0.03,0,0.9
+Pf3909985,Tilal region,10,0.2,238,0.85,2,1.5
+P11284552,Tilal region,15,0.2,258,0.63,0,3.2
+P19284b9b,Gulf,6,1.4,1598,0.15,2,0.2
+P1ea623d8,Tilal region,12,0.0,117,0.75,1,1.5
+Pcf6735c7,Other regions,5,1.0,3135,0.1,6,1.2
+Pc9f2ba2c,Other regions,2,9.5,13489,0.23,59,4.4
+Pbdde47c6,Tilal region,16,0.0,315,0.72,2,2.1
+P3a6a1225,Other regions,2,2.3,1447,0.85,15,2.7
+P7138a74c,Other regions,5,1.0,2996,0.23,8,0.5
+Pba6d56bf,Gulf,3,1.1,2579,0.91,7,2.7
+Pee5b4fb2,Tilal region,13,0.0,237,0.67,1,1.1
+Pb3d97a89,Gulf,2,1.6,1894,0.66,10,2.9
+P9aa89f6a,Tilal region,13,0.1,151,0.66,1,1.2
+Pd1816c9a,Asia,1,12.1,17039,0.26,96,4.2
+Peeef10b7,Other regions,2,2.9,1183,0.9,13,2.7
+P4210990b,Other regions,3,2.5,1877,0.73,10,2.9
+Pe4624e5b,Tilal region,7,0.1,178,0.83,2,2.2
+P0ca69275,Europe,1,9.6,6851,0.29,86,4.4
+Pf1900b35,Tilal region,16,0.2,214,0.74,3,1.4
+P75592209,Other regions,3,2.4,1869,0.68,5,3.9
+P52e27e00,Tilal region,5,1.8,3529,0.19,7,1.5
+Pd41903dd,Tilal region,8,0.1,401,0.61,1,2.4
+P4cefe471,Other regions,3,3.5,1913,0.81,8,2.9
+P7650e576,Other regions,11,0.1,142,0.75,1,2.3
+P2dd6d5e7,Asia,4,1.5,2558,0.17,2,1.3
+P9a515d7e,Other regions,3,2.2,1039,0.94,9,2.6
+P868adcde,Tilal region,8,0.1,362,0.68,1,2.2
+P5dd8ecda,Gulf,4,1.7,1087,0.6,5,2.1
+P70c1cca3,Other regions,4,2.1,2072,0.64,8,3.7
+Pf94cdfba,Tilal region,9,0.2,181,0.69,0,1.5
+Pdeedab59,Tilal region,11,0.3,248,0.74,0,1.2
+P1ae23e68,Tilal region,14,0.0,214,0.66,0,1.1
+Pc2f3a3d8,Tilal region,14,0.1,201,0.73,1,1.1
+P3fad47e4,Other regions,5,1.6,2783,0.72,12,2.2
+Pcff4d810,Tilal region,8,0.1,143,0.81,1,1.0
+Pb223e0b0,Other regions,9,0.2,176,0.89,0,1.3
+P7ad87f0f,Tilal region,15,0.1,317,0.87,3,1.0
+Pb6d98183,Tilal region,3,1.6,1973,0.95,19,3.2
+P0e9cdbcd,Tilal region,15,0.0,230,0.51,1,2.1
+P8d58ef80,Gulf,4,2.2,2259,0.05,6,1.0
+P00e42750,Other regions,1,5.0,11141,0.47,52,5.0
+P1a07268f,Other regions,7,1.0,2344,0.07,7,0.7
+Pc3f74ba0,Gulf,1,6.7,10205,0.13,111,5.2
+Peb5e14ac,Other regions,2,2.4,1982,0.74,10,2.6
+Pcc32bec6,Other regions,13,0.3,313,0.68,1,2.0
+P90a87a97,Tilal region,11,0.2,173,0.89,2,1.4
+P9b9b0cf3,Tilal region,18,0.0,295,0.86,1,2.1
+P8b3fa9bb,Asia,1,11.9,5656,0.19,41,6.9
+Pe5b5462e,Tilal region,4,1.3,2755,0.16,8,0.4
+Pe1662a74,Tilal region,8,0.1,322,0.78,1,2.2
+P489b6853,Tilal region,11,0.3,163,0.74,2,1.5
+P15576fc4,Other regions,6,1.0,1845,0.14,0,1.4
+P768d0705,Other regions,1,13.1,12119,0.26,108,6.1
+P082547f9,Other regions,2,2.2,1638,0.98,10,2.5
+P3d3b6ecf,Tilal region,8,0.3,284,0.71,1,1.2
+Pde60bc4e,Gulf,7,1.5,2934,0.09,3,1.2
+P27c5e16b,Other regions,15,0.2,424,0.63,1,2.5
+P91b2800c,Other regions,6,1.7,2932,0.06,2,0.5
+P7ed34a64,Other regions,4,2.3,1773,0.93,14,2.1
+Pd2fc76aa,Asia,1,8.2,5703,0.19,61,5.9
+P929d62db,Gulf,2,12.2,8420,0.43,41,5.5
+P84edada2,Tilal region,10,0.0,165,0.66,0,1.1
+Pee015a9d,Europe,1,5.0,7656,0.44,57,3.6
+P8e69fcab,Tilal region,10,0.1,158,0.63,4,1.4
+Pdbc566df,Gulf,1,7.0,18698,0.3,105,5.2
+Pdd82b86c,Tilal region,2,2.6,2896,0.64,8,2.2
+P6d321a9c,Tilal region,13,0.2,117,0.55,1,1.0
+P6674e7a9,Asia,3,2.7,2585,0.86,13,2.4
+P0dec5df1,Tilal region,17,0.1,430,0.48,1,2.1
+P7cf0bf90,Tilal region,11,0.3,207,0.7,3,2.1
+P12d0920e,Other regions,7,0.3,288,0.65,0,1.4
+P2f94cd53,Europe,1,9.8,8168,0.42,42,3.1
+Pd90f3180,Tilal region,9,0.2,267,0.82,2,1.3
+P32de5c6d,Other regions,1,14.3,11442,0.33,78,5.2
+P34912b05,Gulf,8,1.3,3194,0.06,5,0.9
+P6c453587,Tilal region,15,0.2,228,0.63,0,2.1
+P5aa9efd5,Other regions,5,3.0,1378,0.92,13,3.2
+P8f7c5365,Other regions,6,1.4,1540,0.91,18,3.7
+Pba844354,Gulf,2,1.9,2613,0.67,7,2.6
+Pa0b6428c,Other regions,5,1.2,2061,0.27,7,0.7
+Pf8bda7f0,Tilal region,13,0.0,160,0.68,1,1.1
+P0cef3278,Gulf,4,1.7,1289,0.81,13,2.7
+P1a22895c,Other regions,3,3.1,1734,0.77,14,2.3
+Pbda1bb21,Tilal region,11,0.1,339,0.77,0,1.1
+P4431d4d8,Tilal region,7,0.1,269,0.84,3,2.3
+P58f7b900,Tilal region,21,0.2,132,0.89,2,1.0
+Pb3d86bf2,Asia,7,1.2,3348,0.28,4,0.4
+Pffa6fa53,Gulf,8,1.8,3844,0.39,4,0.5
+P1ac50c53,Tilal region,9,0.3,233,0.82,1,1.5
+Pf11db165,Tilal region,12,0.0,132,0.6,1,2.1
+Pa87374ea,Tilal region,3,1.7,3072,0.79,14,3.0
+Pa6e08871,Other regions,5,2.3,2260,0.89,18,3.8
+Pce8b6744,Europe,2,11.4,14594,0.49,67,6.5
+P5c7f4dc5,Gulf,5,1.6,1514,0.73,11,2.3
+P597c3736,Asia,1,12.5,16016,0.37,25,6.2
+Pee8fc5ab,Gulf,3,2.1,2751,0.62,11,1.5
+Pf36688f6,Other regions,4,2.4,1521,0.9,18,2.5
+P8c3665cb,Tilal region,11,0.0,215,0.81,2,1.4
+Pc5161a39,Other regions,5,2.0,963,0.91,10,2.5
+P77ff6cf4,Gulf,2,2.1,1936,0.94,11,2.6
+Pec880b5c,Tilal region,10,0.3,276,0.58,1,2.3
+P1856b5b9,Tilal region,14,0.2,217,0.63,1,1.3
+P5e0ee0f6,Gulf,4,2.2,1950,0.77,15,3.8
+P8428f13f,Europe,2,11.7,8442,0.29,117,5.6
+P2877ccee,Other regions,11,0.2,279,0.89,3,1.2
+P2a584990,Gulf,2,1.3,3038,0.6,15,1.9
+Pf6d36418,Other regions,6,1.8,3185,0.2,5,0.0
+P4b0e2687,Tilal region,10,0.1,170,0.7,1,1.2
+P5552a8c8,Europe,1,5.0,9540,0.57,34,4.9
+Pc3bbe0dd,Other regions,6,2.0,3446,0.09,3,1.1
+P46b6c629,Asia,1,8.2,7226,0.55,56,4.5
+P64b0a7fe,Tilal region,4,2.3,1276,0.97,10,1.9
+Pdb99d6fa,Tilal region,11,0.0,161,0.89,2,1.3
+P47586e92,Other regions,4,2.6,1795,0.98,15,1.6
+P502f0a17,Tilal region,11,0.1,187,0.84,0,1.3
+Pb0994c34,Other regions,1,8.3,8298,0.44,75,6.3
+Pc067d36a,Other regions,3,1.2,1420,0.73,20,3.2
+P984ed011,Other regions,3,1.7,1608,0.84,18,1.4
+P0d938ce0,Asia,6,1.4,2467,0.18,4,1.8
+Pacf4c233,Other regions,3,1.0,3690,0.89,13,2.9
+P689d839e,Other regions,3,1.1,1562,0.84,14,1.4
+P694fa221,Other regions,3,2.0,2581,0.87,10,2.1
+P6b9a6c63,Other regions,3,2.9,2324,0.87,13,2.0
+P8f00928c,Tilal region,10,0.3,194,0.71,0,1.3
+Pd45f83a1,Other regions,2,2.1,1950,0.66,16,3.2
+P3ab1e82f,Gulf,1,5.0,9367,0.23,40,5.6
+P6abb01e5,Tilal region,11,0.0,285,0.55,0,1.5
+P04706f46,Other regions,7,1.9,2574,0.17,3,0.7
+Pe752da93,Asia,2,6.4,6964,0.51,46,4.9
+P3a2de4f4,Tilal region,13,0.0,199,0.58,1,1.2
+Pd2e7ac0d,Other regions,1,8.8,12151,0.42,43,4.0
+P1b46c6be,Europe,1,9.0,9933,0.39,82,6.7
+P6a4ee561,Other regions,5,1.0,2496,0.19,4,1.6
+P5f1f8957,Other regions,1,8.7,7496,0.69,25,4.3
+Pe313ce70,Gulf,2,2.2,1883,0.83,15,2.3
+P5022cdcf,Tilal region,7,0.3,102,0.73,1,1.1
+P8979ffa3,Gulf,5,1.1,2044,0.09,3,1.4
+Pee50639f,Asia,2,7.1,12744,0.24,58,3.1
+Pca43e09f,Europe,2,6.2,11222,0.4,22,3.1
+P9bf84944,Gulf,2,8.6,10853,0.68,54,5.2
+P0bc8f199,Tilal region,14,0.0,102,0.79,2,2.1
+Pbbce720c,Gulf,6,2.7,1324,0.9,10,2.3
+P8ca28c07,Tilal region,4,2.2,1465,0.8,22,1.0
+Pfc66d735,Asia,1,6.7,19800,0.37,108,3.6
+P643fa220,Tilal region,13,0.1,170,0.77,1,1.3
+P6c6044fe,Tilal region,12,0.0,368,0.72,1,3.3
+P193c702b,Gulf,3,3.1,1119,0.87,15,3.1
+Pde73f2f4,Other regions,6,1.0,2039,0.13,6,1.0
+Pc599c6c9,Tilal region,7,0.2,159,0.87,1,1.2
+P4174183a,Tilal region,11,0.2,374,0.71,0,1.3
+P1c49e457,Europe,1,10.5,11723,0.4,50,3.8
+P8bd7fc01,Tilal region,17,0.2,346,0.7,0,4.1
+Pc319a3ec,Tilal region,12,0.0,354,0.76,1,2.5
+Pf911a3f5,Other regions,16,0.1,416,0.57,3,1.0
+P2c8f2b0f,Tilal region,9,0.1,286,0.57,2,1.3
+Pb9ea9c71,Tilal region,15,0.0,232,0.68,0,1.3
+P2721d2e3,Tilal region,12,0.2,130,0.84,4,1.4
+Pa7f845cd,Other regions,6,1.4,2147,0.87,10,2.8
+Pdabd77ce,Other regions,6,1.5,1731,0.09,9,1.6
+Paef40801,Other regions,1,10.8,6332,0.55,33,3.7
+P15bd1df6,Gulf,4,2.6,2917,0.78,15,2.9
+P635767c5,Gulf,6,1.1,2999,0.97,15,2.1
+Pf2c197f6,Europe,1,11.9,5842,0.18,49,6.2
+P48c29d27,Tilal region,19,0.1,173,0.78,1,2.2
+P91659db7,Gulf,4,1.9,2026,0.76,9,2.6
+Pbbeaeca2,Asia,5,2.7,1176,0.93,8,2.0
+P47d1e3ef,Other regions,4,2.1,1988,0.92,12,3.1
+Pc93fa8f9,Other regions,7,2.2,2208,0.94,15,2.4
+P0eb2b17c,Gulf,4,1.0,1921,0.94,11,2.3
+P4bee5e96,Tilal region,15,0.0,137,0.81,0,2.0
+P3e137be5,Gulf,3,1.8,1854,0.89,14,2.2
+P66d822f8,Europe,2,9.5,9175,0.61,78,5.2
+Pb36c48ee,Gulf,5,2.2,3118,0.8,14,2.5
+P8a420a9e,Other regions,3,2.1,1990,0.74,12,2.9
+P6557086e,Other regions,4,2.3,1946,0.74,5,2.2
+Pf53f6104,Tilal region,13,0.0,231,0.76,1,1.1
+P52186f5f,Gulf,3,2.2,2002,0.81,17,2.7
+P6d803a6e,Europe,1,11.5,7728,0.27,61,5.2
+P95427724,Other regions,13,0.0,99,0.85,2,2.1
+Pcf50d29b,Other regions,3,1.8,1368,0.93,13,2.2
+Pdc41bf82,Gulf,3,2.8,1742,0.84,12,2.2
+P3463a0a5,Tilal region,11,0.2,211,0.68,0,2.4
+Pf6c8cca1,Tilal region,9,0.0,177,0.64,1,4.1
+Pbdae6620,Tilal region,11,0.1,159,0.59,2,1.3
+P9415a917,Tilal region,14,0.3,198,0.82,0,1.0
+Pa92e0331,Europe,1,5.0,10633,0.19,29,4.9
+Pc4d7dce4,Tilal region,16,0.0,202,0.75,1,1.0
+Pd8192198,Other regions,4,1.9,1997,0.93,14,2.9
+P363dd343,Other regions,4,1.4,1530,0.55,15,3.3
+P321a3491,Tilal region,7,0.2,271,0.69,1,1.5
+P7f3e9ac1,Tilal region,13,0.0,284,0.74,0,1.2
+P4c2e574c,Tilal region,8,0.2,184,0.61,0,1.2
+Pb8f26add,Gulf,2,2.1,1494,0.72,12,2.7
+P29844a28,Gulf,3,2.8,1061,0.61,12,2.1
+P729b0e8d,Gulf,5,2.0,1862,0.2,2,1.5
+Pc7758466,Asia,1,8.4,12266,0.4,193,2.5
+P2de66095,Other regions,5,2.3,2217,0.89,9,2.8
+P3f01735d,Asia,2,1.9,1322,0.79,12,2.3
+P5c3776cf,Other regions,3,3.4,1589,0.9,11,2.2
+P3e0c17d3,Other regions,3,2.7,2105,0.93,10,1.1
+Pc2c4035e,Gulf,1,8.4,4506,0.61,72,5.2
+P00d708ed,Tilal region,17,0.1,287,0.7,1,1.1
+P0931090e,Tilal region,8,0.0,231,0.58,0,1.2
+P843a2033,Tilal region,16,0.2,109,0.4,2,1.4
+P048943be,Tilal region,9,0.0,195,0.85,1,1.4
+P82502712,Tilal region,4,3.1,1499,0.76,16,1.9
+Pac8063ac,Other regions,2,1.5,1729,0.93,13,3.0
+P3520bc66,Europe,2,6.5,6979,0.47,119,5.3
+P00e6b653,Tilal region,7,0.1,252,0.85,0,1.4
+P23c67825,Other regions,3,2.0,2345,0.97,14,2.8
+P096d9690,Other regions,4,2.1,2998,0.89,17,2.0
+P53b9449b,Tilal region,11,0.2,183,0.88,1,1.1
+P9177457a,Tilal region,17,0.0,210,0.92,1,1.1
+P276c39d6,Other regions,5,2.4,2044,0.95,15,2.4
+P545685f7,Tilal region,4,2.7,2448,0.9,15,2.7
+P4204f777,Tilal region,10,0.3,257,0.59,0,1.2
+Pae322b31,Other regions,3,3.2,3053,0.8,13,2.3
+P083d2d98,Other regions,4,2.5,1632,0.52,7,2.7
+P834db1f3,Asia,7,2.0,1591,0.18,4,1.3
+Pde86a231,Tilal region,11,0.0,198,0.85,2,1.3
+Pd1db9ef8,Gulf,3,2.4,2591,0.7,12,2.4
+Pe2463310,Tilal region,8,0.2,132,0.69,1,2.2
+Paf52dc22,Asia,1,7.3,8894,0.11,46,5.4
+Pa1ab6e0e,Tilal region,11,0.0,285,0.87,2,1.4
+P2259f111,Tilal region,19,0.1,291,0.74,1,1.1
+P9b9cc4ae,Tilal region,11,0.1,238,0.68,1,3.1
+P9cfd16c0,Tilal region,10,0.1,188,0.9,3,2.3
+Pab851864,Other regions,3,2.2,2121,0.67,7,2.0
+P5413af47,Tilal region,13,0.0,291,0.69,2,2.2
+P872cb797,Asia,2,2.5,1154,0.82,14,2.8
+P02bc2485,Tilal region,16,0.0,272,0.83,0,1.4
+Pb0841134,Tilal region,14,0.2,249,0.77,0,1.4
+Pc9dac311,Gulf,3,2.4,1051,0.87,7,2.2
+P939fe539,Tilal region,2,1.3,1589,0.77,11,2.8
+Pd0f796e7,Tilal region,12,0.4,328,0.74,0,1.2
+Pb959137d,Tilal region,12,0.2,213,0.9,0,2.4
+P8b2c3696,Other regions,4,2.7,1617,0.88,8,2.8
+P91fb0b48,Gulf,2,2.6,2207,0.92,10,2.8
+Pca935111,Asia,1,10.1,9573,0.26,46,3.7
+P1de0049e,Europe,1,9.1,6347,0.33,74,6.0
+P375dbc3b,Tilal region,13,0.5,210,0.79,0,2.0
+Paaccaf91,Tilal region,16,0.2,214,0.43,2,1.4
+P4a6403d6,Tilal region,12,0.2,236,0.46,2,1.5
+P5a818ab0,Other regions,4,2.4,2263,0.8,13,1.3
+P8f774cce,Other regions,7,1.3,1848,0.96,15,2.5
+P529b5787,Tilal region,14,0.3,463,0.59,1,1.2
+Pd0bd6150,Gulf,2,2.2,1991,0.83,18,2.3
+Pbf694cb5,Tilal region,9,0.2,235,0.62,2,1.4
+P5d0f366f,Tilal region,11,1.0,3343,0.04,7,0.4
+P341c07d6,Gulf,4,1.6,1689,0.81,10,2.4
+P491e4864,Other regions,3,3.3,1197,0.51,15,1.7
+P7c8943a3,Other regions,2,12.0,12622,0.27,48,5.4
+Pac485de6,Europe,2,5.0,4533,0.34,38,4.6
+Pdf8f0579,Other regions,3,1.4,1034,0.97,14,2.2
+Pb7be6d9c,Asia,3,1.0,2650,0.28,4,0.5
+P153fab94,Other regions,2,2.0,2030,0.55,8,2.7
+P932fe1b9,Asia,4,2.3,1594,0.74,12,2.6
+Paeac4068,Tilal region,4,2.8,1500,0.69,14,2.5
+P9815c8a5,Tilal region,14,0.1,313,0.58,1,1.5
+P76c04ecc,Tilal region,11,0.1,220,0.58,1,1.5
+P9441bf72,Asia,3,1.9,2515,0.77,11,3.4
+P113c1fe9,Tilal region,14,0.0,133,0.61,0,1.2
+P0f8aa3c8,Other regions,4,1.6,2060,0.93,9,2.9
+P162d249e,Tilal region,8,0.2,192,0.8,0,1.5
+P15663217,Asia,1,11.2,10168,0.13,21,4.7
+Pf37b111c,Tilal region,15,0.4,218,0.64,0,1.1
+P78b7672c,Other regions,5,2.2,1929,0.2,5,1.0
+Pf1cbe2ac,Europe,1,10.7,4944,0.42,105,4.6
+Pcdcd59e7,Other regions,4,1.8,2564,0.75,7,1.8
+P50ca1bf3,Tilal region,11,0.1,258,0.85,3,1.0
+Pc4cef072,Gulf,5,2.0,1540,0.86,7,2.0
+P9ac82f22,Other regions,7,1.6,2608,0.22,6,1.6
+Pae8a1032,Other regions,3,2.8,1794,0.91,9,2.5
+P1ec817e2,Tilal region,13,0.1,371,0.72,2,1.3
+Pad32f64d,Tilal region,10,0.1,200,0.92,1,2.4
+P7e08cc11,Tilal region,12,0.0,222,0.72,2,2.5
+P96c98ed1,Other regions,3,1.4,1528,0.8,13,2.4
+P0f88cf7b,Tilal region,10,0.0,185,0.74,4,1.3
+Peb6ed849,Tilal region,10,0.2,186,0.38,0,2.2
+P166686e1,Europe,1,6.7,10294,0.27,91,3.8
+P06ad5546,Tilal region,7,0.0,201,0.77,0,1.5
+P64dcbddc,Tilal region,9,0.0,207,0.77,1,1.0
+P4568a34b,Tilal region,4,1.3,4275,0.64,6,0.3
+Pf926f93d,Tilal region,13,0.1,177,0.9,1,1.4
+P73a3b59c,Europe,1,9.1,12187,0.33,28,5.1
+Pce9285a4,Tilal region,2,2.3,1357,0.9,6,1.7
+Pb6402813,Tilal region,15,0.3,170,0.86,0,1.4
+P4b802c65,Gulf,2,2.0,2657,0.79,11,2.3
+P1e1a571c,Other regions,1,8.5,5177,0.21,61,5.3
+P85b06de4,Other regions,5,1.4,1257,0.79,15,1.8
+Pbebce5e0,Other regions,4,2.1,5313,0.02,8,1.8
+Pf3cd0a80,Other regions,3,1.7,2723,0.21,4,1.4
+Pe77e5b70,Asia,4,1.6,2552,0.71,8,2.1
+P9dc5a7b1,Tilal region,13,0.0,253,0.78,1,1.2
+P9dec5e29,Tilal region,13,0.0,204,0.67,0,1.3
+P75ba957e,Other regions,8,0.1,236,0.49,0,1.0
+Pe185d0da,Asia,1,8.2,13703,0.29,48,5.7
+P08ca49af,Tilal region,12,0.1,286,0.91,1,2.1
+P0baaafb7,Tilal region,11,0.0,176,0.8,4,1.3
+P6cbe8d1f,Asia,1,8.6,6105,0.68,160,3.7
+Pc8126607,Other regions,6,1.5,2342,0.05,4,0.6
+Pb99c4aa8,Gulf,3,2.3,2686,0.58,13,2.7
+Pa6b92a01,Other regions,3,2.7,2352,0.87,17,1.6
+P7d93c8bd,Tilal region,13,0.3,185,0.79,1,1.4
+P4cc5727a,Tilal region,15,0.2,125,0.7,1,4.3
+P367011e5,Other regions,9,0.0,197,0.51,2,1.0
+P4c78a1ab,Europe,1,11.1,6209,0.35,49,3.4
+Padb1eea9,Other regions,3,1.0,2236,0.76,3,2.9
+P221dc171,Tilal region,9,0.0,150,0.86,0,1.4
+P1be40e56,Tilal region,16,0.2,435,0.7,2,2.3
+Pef957b75,Tilal region,11,0.1,211,0.81,0,1.0
+P6b20b524,Europe,1,11.8,4973,0.57,85,2.5
+Pf7714020,Europe,1,9.3,9943,0.24,116,4.7
+P6106d93e,Other regions,4,2.0,1433,0.9,10,3.5
+P972252f2,Other regions,4,3.2,1257,0.66,13,2.4
+Pe021912a,Other regions,4,2.0,944,0.76,9,2.2
+P6b266f7b,Gulf,1,9.0,14819,0.21,32,4.9
+P19bc62db,Tilal region,12,0.0,199,0.64,1,1.1
+P6d235bda,Gulf,2,9.1,3477,0.26,100,4.8
+Pe4ac7a4a,Other regions,12,0.0,347,0.83,0,1.3
+Pefed3f48,Other regions,10,0.3,271,0.78,3,1.1
+P454b8461,Europe,1,6.3,9154,0.27,231,7.4
+P366f897a,Other regions,3,1.8,2273,0.67,7,2.4
+Pb8847795,Gulf,3,1.0,2217,0.34,4,1.0
+P28953362,Europe,1,8.2,6325,0.25,156,4.8
+P22dd60c9,Tilal region,15,0.1,215,0.67,0,2.1
+Paa46ccc9,Other regions,7,2.0,1763,0.29,5,0.0
+Pb0629046,Other regions,3,1.0,2466,0.76,8,3.2
+P1f1822de,Asia,1,9.5,6864,0.13,24,5.5
+P12968b71,Tilal region,12,0.0,356,0.81,0,1.5
+Pefeb0212,Other regions,1,6.7,9929,0.3,87,4.3
+Pdba1d93f,Other regions,3,2.3,1989,0.91,9,2.7
+P0074a4b6,Tilal region,10,0.1,202,0.65,4,2.0
+P4a51026c,Asia,3,3.1,1689,0.86,17,3.1
+P236a7283,Tilal region,18,0.0,239,0.89,2,1.5
+P867fb7f3,Other regions,10,1.2,3311,0.25,4,0.6
+Pd6236a52,Tilal region,8,0.2,284,0.84,0,1.2
+P6457b8c0,Other regions,13,0.1,193,0.85,2,1.1
+Pb4a9058b,Gulf,3,2.4,2039,0.87,12,2.1
+P7d534b0e,Tilal region,12,0.0,240,0.57,2,1.1
+P738b7b8f,Tilal region,14,0.0,161,0.82,1,3.4
+Pa4ef1300,Tilal region,8,0.3,243,0.82,1,1.4
+Pe0cf3f69,Asia,5,1.1,2911,0.03,7,1.2
+Pc8584eca,Tilal region,12,0.0,193,0.66,0,1.1
+Pf5deadae,Tilal region,15,0.2,170,0.56,0,1.4
+Ped9ae98b,Other regions,3,2.3,1145,0.93,8,2.6
+P4f3c89ed,Tilal region,12,0.0,305,0.49,3,1.3
+P02a952e6,Tilal region,11,0.2,276,0.76,1,3.4
+Pa712daee,Europe,1,7.6,8479,0.48,77,6.2
+P3312d6f5,Other regions,2,1.6,1633,0.75,7,2.1
+P2b818b51,Other regions,2,1.9,839,0.88,13,1.8
+P3a4975ee,Gulf,5,1.6,2537,0.19,2,1.0
+Pb3b4b9b0,Tilal region,16,0.1,240,0.41,1,1.4
+P80b9bc48,Gulf,2,1.4,2304,0.91,13,2.6
+P3483612b,Tilal region,8,0.1,159,0.69,0,1.2
+Pcee12e86,Gulf,6,1.3,2067,0.94,16,3.2
+P2100216f,Tilal region,10,0.0,294,0.5,1,1.3
+P3c6f9911,Tilal region,8,0.0,148,0.55,1,1.2
+P2a35fa44,Tilal region,11,0.1,372,0.68,1,1.2
+P60529d02,Gulf,2,2.1,2242,0.81,15,2.2
+P328f9583,Tilal region,8,0.3,147,0.6,1,1.1
+P869d415b,Gulf,2,2.7,2218,0.81,7,2.0
+Pa01e4917,Tilal region,10,0.0,455,0.7,0,1.2
+P0cdf420e,Europe,1,10.3,7692,0.38,62,5.1
+P2f514399,Other regions,7,1.0,1921,0.73,15,2.6
+P63adf702,Europe,1,7.8,9910,0.1,34,3.6
+P6798f466,Asia,5,1.0,3980,0.06,2,0.0
+P0ca192b4,Other regions,1,9.9,5969,0.33,42,5.5
+P9404c991,Tilal region,15,0.3,256,0.76,0,1.2
+P276c3a14,Tilal region,15,0.0,162,0.84,1,1.0
+P2e34bc64,Other regions,3,1.2,2429,0.91,16,2.7
+Pe4f0cd0f,Gulf,8,2.0,2300,0.26,9,1.1
+P9d14acbc,Other regions,7,1.4,2088,0.2,4,0.2
+P2c246f16,Gulf,7,1.5,2098,0.33,3,1.3
+Pb5816678,Tilal region,13,0.0,430,0.81,1,1.2
+P476596ed,Europe,2,8.1,10223,0.73,62,6.0
+Pb2da46cb,Other regions,10,0.3,347,0.88,1,1.3
+Pb7a4743c,Other regions,1,10.4,7024,0.2,95,6.7
+Pe6e61c8a,Other regions,2,2.3,2092,0.75,14,2.5
+P2e4ebb3c,Tilal region,13,0.2,220,0.42,1,1.3
+Ped91919b,Other regions,3,1.9,1564,0.9,14,2.3
+P394bd2a3,Tilal region,14,0.2,120,0.87,1,1.4
+P25989e5d,Europe,1,8.6,5066,0.5,36,5.6
+P3db8f32e,Asia,2,2.2,1307,0.92,8,2.4
+P7b501fcd,Tilal region,11,0.3,240,0.53,0,2.3
+Pc7f7068f,Other regions,4,1.5,1190,0.8,11,1.5
+Paa456b0d,Other regions,2,2.5,1645,0.76,20,3.9
+Pef941ea3,Europe,1,9.6,12976,0.75,99,5.4
+P3f887d6f,Gulf,3,1.4,2493,0.93,16,2.7
+Pb13811ec,Gulf,4,3.4,2057,0.8,11,2.4
+P048343d7,Asia,1,10.1,9758,0.57,55,5.2
+P639adbbb,Other regions,7,2.0,3296,0.08,5,0.2
+P7381d0e5,Tilal region,16,0.2,116,0.95,0,1.0
+P0aa07369,Tilal region,11,0.1,226,0.39,1,1.3
+Pe6d1d5a6,Other regions,3,1.0,2464,0.79,16,2.7
+P7b0d2e17,Europe,1,6.6,8537,0.23,266,5.3
+P8dab8d88,Other regions,1,9.6,10263,0.28,65,5.1
+P1023683b,Tilal region,15,0.1,97,0.74,1,1.1
+Pce6e3227,Tilal region,10,0.0,246,0.52,1,2.4
+Pbb31d969,Tilal region,13,0.2,381,0.87,0,1.2
+Pcdba0849,Asia,1,8.6,5363,0.53,107,2.7
+Pf2d9f64f,Tilal region,3,2.6,1491,0.92,10,2.9
+P75c66ca1,Tilal region,14,0.4,177,0.76,0,1.4
+P71f288ab,Tilal region,12,0.3,203,0.5,3,1.2
+P2600ed7d,Tilal region,11,0.3,152,0.71,1,2.4
+Pe1c0ae42,Tilal region,11,0.0,300,0.66,0,1.0
+P06f2badf,Other regions,3,1.0,2484,0.74,14,3.2
+P12bfc508,Other regions,11,0.0,276,0.87,1,2.1
+P99c8820d,Europe,2,12.1,7381,0.47,125,7.3
+P4df8750a,Other regions,7,1.3,3182,0.11,3,1.0
+Pe8439e6f,Gulf,9,1.9,2030,0.19,4,1.6
+Pb5be5512,Other regions,7,1.1,2768,0.28,7,0.2
+Pce94bffa,Asia,5,1.8,2060,0.71,10,1.8
+P79cef1d1,Tilal region,11,0.1,214,0.64,0,2.3
+Pa4c80d82,Other regions,3,2.5,4048,0.6,18,3.1
+P1779208c,Europe,1,5.6,7605,0.69,101,6.2
+Pb00df772,Tilal region,12,0.0,104,0.87,1,1.4
+P6b9743da,Tilal region,3,2.7,1877,0.78,17,2.6
+Pc37f13de,Tilal region,10,0.0,277,0.54,1,2.1
+P0ae2b93c,Asia,3,2.5,2612,0.57,10,2.6
+P61544840,Other regions,3,2.6,2745,0.79,15,2.6
+P2590a2b2,Tilal region,17,0.3,354,0.64,1,2.0
+Pa8d8f219,Gulf,5,1.0,2158,0.08,4,1.0
+P9f8efd5e,Tilal region,9,0.0,296,0.63,1,1.5
+P4db2d0dc,Tilal region,3,3.1,1886,0.93,9,2.0
+Pf5a99a33,Other regions,5,2.4,1541,0.83,20,2.0
+P26011a4c,Tilal region,13,0.0,160,0.72,5,1.5
+P39464b98,Other regions,4,2.7,1180,0.84,12,2.7
+P2677c317,Tilal region,8,0.0,182,0.77,1,1.1
+Pb38154e3,Other regions,9,0.0,210,0.59,0,3.2
+P90204868,Gulf,2,3.0,2332,0.87,18,2.3
+P2760d59a,Tilal region,10,0.2,110,0.89,0,3.1
+Pdb678e46,Tilal region,16,0.0,280,0.93,2,1.2
+P0d3160e1,Tilal region,13,0.2,265,0.81,0,3.0
+Pd509bc42,Other regions,1,8.6,8031,0.51,82,5.7
+P35e20cf7,Other regions,3,2.5,1665,0.04,6,1.1
+Pcdde0e02,Tilal region,10,0.4,285,0.54,2,1.3
+P37acc8c8,Other regions,3,2.2,1088,0.84,15,2.7
+P13000830,Other regions,3,1.8,1077,0.88,8,2.6
+Pc9e35fa3,Gulf,4,1.5,2042,0.85,9,2.3
+P6b8cd7e8,Asia,1,6.0,12025,0.26,132,4.3
+Pa6cbf3cf,Tilal region,12,0.0,245,0.61,2,2.0
+Pa866d217,Tilal region,8,0.2,418,0.75,0,1.0
+P9022ed5b,Other regions,3,3.4,2290,0.84,8,2.5
+P231b8a81,Asia,1,9.0,14511,0.18,73,4.9
+Pb2dab01a,Gulf,6,3.2,1971,0.42,16,2.6
+P0fb17c60,Asia,2,4.0,1677,0.65,10,3.3
+Pec1bda0e,Europe,1,9.5,6214,0.48,31,4.5
+P78ebbd4d,Gulf,11,2.2,2220,0.83,11,2.6
+Pd49ab619,Tilal region,6,1.2,1882,0.13,11,0.0
+Pd1e047cd,Other regions,7,1.6,2009,0.04,4,0.0
+P5bc0aaa9,Asia,9,1.3,2556,0.2,8,1.1
+Paf576bb8,Tilal region,13,0.2,192,0.95,1,2.4
+P3b4a6855,Tilal region,13,0.4,209,0.54,1,1.4
+P03a58060,Other regions,2,5.1,10013,0.45,88,4.8
+P530930b9,Other regions,2,1.9,2792,0.63,17,2.5
+Ped6a1f66,Tilal region,10,0.1,574,0.84,2,1.4
+P9714719f,Tilal region,4,1.6,1752,0.91,12,2.3
+P6817ee13,Tilal region,10,0.1,187,0.52,1,1.2
+P44e55361,Gulf,3,2.4,1865,0.93,13,2.1
+Pad60e55e,Europe,1,5.0,3889,0.52,90,5.0
+P57895548,Tilal region,5,2.2,2711,0.76,7,3.1
+P937e1b7e,Tilal region,9,0.0,200,0.69,0,1.1
+P7a6f8e15,Asia,6,1.2,3841,0.25,2,0.9
+Pe03b1e4a,Tilal region,11,0.2,280,0.71,0,1.3
+P068ef821,Other regions,16,0.1,301,0.83,2,1.3
+Pd037e5ff,Tilal region,12,0.1,261,0.86,2,1.2
+P2ef7ecae,Tilal region,9,0.3,331,0.88,0,1.4
+Pa323e5c7,Tilal region,17,0.1,272,0.9,0,1.2
+P6e508452,Gulf,3,2.6,1622,0.95,8,1.8
+P6e95fcc1,Tilal region,10,0.0,224,0.8,0,1.4
+P247f91d9,Gulf,3,2.9,1835,0.52,13,3.3
+P28c3bf35,Tilal region,14,0.0,173,0.54,0,1.4
+P77ce36dd,Tilal region,7,0.3,186,0.85,0,1.2
+P018e73df,Tilal region,13,0.1,208,0.89,2,1.1
+Paae3229f,Europe,1,10.9,9978,0.55,32,6.1
+P4309c003,Tilal region,9,0.0,307,0.72,2,1.1
+P6d4cc8d1,Tilal region,12,0.0,298,0.78,1,2.2
+P4b08f710,Other regions,4,1.6,2105,0.83,21,2.1
+P41bbc7fb,Asia,6,1.7,1731,0.14,5,0.1
+P54a00eeb,Tilal region,13,0.1,242,0.84,0,2.5
+P1d915d31,Other regions,5,1.1,1782,0.79,11,2.5
+P70686be9,Other regions,3,1.5,1050,0.89,8,3.1
+Pd7ba088a,Other regions,10,0.2,268,0.62,1,1.1
+Pc7a4abfd,Gulf,9,2.2,2261,0.08,9,0.3
+Pe3558e1d,Other regions,5,3.1,923,0.72,15,2.7
+P375de0ac,Tilal region,12,0.1,236,0.92,0,1.0
+P3e662245,Other regions,2,1.8,1527,0.68,15,2.9
+P646e516a,Europe,1,5.8,4966,0.33,56,6.4
+P43c5d2e4,Tilal region,13,0.2,315,0.74,0,2.2
+P508f33fa,Gulf,3,1.6,2600,0.89,16,1.5
+P6fd177b3,Tilal region,11,0.1,103,0.83,0,1.3
+Pca868e05,Gulf,3,2.2,2046,0.74,17,2.5
+P6224828a,Other regions,3,2.4,2535,0.81,18,3.4
+P5fbccddb,Asia,5,1.3,2248,0.24,7,0.2
+Pfb94d75b,Other regions,14,0.0,158,0.63,1,3.3
+Pdcef876c,Other regions,7,1.0,2365,0.19,5,0.8
+Pb20b1936,Asia,6,1.9,4051,0.41,3,1.0
+P039f233e,Other regions,3,1.0,1397,0.88,10,3.4
+P057ad85a,Tilal region,9,0.3,182,0.84,2,1.5
+P2625353a,Tilal region,14,0.0,232,0.85,0,1.1
+P85ab572b,Gulf,4,2.1,1860,0.7,12,2.6
+P9f6246d8,Gulf,3,2.2,1405,0.93,9,3.1
+P527bb31a,Other regions,3,1.8,1586,0.88,11,2.3
+P840777fa,Other regions,10,0.1,209,0.87,1,1.2
+P1cf7b82f,Gulf,2,2.8,2582,0.83,13,2.7
+P27af859d,Tilal region,15,0.0,203,0.75,1,1.5
+Pf046b538,Other regions,10,1.9,2331,0.07,5,2.2
+P0fe0cd38,Other regions,13,0.2,227,0.67,1,1.4
+P1420506c,Asia,3,2.8,1877,0.81,13,2.4
+P6cc3bce5,Tilal region,15,0.2,223,0.9,1,1.3
+P4c3de20e,Other regions,3,3.7,837,0.91,12,2.5
+P57d824a2,Gulf,2,8.3,7246,0.71,47,5.0
+P6e995cd1,Tilal region,15,0.0,217,0.43,2,2.2
+P1220cb49,Gulf,7,1.8,2293,0.15,3,0.7
+Pa5351631,Europe,1,9.9,8249,0.49,63,3.8
+P2d022588,Other regions,4,2.1,2909,0.97,8,2.1
+P57abd78f,Asia,5,1.8,3688,0.02,5,0.6
+P47a3c2cb,Tilal region,16,0.2,181,0.67,0,1.1
+Pd4173c81,Other regions,6,2.2,1333,0.77,13,3.6
+P6e7e20f6,Tilal region,14,0.0,125,0.7,1,2.3
+P71350358,Tilal region,13,0.2,264,0.7,0,1.3
+P89285540,Europe,1,9.8,14759,0.38,64,4.7
+P78c64491,Other regions,3,1.5,1272,0.23,2,1.1
+P4679b6a1,Europe,1,10.8,7172,0.36,158,4.1
+P1e7e2ab6,Gulf,5,1.1,4022,0.27,7,0.6
+Pc548a1e8,Tilal region,11,0.2,213,0.44,2,1.3
+Pbab92aac,Other regions,1,16.7,8187,0.41,92,5.1
+Pdc6ece0c,Tilal region,14,0.0,137,0.78,1,1.3
+Pff317ae2,Tilal region,9,0.2,169,0.74,0,1.5
+Pd8db38ca,Other regions,4,1.0,2760,0.13,10,1.0
+Pdb6fc67c,Tilal region,5,1.9,2626,0.12,1,0.2
+P7678e8f8,Tilal region,8,0.1,443,0.68,3,1.4
+P7e7ca12b,Gulf,5,1.0,2256,0.12,8,0.9
+P244d048e,Other regions,3,1.3,1397,0.82,11,1.6
+P4e29579e,Other regions,5,2.0,2524,0.04,3,0.0
+P0f689368,Tilal region,18,0.2,239,0.81,1,1.5
+P41c14b3e,Other regions,1,8.6,7247,0.21,40,5.9
+P95c85dee,Tilal region,19,0.0,256,0.84,1,1.5
+P1aa47b92,Tilal region,13,0.1,300,0.93,1,3.1
+P12dfc06e,Other regions,3,2.0,1810,0.9,10,3.4
+P6ce3e61b,Tilal region,11,0.1,169,0.54,1,1.3
+P71177e06,Tilal region,21,0.0,216,0.81,0,1.2
+P8deb5015,Tilal region,13,0.0,235,0.61,0,1.4
+Paefa3a9d,Other regions,2,1.2,1079,0.61,16,3.9
+Pafdfbea3,Other regions,6,1.0,2024,0.09,5,0.9
+P225ef743,Europe,1,10.9,8895,0.19,42,3.8
+P2515b0c4,Other regions,11,0.1,118,0.59,0,1.0
+P4cade28e,Other regions,4,2.2,1028,0.74,10,1.9
+Paa17f12a,Other regions,3,2.6,1940,0.84,15,2.4
+P19f41832,Gulf,3,2.9,909,0.88,7,3.3
+P88bf8c04,Asia,1,12.7,10353,0.09,87,5.7
+Pba0563c0,Other regions,3,2.3,2116,0.74,12,2.7
+P4050a270,Other regions,3,3.2,2093,0.92,13,3.7
+Pe9e78c07,Tilal region,11,0.1,257,0.87,1,2.1
+P33b77d4f,Europe,1,12.1,7878,0.37,58,5.4
+P13dc41cd,Gulf,2,2.2,1363,0.88,13,1.9
+P6af22bfa,Other regions,2,2.8,1339,0.93,12,2.5
+Peda02758,Tilal region,11,0.2,133,0.93,0,2.2
+P837ed10b,Asia,1,5.0,5230,0.23,57,5.8
+P8c37ee41,Tilal region,20,0.3,150,0.89,0,2.0
+P29a20e6f,Tilal region,14,0.2,162,0.89,0,2.3
+P91f2a880,Europe,1,13.5,7514,0.44,87,5.4
+Pb861e375,Tilal region,13,0.0,244,0.92,2,2.1
+P6cb9ea9e,Other regions,5,3.0,2758,0.66,8,2.2
+Pee66d595,Other regions,3,3.1,2277,0.8,11,3.8
+Pb0a8bc01,Other regions,10,0.2,142,0.8,1,1.1
+P1236ac3c,Other regions,4,1.2,2332,0.91,18,2.5
+Pfac47e22,Other regions,2,2.5,2914,0.84,14,2.7
+Pc90b6344,Tilal region,8,0.1,112,0.7,1,2.3
+Pe182a4a1,Tilal region,6,0.1,226,0.75,1,1.5
+Paace34af,Other regions,1,6.5,7350,0.61,73,3.5
+P0ca0a983,Other regions,10,0.2,127,0.84,3,2.5
+Pc0113c36,Tilal region,11,0.0,205,0.9,1,2.2
+P002774a8,Other regions,6,2.4,2078,0.83,10,3.3
+Pbc07debb,Tilal region,17,0.0,218,0.77,2,1.3
+Pb3183d48,Other regions,3,1.9,1442,0.47,7,2.8
+Pbd887310,Tilal region,10,0.0,211,0.79,1,1.2
+P25606914,Other regions,1,11.0,4120,0.31,116,6.1
+P0128e0f4,Tilal region,16,0.0,216,0.72,1,2.2
+P20b32484,Europe,1,11.2,11184,0.61,40,3.8
+Pead4e6e3,Tilal region,12,0.2,149,0.63,0,1.2
+P4c941dd2,Tilal region,15,0.2,233,0.76,1,3.1
+P8c2b869f,Other regions,3,1.2,2392,0.89,15,2.6
+P24756869,Asia,1,7.9,7341,0.11,55,5.4
+Pa15098d8,Europe,1,9.9,5595,0.33,62,2.9
+Pd21a57d0,Asia,1,13.5,7247,0.77,73,5.1
+Pd1963e70,Tilal region,15,0.1,225,0.74,2,2.3
+Pc376a31f,Other regions,2,1.4,1427,0.65,15,3.0
+Pa4fe5bc6,Tilal region,11,0.1,150,0.51,0,3.5
+Pe3fe839c,Other regions,4,2.4,1642,0.67,8,2.9
+P3168765c,Other regions,4,1.2,1235,0.93,13,1.8
+P2cdcf2fd,Other regions,5,1.6,3595,0.86,11,2.3
+P60edb77a,Tilal region,10,0.4,596,0.51,0,3.5
+Pa0df9399,Other regions,2,2.5,2797,0.75,8,2.0
+Pd23e7118,Tilal region,14,0.5,201,0.77,1,1.3
+Pdcca615b,Other regions,3,2.0,1974,0.72,13,3.1
+P80c14964,Tilal region,14,0.1,135,0.7,1,2.3
+P5b60282f,Tilal region,10,0.0,311,0.72,2,1.2
+Pb77dc3cd,Asia,1,7.7,4161,0.2,83,5.8
+Pfb91a110,Other regions,2,10.2,7185,0.33,55,4.8
+P6bda0104,Other regions,6,1.4,2182,0.07,5,0.2
+Pa40e341f,Other regions,10,0.1,202,0.72,2,2.3
+Pb5ca030e,Asia,2,2.0,2059,0.89,9,3.5
+P54cb7322,Tilal region,11,0.2,301,0.48,0,2.5
+P3fd4af46,Asia,3,1.9,2112,0.7,16,3.0
+P687f9474,Other regions,14,0.2,467,0.65,1,2.3
+Pd9a0b4ee,Other regions,5,2.2,2398,0.12,7,0.6
+P5012f265,Tilal region,14,0.2,369,0.85,1,1.5
+P7606a66e,Gulf,7,1.0,3866,0.32,11,1.4
+P749a4eb8,Other regions,9,3.7,1720,0.83,4,2.0
+P89f4efc4,Tilal region,7,0.0,229,0.94,0,2.4
+P98099df8,Other regions,12,0.1,133,0.66,2,1.4
+Pd6c01948,Asia,1,5.6,4768,0.26,35,5.9
+P7ed8dafb,Tilal region,13,0.0,187,0.77,3,1.2
+P9785b31e,Tilal region,19,0.5,228,0.7,0,2.5
+P5f7e21c1,Asia,5,1.9,3805,0.08,8,0.1
+Pefd41edc,Other regions,3,2.3,2221,0.55,13,2.9
+P5ebff0eb,Gulf,3,2.6,2196,0.92,16,2.2
+P1ce38080,Other regions,6,1.4,3401,0.06,6,1.4
+P577213ea,Tilal region,7,1.8,2481,0.1,2,0.0
+P594dbbbd,Gulf,3,2.8,1542,0.91,11,2.8
+Pf9e502c3,Asia,2,8.2,12020,0.49,31,6.1
+Pa324c16d,Other regions,2,2.8,1616,0.86,6,2.9
+P15fb0dc4,Tilal region,11,0.0,148,0.61,1,1.2
+P0faf3b8b,Asia,1,9.3,5134,0.2,74,3.4
+P3d64bad7,Tilal region,8,0.3,173,0.69,0,2.3
+P71d5f17c,Europe,1,5.0,11494,0.19,100,4.4
+P4d461b3f,Other regions,1,15.2,13942,0.54,70,4.5
+Pd5aa5c73,Other regions,3,1.5,1219,0.8,13,2.3
+Paec8526e,Tilal region,15,0.2,289,0.67,1,1.0
+P76da2586,Asia,5,1.7,1893,0.15,6,0.4
+P867a4686,Other regions,8,0.3,300,0.88,1,1.4
+P5823bc41,Other regions,3,2.8,3221,0.86,13,2.7
+P435828e5,Other regions,10,0.0,182,0.94,1,2.2
+Pe9413356,Other regions,7,1.9,1711,0.05,11,1.3
+Pb6c9f1dd,Tilal region,15,0.0,156,0.68,1,1.3
+P1a66f429,Gulf,3,2.3,2003,0.86,14,1.7
+Pd4e12388,Other regions,10,0.2,293,0.62,1,1.3
+P17b7ac9d,Other regions,5,1.5,2476,0.88,10,3.0
+P9539aa6e,Asia,1,9.5,4712,0.38,100,5.5
+Pa33fdac7,Other regions,15,0.2,340,0.43,1,1.5
+P5fa7b879,Asia,4,2.0,1676,0.75,16,2.5
+P68d75e19,Other regions,4,2.3,1419,0.11,6,1.9
+P36e9fc96,Gulf,1,6.2,12469,0.16,48,4.8
+Pe80d1ce0,Other regions,6,2.7,1798,0.86,9,3.1
+P47c404e8,Other regions,8,0.0,254,0.71,0,2.2
+Pc984b7a4,Tilal region,13,0.4,223,0.74,1,1.1
+Pa43397a9,Other regions,1,11.4,12542,0.39,60,3.7
+Pa1384cf8,Europe,1,13.0,7378,0.4,54,4.4
+Pe2ef065e,Other regions,4,2.9,4474,0.63,21,2.6
+P0cd9179a,Asia,1,12.0,9819,0.16,53,5.7
+P1a920982,Gulf,4,1.4,2023,0.88,9,2.9
+Pbb19123b,Tilal region,9,0.0,209,0.82,0,1.3
+P80a85694,Other regions,4,2.7,2142,0.7,13,1.7
+P569114b7,Gulf,2,2.1,1564,0.65,13,2.4
+P8786c858,Other regions,1,6.0,8179,0.25,55,4.5
+Paaed9d01,Other regions,2,3.1,1600,0.52,8,4.2
+P6dae1513,Tilal region,9,0.0,146,0.84,3,1.3
+Pd982683b,Tilal region,11,0.1,96,0.76,1,2.3
+P800335b5,Asia,1,6.1,8214,0.35,10,5.4
+P2f336004,Other regions,12,0.0,253,0.93,2,3.3
+P08162a4e,Asia,3,1.4,2604,0.87,7,2.1
+P70259078,Other regions,3,2.3,1830,0.68,11,3.2
+P56b1f41e,Other regions,3,2.9,1790,0.86,9,1.5
+P052d4aa5,Asia,5,1.0,2803,0.16,2,0.0
+Pa6b3765e,Asia,2,6.2,11933,0.23,50,5.0
+P875d020a,Other regions,7,1.5,3913,0.19,3,0.1
+Pdb7c75f3,Other regions,1,10.2,8448,0.49,70,3.9
+P9f7ca522,Tilal region,11,0.2,122,0.76,1,3.2
+P901e741b,Other regions,1,9.9,7246,0.42,46,4.9
+P2fabadb7,Tilal region,11,0.1,168,0.79,1,1.2
+P50942b5a,Tilal region,11,0.1,318,0.7,2,3.2
+Peccd5c37,Other regions,4,2.1,816,0.54,10,1.8
+P8caf2530,Other regions,2,1.0,1874,0.94,11,1.7
+Paea5e475,Europe,8,1.0,2237,0.21,6,0.8
+Pc51cf1c8,Other regions,16,0.1,199,0.79,1,1.4
+Pde92f544,Other regions,4,1.8,1952,0.86,9,2.3
+P519b59de,Other regions,4,1.8,3326,0.96,8,2.4
+P9a63c7a2,Asia,6,1.6,2592,0.33,3,1.2
+Pbf0367a5,Tilal region,8,0.0,216,0.76,1,1.1
+P8a8598fb,Other regions,6,2.5,1913,0.95,6,1.7
+P29072035,Tilal region,10,0.0,130,0.87,0,1.4
+Pfd042987,Tilal region,4,2.8,1794,0.88,19,3.1
+Pabdcca7a,Other regions,2,2.6,1459,0.76,13,2.6
+Pd87f050c,Other regions,1,8.4,8322,0.39,29,4.8
+P8450b72c,Tilal region,14,0.2,360,0.89,0,2.2
+P811e3d71,Other regions,4,1.0,2902,0.93,8,2.5
+P37f58ef4,Tilal region,8,1.5,2041,0.33,1,0.8
+Pdfa91bd6,Europe,1,15.6,6084,0.43,47,4.1
+P762412f0,Other regions,2,1.4,1678,0.84,12,2.0
+Pcb3df688,Tilal region,10,0.1,391,0.68,1,2.1
+Pf93d6b19,Tilal region,19,0.2,239,0.77,0,1.4
+P45ac9fe3,Tilal region,14,0.3,216,0.67,0,1.2
+P5ec2b5ab,Tilal region,11,0.3,266,0.72,3,2.1
+P7942b4af,Other regions,2,2.0,1465,0.65,25,2.3
+Pff601279,Other regions,13,0.0,447,0.77,0,1.5
+P764e11bf,Europe,1,10.2,6409,0.44,48,4.5
+Pf6653e64,Gulf,7,1.0,2424,0.07,6,1.3
+P61bdec0f,Other regions,2,2.4,1586,0.78,11,2.7
+Pdded400e,Tilal region,17,0.1,220,0.87,0,3.4
+P79418719,Other regions,3,2.2,1217,0.88,8,2.7
+P142948a8,Gulf,3,2.4,1827,0.74,6,2.6
+Pc29964c3,Other regions,4,2.3,1814,0.73,7,1.9
+P1958edf5,Tilal region,15,0.1,282,0.89,0,2.5
+Pf38db334,Gulf,1,6.5,8420,0.41,164,6.3
+P4ea26e4f,Other regions,2,1.7,2345,0.86,10,2.4
+Pf8bc474e,Gulf,3,3.3,837,0.76,19,1.7
+P85509dc4,Other regions,1,11.1,7778,0.23,66,4.0
+P6c37bd6a,Gulf,4,2.2,1275,0.93,15,2.4
+Pefaa0cc2,Other regions,1,7.3,18187,0.7,35,4.5
+Pa6279e54,Gulf,3,2.1,2110,0.87,5,2.8
+Pb4f96e98,Gulf,5,1.8,2733,0.51,3,0.8
+P4457fc48,Other regions,2,11.5,17570,0.64,126,5.2
+P306c4233,Tilal region,18,0.0,191,0.88,0,1.3
+P6782b51a,Tilal region,11,0.1,181,0.81,1,1.5
+P3dbdd49e,Tilal region,8,0.2,179,0.72,1,1.1
+P83d562e2,Tilal region,14,0.6,159,0.87,2,1.4
+P0bff5a32,Other regions,4,1.8,2821,0.15,4,0.3
+P60767e7f,Tilal region,14,0.4,160,0.68,2,1.2
+P137c6f6e,Asia,8,1.7,3470,0.24,3,1.1
+P7c1bd7e2,Other regions,1,10.4,6421,0.43,37,5.0
+Pfc7abc23,Other regions,4,1.7,4051,0.28,4,0.9
+Pe381ef4b,Tilal region,18,0.0,158,0.8,2,1.4
+P0f8a3994,Tilal region,14,0.0,241,0.59,1,1.4
+P4c5ca873,Tilal region,10,0.0,259,0.82,0,2.4
+P602e043e,Tilal region,11,0.4,384,0.77,2,1.4
+P5cdbc139,Other regions,13,0.0,109,0.82,1,1.4
+Pd96c71a9,Tilal region,15,0.2,265,0.8,1,2.2
+P06b69f15,Tilal region,4,2.6,1997,0.97,10,2.4
+P5dadd46c,Asia,4,1.2,2096,0.09,6,0.6
+P67cded79,Other regions,2,2.9,3163,0.98,15,2.4
+Pb876c8fe,Gulf,5,1.1,2523,0.92,13,2.9
+Pf66de118,Tilal region,17,0.1,295,0.65,1,1.2
+P34fefd74,Tilal region,13,0.1,314,0.87,1,1.2
+Pc967261a,Tilal region,11,0.0,392,0.92,0,3.0
+P02087e60,Tilal region,4,1.5,2333,0.44,3,1.4
+P14e5eb6b,Asia,1,8.3,6603,0.32,100,3.2
+P045937a9,Asia,3,2.0,3070,0.78,7,1.7
+P7eded5f6,Other regions,4,1.7,3017,0.1,6,1.0
+Pa180442f,Other regions,6,1.0,2438,0.18,7,1.1
+Pd0093b56,Tilal region,11,0.2,172,0.82,3,2.5
+P5b4a8d80,Other regions,5,2.2,1113,0.66,8,3.4
+Pf7d1a3ee,Asia,6,1.9,2556,0.41,3,1.4
+Pf9f7e941,Gulf,7,1.0,2268,0.33,1,1.6
+P9b0bda34,Tilal region,13,0.0,198,0.52,0,1.1
+Pfd416aa6,Other regions,2,1.9,1902,0.94,12,1.3
+P6dc5a848,Gulf,2,1.9,2106,0.83,17,2.8
+P10806e9f,Gulf,4,2.3,3956,0.92,17,2.9
+Pe11d2b6e,Other regions,8,2.2,2528,0.18,3,0.1
+Pbc1e1573,Tilal region,14,0.0,292,0.48,2,1.3
+Pf7e3ea54,Other regions,2,1.8,1501,0.89,6,2.5
+P5c5df623,Other regions,2,1.7,1878,0.89,7,2.6
+Pe8c746a9,Tilal region,11,0.3,203,0.67,2,2.1
+P40bd2b18,Other regions,2,10.0,13431,0.33,83,5.9
+Pbd820922,Other regions,2,2.6,2255,0.67,9,3.4
+P8d9c4dd1,Other regions,2,2.5,1938,0.8,12,2.9
+P2f8fad56,Tilal region,17,0.1,199,0.72,0,1.3
+P2be2fea2,Other regions,1,6.4,6329,0.16,79,4.8
+Pa014a5b7,Other regions,2,2.8,1831,0.9,12,2.9
+P451ba870,Asia,1,9.9,7434,0.4,82,4.1
+P57175dd5,Other regions,2,2.1,1478,0.87,12,2.8
+P7f6224fa,Asia,10,1.7,5577,0.07,4,1.5
+Pee002446,Gulf,1,15.0,11920,0.52,75,4.8
+P59caa654,Europe,1,10.0,6225,0.48,177,5.0
+P8d3b2217,Gulf,3,3.4,1655,0.92,11,3.0
+P690377fb,Tilal region,14,0.2,233,0.84,0,1.3
+Pa227e584,Other regions,1,10.2,4980,0.34,40,6.0
+P8be97138,Other regions,16,0.0,149,0.87,0,1.1
