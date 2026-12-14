@@ -217,4 +217,4 @@ An exploratory report on an unseen synthetic or approved public dataset, in a pu
 
 SDAIA Academy · Data Science Track · Exploratory Analysis and Visualisation
 
-Course version 2027.2.0 · engine 1.0.2 · built 2026-12-14 · commit f18e2a7
+Course version 2027.2.0 · engine 1.0.3 · built 2026-12-14 · commit f18e2a7
