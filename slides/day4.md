@@ -156,7 +156,7 @@ Lab 4.1 · 25 min
 
 Permutation-test the claimed weekend effect on satisfaction and bootstrap the correlation between weekly ticket sales and hotel occupancy; decide for each whether to report, qualify or drop it.
 
-[D4_1_chance_checks.ipynb](https://sdaiaacademy.github.io/ds-203/labs/D4_1_chance_checks.ipynb)
+[D4_1_chance_checks.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_1_chance_checks.ipynb)
 
 - [ ] The weekend gap in satisfaction, as claimed (3 min)
 - [ ] Shuffle the weekend labels: the p-value (7 min)
@@ -260,7 +260,7 @@ Lab 4.2 · 25 min
 
 Add intervals to the satisfaction bar chart of the earlier report, find which sites can be told apart and rewrite its caption.
 
-[D4_2_intervals_caption.ipynb](https://sdaiaacademy.github.io/ds-203/labs/D4_2_intervals_caption.ipynb)
+[D4_2_intervals_caption.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_2_intervals_caption.ipynb)
 
 - [ ] The chart as published, and the responses behind each bar (3 min)
 - [ ] A bootstrap interval for each site (7 min)
@@ -377,7 +377,7 @@ Lab 4.3 · 25 min
 
 Count the comparisons behind a headline pattern, simulate the most striking of 27 chance gaps, mark five past findings exploratory or confirmed and rewrite the finding.
 
-[D4_3_count_comparisons.ipynb](https://sdaiaacademy.github.io/ds-203/labs/D4_3_count_comparisons.ipynb)
+[D4_3_count_comparisons.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_3_count_comparisons.ipynb)
 
 - [ ] The headline gap and its p-value, taken alone (4 min)
 - [ ] All 27 site-year gaps (5 min)
@@ -489,7 +489,7 @@ Lab 4.4 · 25 min
 
 Render a notebook to a report from raw data, find why two runs disagree and why the cached numbers are stale, then choose the capstone dataset.
 
-[D4_4_report_reruns.ipynb](https://sdaiaacademy.github.io/ds-203/labs/D4_4_report_reruns.ipynb)
+[D4_4_report_reruns.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_4_report_reruns.ipynb)
 
 - [ ] Render the draft twice and compare (5 min)
 - [ ] Fix the seed (4 min)

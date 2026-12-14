@@ -35,22 +35,22 @@ Slides: https://sdaiaacademy.github.io/ds-203/slides/day1.md
   - Rewrite a vague request as a question with a unit, variables and a comparison
   - Name the unit of observation of each table before joining or counting
   - Distinguish an exploratory question from a confirmatory one
-  - [Lab 1.1: Five questions from the brief (25 min)](https://sdaiaacademy.github.io/ds-203/labs/D1_1_brief_questions.ipynb)
+  - [Lab 1.1: Five questions from the brief (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_1_brief_questions.ipynb)
 - **Session 2: Profiling a table**
   - Test whether a table has the grain and the key its dictionary claims
   - Locate missing values and impossible values, and say whom they affect
   - Record each data issue with its evidence and a decision
-  - [Lab 1.2: Profile the stay register (25 min)](https://sdaiaacademy.github.io/ds-203/labs/D1_2_profile_stays.ipynb)
+  - [Lab 1.2: Profile the stay register (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_2_profile_stays.ipynb)
 - **Session 3: Distributions**
   - Draw a histogram with a bin width that suits the variable
   - Compare groups of unequal size by shares on a common scale
   - Recognise a distribution with two humps that a box plot hides
-  - [Lab 1.3: Length of stay by origin (25 min)](https://sdaiaacademy.github.io/ds-203/labs/D1_3_length_of_stay.ipynb)
+  - [Lab 1.3: Length of stay by origin (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_3_length_of_stay.ipynb)
 - **Session 4: Summaries that fit the shape**
   - Predict from mean and median which way a variable is skewed
   - Choose a centre and a spread that the tail does not move
   - Summarise a zero-heavy variable and a score without a single mean
-  - [Lab 1.4: Centre and spread for four variables (25 min)](https://sdaiaacademy.github.io/ds-203/labs/D1_4_centre_spread.ipynb)
+  - [Lab 1.4: Centre and spread for four variables (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_4_centre_spread.ipynb)
 
 ### Day 2: Relationships and time
 
@@ -60,23 +60,23 @@ Slides: https://sdaiaacademy.github.io/ds-203/slides/day2.md
   - Bring two tables to one unit of observation before relating them
   - Reveal a relation in an overplotted scatter with transparency and binning
   - Explain why a correlation changes with the unit it is computed on
-  - [Lab 2.1: Occupancy against ticket sales (25 min)](https://sdaiaacademy.github.io/ds-203/labs/D2_1_occupancy_tickets.ipynb)
+  - [Lab 2.1: Occupancy against ticket sales (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_1_occupancy_tickets.ipynb)
 - **Session 2: Counts, rates and denominators**
   - Convert counts to rates with a denominator that fits the question
   - Compare a ranking by count with a ranking by rate
   - Colour a map by a rate on its exposure, not by a count
   - Mark the cells of a table that a publication rule holds back
-  - [Lab 2.2: Complaint rates and small cells (25 min)](https://sdaiaacademy.github.io/ds-203/labs/D2_2_complaint_rates.ipynb)
+  - [Lab 2.2: Complaint rates and small cells (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_2_complaint_rates.ipynb)
 - **Session 3: Change over time**
   - Draw a time series so that season and trend can be told apart
   - Compare a month with the same month a year earlier and with a seasonal baseline
   - Mark the months that exceed the baseline and say by how much
-  - [Lab 2.3: Monthly arrivals, season and festivals (25 min)](https://sdaiaacademy.github.io/ds-203/labs/D2_3_monthly_arrivals.ipynb)
+  - [Lab 2.3: Monthly arrivals, season and festivals (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_3_monthly_arrivals.ipynb)
 - **Session 4: When the total reverses**
   - Split a total into what each group does and how large each group is
   - Detect a reversal between a total and its groups
   - Report a comparison at a fixed mix
-  - [Lab 2.4: The satisfaction reversal (25 min)](https://sdaiaacademy.github.io/ds-203/labs/D2_4_satisfaction_reversal.ipynb)
+  - [Lab 2.4: The satisfaction reversal (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_4_satisfaction_reversal.ipynb)
 
 ### Day 3: Building honest charts
 
@@ -86,22 +86,22 @@ Slides: https://sdaiaacademy.github.io/ds-203/slides/day3.md
   - Describe any chart as data, marks, encodings and scales
   - Rank position, length, area and colour by how precisely they are read
   - Build a layered chart from a written specification
-  - [Lab 3.1: A chart from a written specification (25 min)](https://sdaiaacademy.github.io/ds-203/labs/D3_1_chart_from_spec.ipynb)
+  - [Lab 3.1: A chart from a written specification (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_1_chart_from_spec.ipynb)
 - **Session 2: Small multiples**
   - Replace a crowded chart with small multiples
   - Choose shared scales to compare levels and free scales to compare shapes
   - State the scale choice on the chart
-  - [Lab 3.2: Arrivals in small multiples (25 min)](https://sdaiaacademy.github.io/ds-203/labs/D3_2_facet_arrivals.ipynb)
+  - [Lab 3.2: Arrivals in small multiples (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_2_facet_arrivals.ipynb)
 - **Session 3: Charts that mislead**
   - Name the fault of a misleading chart
   - Repair a chart by changing its scale, window, measure or encoding
   - Say what a reader concludes before and after the repair
-  - [Lab 3.3: Repair six misleading charts (25 min)](https://sdaiaacademy.github.io/ds-203/labs/D3_3_repair_six_charts.ipynb)
+  - [Lab 3.3: Repair six misleading charts (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_3_repair_six_charts.ipynb)
 - **Session 4: Colour, labels and Arabic text**
   - Choose a palette by the type of variable and test it for colour-vision deficiency
   - Add a second channel so that colour is never the only carrier
   - Produce one chart in Arabic and in English from the same code
-  - [Lab 3.4: One chart, two languages, safe colours (25 min)](https://sdaiaacademy.github.io/ds-203/labs/D3_4_bilingual_chart.ipynb)
+  - [Lab 3.4: One chart, two languages, safe colours (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_4_bilingual_chart.ipynb)
 
 ### Day 4: Check and report
 
@@ -111,22 +111,22 @@ Slides: https://sdaiaacademy.github.io/ds-203/slides/day4.md
   - Choose shuffling for a gap between groups and resampling for an interval
   - Resample the unit that was sampled, here the week
   - Decide to report, qualify or drop a pattern and give the reason
-  - [Lab 4.1: Chance checks on two patterns (25 min)](https://sdaiaacademy.github.io/ds-203/labs/D4_1_chance_checks.ipynb)
+  - [Lab 4.1: Chance checks on two patterns (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_1_chance_checks.ipynb)
 - **Session 2: Showing uncertainty**
   - Add an interval to every estimate on a chart
   - Read overlapping and separate intervals without overclaiming
   - Write a caption that names the interval, the sample size and the limit
-  - [Lab 4.2: Intervals on the satisfaction chart (25 min)](https://sdaiaacademy.github.io/ds-203/labs/D4_2_intervals_caption.ipynb)
+  - [Lab 4.2: Intervals on the satisfaction chart (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_2_intervals_caption.ipynb)
 - **Session 3: The traps of exploring**
   - Count the comparisons behind a reported pattern
   - Simulate the most striking gap that chance alone produces among that many comparisons
   - Mark a finding exploratory or confirmed and name the check it needs
-  - [Lab 4.3: Count the comparisons (25 min)](https://sdaiaacademy.github.io/ds-203/labs/D4_3_count_comparisons.ipynb)
+  - [Lab 4.3: Count the comparisons (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_3_count_comparisons.ipynb)
 - **Session 4: A report that reruns**
   - Render a report from raw data with one command and prove that two runs agree
   - Find what makes a report change between runs
   - Write findings with their check, their limit and an open question
-  - [Lab 4.4: A report that reruns (25 min)](https://sdaiaacademy.github.io/ds-203/labs/D4_4_report_reruns.ipynb)
+  - [Lab 4.4: A report that reruns (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_4_report_reruns.ipynb)
 
 ### Capstone: Capstone: the exploratory report and its defence
 
@@ -217,4 +217,4 @@ An exploratory report on an unseen synthetic or approved public dataset, in a pu
 
 SDAIA Academy · Data Science Track · Exploratory Analysis and Visualisation
 
-Course version 2027.2.0 · engine 1.0.0 · built 2026-12-09 · commit 538258f
+Course version 2027.2.0 · engine 1.0.2 · built 2026-12-14 · commit 144e41c
