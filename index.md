@@ -9,7 +9,7 @@ source: "https://sdaiaacademy.github.io/ds-203/index.html"
 
 # Exploratory Analysis and Visualisation
 
-التحليل الاستكشافي والتمثيل المرئي للبيانات
+التحليل الاستكشافي وتصوير البيانات
 
 Data Science Track · 4 teaching days + capstone day · 26 hours · Level 200
 
@@ -217,4 +217,4 @@ An exploratory report on an unseen synthetic or approved public dataset, in a pu
 
 SDAIA Academy · Data Science Track · Exploratory Analysis and Visualisation
 
-Course version 2027.2.0 · engine 1.0.2 · built 2026-12-14 · commit 144e41c
+Course version 2027.2.0 · engine 1.0.2 · built 2026-12-14 · commit f18e2a7
