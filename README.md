@@ -5,9 +5,9 @@
 
 Data Science Track · SDAIA Academy · DS-203 · Level 200
 
-Answer a director's questions from her own data: written questions first, charts that do not mislead, patterns checked against chance, and a report that reruns from raw data
+Answer a director's questions from her own data: written questions first, charts that do not mislead, patterns checked against chance, and segments found without labels
 
-Participants answer a fictional regional tourism board's questions by exploring its data, starting every analysis from written questions. They profile tables, examine distributions, relationships and change over time, build charts with a grammar of graphics and scales that do not mislead, and test by resampling whether a pattern could be chance. They repair misleading charts and write findings that state what is and is not shown, in a notebook that reruns from raw data.
+Participants answer a fictional regional tourism board's questions by exploring its data, starting every analysis from written questions. They profile tables, examine distributions, relationships and change over time, build charts with a grammar of graphics and scales that do not mislead, test by resampling whether a pattern could be chance, and find segments without labels with k-means on scaled data. They repair misleading charts and write findings that state what is and is not shown, in a notebook that reruns from raw data.
 
 **Format:** Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 
@@ -33,7 +33,7 @@ Participants answer a fictional regional tourism board's questions by exploring 
 | Day 1 | Questions and first looks | Write the questions first; Profiling a table; Distributions; Summaries that fit the shape | [`slides/day1.html`](slides/day1.html) |
 | Day 2 | Relationships and time | Two variables at once; Counts, rates and denominators; Change over time; When the total reverses | [`slides/day2.html`](slides/day2.html) |
 | Day 3 | Building honest charts | Marks, encodings and scales; Small multiples; Charts that mislead; Colour, labels and Arabic text | [`slides/day3.html`](slides/day3.html) |
-| Day 4 | Check and report | Could it be chance; Showing uncertainty; The traps of exploring; A report that reruns | [`slides/day4.html`](slides/day4.html) |
+| Day 4 | Check and segment | Could it be chance; Showing uncertainty; The traps of exploring; Segments without labels | [`slides/day4.html`](slides/day4.html) |
 | Capstone | Capstone: the exploratory report and its defence |  | [`slides/capstone.html`](slides/capstone.html) |
 <!-- /academy:units -->
 
@@ -65,7 +65,7 @@ Every lab is a notebook in `labs/`. Open it in Google Colab from the course page
 | 4.1 | Day 4 · Session 1 | Chance checks on two patterns | [`D4_1_chance_checks.ipynb`](labs/D4_1_chance_checks.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_1_chance_checks.ipynb) |
 | 4.2 | Day 4 · Session 2 | Intervals on the satisfaction chart | [`D4_2_intervals_caption.ipynb`](labs/D4_2_intervals_caption.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_2_intervals_caption.ipynb) |
 | 4.3 | Day 4 · Session 3 | Count the comparisons | [`D4_3_count_comparisons.ipynb`](labs/D4_3_count_comparisons.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_3_count_comparisons.ipynb) |
-| 4.4 | Day 4 · Session 4 | A report that reruns | [`D4_4_report_reruns.ipynb`](labs/D4_4_report_reruns.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_4_report_reruns.ipynb) |
+| 4.4 | Day 4 · Session 4 | Segments of the pass holders | [`D4_4_visitor_segments.ipynb`](labs/D4_4_visitor_segments.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_4_visitor_segments.ipynb) |
 <!-- /academy:labs -->
 
 ## Capstone
@@ -96,6 +96,7 @@ Each line is a capability; the examples are interchangeable.
 - **Dataframes and analytical SQL engine:** DuckDB, Polars, pandas
 - **Plotting with a grammar of graphics:** Vega-Altair, plotnine, ggplot2
 - **Resampling:** NumPy and SciPy, R with the infer package
+- **Clustering:** scikit-learn, R with the stats package (kmeans)
 <!-- /academy:tools -->
 
 <!-- academy:sources -->
@@ -120,6 +121,9 @@ Each line is a capability; the examples are interchangeable.
 - [DuckDB: the SUMMARIZE statement](https://duckdb.org/docs/stable/guides/meta/summarize)
 - [SciPy: scipy.stats.bootstrap](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.bootstrap.html)
 - [SciPy: scipy.stats.permutation_test](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.permutation_test.html)
+- [scikit-learn user guide: clustering, k-means](https://scikit-learn.org/stable/modules/clustering.html#k-means)
+- [scikit-learn: StandardScaler](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html)
+- [scikit-learn: silhouette_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.silhouette_score.html)
 - [nbconvert: executing notebooks](https://nbconvert.readthedocs.io/en/latest/execute_api.html)
 - [plotnine, a grammar of graphics for Python (an interchangeable example)](https://plotnine.org/)
 - [Quarto: computations in Python (an interchangeable example for reports)](https://quarto.org/docs/computations/python.html)
@@ -134,6 +138,10 @@ Each line is a capability; the examples are interchangeable.
 - [Okabe and Ito: Color Universal Design, how to make figures that are friendly to colour-blind people](https://jfly.uni-koeln.de/color/)
 - [Machado, Oliveira and Fernandes (2009): A physiologically-based model for simulation of color vision deficiency](https://www.inf.ufrgs.br/~oliveira/pubs_files/CVD_Simulation/CVD_Simulation.html)
 - [W3C Internationalization: structural markup and right-to-left text](https://www.w3.org/International/questions/qa-html-dir)
+- [Anscombe (1973): Graphs in statistical analysis, The American Statistician 27(1)](https://doi.org/10.1080/00031305.1973.10478966)
+- [Wilke: Fundamentals of Data Visualization, chapter "Don't go 3D"](https://clauswilke.com/dataviz/no-3d.html)
+- [NIST/SEMATECH e-Handbook of Statistical Methods: outliers and the fences of a box plot](https://www.itl.nist.gov/div898/handbook/prc/section1/prc16.htm)
+- [Rousseeuw (1987): Silhouettes, a graphical aid to the interpretation and validation of cluster analysis, Journal of Computational and Applied Mathematics 20](https://doi.org/10.1016/0377-0427(87)90125-7)
 
 ### Exploring and checking
 

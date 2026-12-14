@@ -3,14 +3,14 @@
   "engine": "1",
   "id": "ds-203",
   "code": "DS-203",
-  "version": "2027.2.0",
+  "version": "2027.3.0",
   "lang": "en",
   "title": {
     "en": "Exploratory Analysis and Visualisation",
     "ar": "التحليل الاستكشافي وتصوير البيانات"
   },
-  "tagline": "Answer a director's questions from her own data: written questions first, charts that do not mislead, patterns checked against chance, and a report that reruns from raw data",
-  "description": "Participants answer a fictional regional tourism board's questions by exploring its data, starting every analysis from written questions. They profile tables, examine distributions, relationships and change over time, build charts with a grammar of graphics and scales that do not mislead, and test by resampling whether a pattern could be chance. They repair misleading charts and write findings that state what is and is not shown, in a notebook that reruns from raw data.",
+  "tagline": "Answer a director's questions from her own data: written questions first, charts that do not mislead, patterns checked against chance, and segments found without labels",
+  "description": "Participants answer a fictional regional tourism board's questions by exploring its data, starting every analysis from written questions. They profile tables, examine distributions, relationships and change over time, build charts with a grammar of graphics and scales that do not mislead, test by resampling whether a pattern could be chance, and find segments without labels with k-means on scaled data. They repair misleading charts and write findings that state what is and is not shown, in a notebook that reruns from raw data.",
   "track": "data-science",
   "level": 200,
   "badge": {
@@ -66,6 +66,12 @@
       "text": "Deliver a reproducible exploratory report that states findings, uncertainty, open questions and limits for a non-specialist reader, given an unseen dataset and a named audience",
       "level": "Performance",
       "evidence": "a rendered report and notebook that rerun from raw data, defended live"
+    },
+    {
+      "id": "LO7",
+      "text": "Segment units without labels with k-means after bringing the variables to one scale, choose the number of segments from the elbow, the silhouette and stability, and profile each segment, given a table of 4,000 visitor-pass holders",
+      "level": "Applied",
+      "evidence": "segments with their sizes, the table used to choose k and a profile of each segment, read in two sentences"
     }
   ],
   "case_study": {
@@ -635,7 +641,7 @@
     {
       "id": "day4",
       "kind": "day",
-      "title": "Check and report",
+      "title": "Check and segment",
       "deck": "slides/day4.html",
       "sessions": [
         {
@@ -773,49 +779,49 @@
           "summary": "Why the best of many comparisons looks real, how to count the comparisons made, and what turns an exploratory finding into a confirmed one"
         },
         {
-          "title": "A report that reruns",
+          "title": "Segments without labels",
           "outcomes": [
-            "Render a report from raw data with one command and prove that two runs agree",
-            "Find what makes a report change between runs",
-            "Write findings with their check, their limit and an open question"
+            "Bring variables to one scale before k-means, and say why the raw columns fail",
+            "Choose the number of segments from the elbow, the silhouette and stability across starts",
+            "Profile and name segments by behaviour, and report them as exploratory"
           ],
           "lo": [
-            "LO6"
+            "LO7"
           ],
           "lab": {
             "id": "4.4",
-            "title": "A report that reruns",
+            "title": "Segments of the pass holders",
             "minutes": 25,
-            "summary": "Render a notebook to a report from raw data, find why two runs disagree and why the cached numbers are stale, then choose the capstone dataset.",
-            "href": "D4_4_report_reruns.ipynb",
+            "summary": "Run k-means on 4,000 visitor-pass holders, see spend in riyals decide the raw segments, log and standardise the columns, choose k and profile four segments for the director.",
+            "href": "D4_4_visitor_segments.ipynb",
             "steps": [
               {
-                "text": "Render the draft twice and compare",
-                "minutes": 5
-              },
-              {
-                "text": "Fix the seed",
+                "text": "Profile the six columns and their scales",
                 "minutes": 4
               },
               {
-                "text": "Read raw data, not the cache",
-                "minutes": 5
-              },
-              {
-                "text": "Check the findings table: status, check and limit",
+                "text": "k-means on the columns as they are",
                 "minutes": 4
               },
               {
-                "text": "Choose the capstone dataset and write two questions",
-                "minutes": 7
+                "text": "Log the money, standardise, segment again",
+                "minutes": 5
+              },
+              {
+                "text": "Choose k: elbow, silhouette and stability",
+                "minutes": 6
+              },
+              {
+                "text": "Profile and name the segments for the director",
+                "minutes": 6
               }
             ],
-            "stretch": "Write the one line of a change log that says which numbers differ between two renders"
+            "stretch": "Run the same steps on the stay register, where no segments were planted, and read the silhouette"
           },
-          "summary": "What makes a report rerun: raw data read-only, one path from raw data to the page, fixed seeds, and findings written with their limits"
+          "summary": "Segmentation without labels: k-means after a log and standardising, choosing k with the elbow, the silhouette and stability, and profiling segments by behaviour"
         }
       ],
-      "subtitle": "Which patterns survive a chance check, how to draw what is not known, and a report that anyone can run again"
+      "subtitle": "Which patterns survive a chance check, how to draw what is not known, and segments found without labels"
     },
     {
       "id": "capstone",
@@ -886,6 +892,13 @@
         "NumPy and SciPy",
         "R with the infer package"
       ]
+    },
+    {
+      "slot": "Clustering",
+      "examples": [
+        "scikit-learn",
+        "R with the stats package (kmeans)"
+      ]
     }
   ],
   "sources": [
@@ -954,6 +967,18 @@
           "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.permutation_test.html"
         },
         {
+          "title": "scikit-learn user guide: clustering, k-means",
+          "url": "https://scikit-learn.org/stable/modules/clustering.html#k-means"
+        },
+        {
+          "title": "scikit-learn: StandardScaler",
+          "url": "https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html"
+        },
+        {
+          "title": "scikit-learn: silhouette_score",
+          "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.silhouette_score.html"
+        },
+        {
           "title": "nbconvert: executing notebooks",
           "url": "https://nbconvert.readthedocs.io/en/latest/execute_api.html"
         },
@@ -1001,6 +1026,22 @@
         {
           "title": "W3C Internationalization: structural markup and right-to-left text",
           "url": "https://www.w3.org/International/questions/qa-html-dir"
+        },
+        {
+          "title": "Anscombe (1973): Graphs in statistical analysis, The American Statistician 27(1)",
+          "url": "https://doi.org/10.1080/00031305.1973.10478966"
+        },
+        {
+          "title": "Wilke: Fundamentals of Data Visualization, chapter \"Don't go 3D\"",
+          "url": "https://clauswilke.com/dataviz/no-3d.html"
+        },
+        {
+          "title": "NIST/SEMATECH e-Handbook of Statistical Methods: outliers and the fences of a box plot",
+          "url": "https://www.itl.nist.gov/div898/handbook/prc/section1/prc16.htm"
+        },
+        {
+          "title": "Rousseeuw (1987): Silhouettes, a graphical aid to the interpretation and validation of cluster analysis, Journal of Computational and Applied Mathematics 20",
+          "url": "https://doi.org/10.1016/0377-0427(87)90125-7"
         }
       ]
     },
