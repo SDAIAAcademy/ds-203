@@ -2,7 +2,7 @@
 
     import tilal as U
 
-pandas, NumPy, Vega-Altair and the standard library. Nothing calls a model.
+pandas, NumPy, Vega-Altair, scikit-learn (lab 4.4 only) and the standard library. Nothing calls a model.
 
 Environment variables
     DS203_QUICK=1      fewer resamples, for a fast run
@@ -180,6 +180,14 @@ def stays() -> pd.DataFrame:
     df["arrival_date"] = pd.to_datetime(df["arrival_date"])
     df.loc[df["arrival_date"] > "2025-12-31", "arrival_date"] = pd.NaT
     return df
+
+
+def pass_holders() -> pd.DataFrame:
+    """4,000 holders of the board's visitor pass in 2025, one row each: six behaviour columns and the origin market.
+
+    pass_id is a pseudonymised key. The file has no segment column: lab 4.4 looks for segments.
+    """
+    return _csv("pass_holders.csv")
 
 
 def occupancy() -> pd.DataFrame:
@@ -559,55 +567,21 @@ def closest_pair(palette: list[str], kind: str | None = None) -> tuple[float, st
     return best
 
 
-# ---------------------------------------------------------------- lab 4.4: a report that reruns
+# ---------------------------------------------------------------- lab 4.4: segments without labels
 
-def render_report(params: dict, name: str = "board_note") -> dict:
-    """Run report/board_note.py from top to bottom in a fresh kernel and write out/<name>.html.
+PASS_FEATURES = ["trips_2025", "nights_per_trip", "spend_per_trip_sar", "weekend_share", "lead_days", "sites_per_trip"]
 
-    `params` replaces the report's parameter cell. Returns the path of the HTML file, the numbers the report
-    printed and a digest of them: two runs that agree have the same digest.
-    """
-    import nbformat
-    from nbclient import NotebookClient
-    from nbconvert import HTMLExporter
 
-    cells, kind, buf = [], None, []
+def kmeans(X, k: int, seed: int = 0, starts: int = 10):
+    """k-means with scikit-learn: `starts` random starts, the best one kept. Returns the fitted model."""
+    from sklearn.cluster import KMeans
+    return KMeans(n_clusters=k, n_init=starts, random_state=seed).fit(X)
 
-    def flush():
-        if kind and "".join(buf).strip():
-            text = "\n".join(buf).strip("\n")
-            if kind == "markdown":
-                text = "\n".join(l[2:] if l.startswith("# ") else l.lstrip("#") for l in text.split("\n"))
-                cells.append(nbformat.v4.new_markdown_cell(text))
-            else:
-                if text.startswith("# parameters"):
-                    text = "# parameters\nPARAMS = " + repr(params)
-                cells.append(nbformat.v4.new_code_cell(text))
 
-    for line in (LABS / "report" / "board_note.py").read_text(encoding="utf-8").splitlines():
-        if line.startswith("# %%"):
-            flush()
-            kind, buf = ("markdown" if "[markdown]" in line else "code"), []
-        else:
-            buf.append(line)
-    flush()
-    nb = nbformat.v4.new_notebook(cells=cells, metadata={"kernelspec": {"name": "python3", "display_name": "Python 3", "language": "python"}})
-    env = dict(os.environ)
-    env.pop("DS203_WRITE_REF", None)
-    env.pop("DS203_FIGS", None)
-    NotebookClient(nb, timeout=300, kernel_name="python3", resources={"metadata": {"path": str(LABS)}}).execute(env=env)
-    numbers = {}
-    for c in nb.cells:
-        for o in c.get("outputs", []):
-            m = re.search(r"^NUMBERS (\{.*\})$", o.get("text", ""), re.M)
-            if m:
-                numbers.update(json.loads(m.group(1)))
-    html, _ = HTMLExporter(exclude_input=True).from_notebook_node(nb)
-    OUT.mkdir(exist_ok=True)
-    path = OUT / f"{name}.html"
-    path.write_text(html, encoding="utf-8")
-    digest = hashlib.sha256(json.dumps(numbers, sort_keys=True).encode()).hexdigest()[:12]
-    return {"path": str(path.relative_to(LABS)).replace("\\", "/"), "numbers": numbers, "digest": digest, "kilobytes": round(len(html) / 1024)}
+def silhouette(X, labels) -> float:
+    """Mean silhouette width, from -1 to 1: how much closer each unit is to its own segment than to the next one."""
+    from sklearn.metrics import silhouette_score
+    return float(silhouette_score(X, labels))
 
 
 def digest(obj) -> str:

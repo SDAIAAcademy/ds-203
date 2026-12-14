@@ -236,4 +236,4 @@ except NotImplementedError:
 #
 # ## Carry forward
 #
-# The report of lab 4.4 takes its texts from the same label file.
+# The capstone report takes its chart texts from a label file in the same way: one function, two languages.

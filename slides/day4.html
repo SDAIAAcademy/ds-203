@@ -17,7 +17,7 @@
       <div class="opt" data-ok>A line with points, y axis from 40 to 47, range stated in the title</div>
       <div class="opt" data-why="An area is read from its base like a bar, so it needs zero as much as a bar does">A filled area, with the y axis from 40 to 47 minutes</div>
     </div>
-    <div class="callout tip why"><b>Why.</b> A point or a line is read by its position, so its axis may start where the data starts if the chart says so. Bars and areas are read from their base.</div>
+    <div class="callout tip why"><b>Why.</b> A line is read by position, so its axis may start near the data if the chart says so; bars and areas are read from their base.</div>
   </div>
   <aside class="notes"><p>Answer: the third. Three minutes. This rule is used again in session 2 today, where means with intervals are drawn as points on an axis from 3.6 to 4.6.</p></aside>
 </section>
@@ -50,9 +50,8 @@
     <tr><td><b>Question</b></td><td>could this gap arise if the label meant nothing?</td><td>how far could this estimate move with another sample?</td></tr>
     <tr><td><b>Procedure</b></td><td>shuffle the labels, recompute the gap</td><td>draw the units again with replacement, recompute</td></tr>
     <tr><td><b>Result</b></td><td>a p-value</td><td>an interval</td></tr>
-    <tr><td><b>Here</b></td><td>the weekend gap</td><td>the weekly correlation</td></tr>
   </table>
-  <div class="callout note mt"><b>New today.</b> Not the procedures: applying them to patterns found by exploring, and deciding what to do with the result.</div>
+  <div class="callout note mt"><b>New today:</b> applying them to patterns found by exploring.</div>
   <aside class="notes"><p>A recap, two minutes. DS-201 taught both procedures, resampling the unit that was sampled, p-values and their misreadings, and corrections for several planned tests. If the room is unsure, run the first cells of lab 4.1 live. What DS-201 could not teach is what happens when the pattern was found by looking, which is this course's situation all the time.</p></aside>
 </section>
 
@@ -81,7 +80,7 @@
     <div class="card c-teal"><h4>Supported</h4><p class="small mb0">"The survey shows no clear difference between weekend and weekday visitors (gap 0.02 point, p about 0.35)."</p></div>
   </div>
   <ul class="bullets tight mt">
-    <li>A p-value of 0.35 is the absence of evidence for a difference. It is not evidence of absence.</li>
+    <li>p about 0.35 is absence of evidence, not evidence of absence.</li>
     <li>To claim "no difference worth acting on", give the interval of the gap and say what size would matter.</li>
   </ul>
   <aside class="notes"><p>The commonest misuse of a non-significant result is to announce equality. The honest form names the data and the size. With 6,000 responses the interval for the gap is narrow, roughly minus 0.02 to plus 0.07, so here one can add that any weekend effect is small; with 200 responses one could not. That is the interval's job, and session 2's.</p></aside>
@@ -91,12 +90,12 @@
   <div class="kicker">Lab 4.1, steps 4 and 5</div>
   <h2>Resample the unit that was sampled: here, the week</h2>
   <div class="cols cols-2">
-    <div class="card c-coral"><h4>43,840 hotel-days</h4><p class="small mb0">Forty hotels share one day's weather and one day's ticket total. Days in a week resemble each other. Resampling them as if independent gives an interval far too narrow.</p></div>
-    <div class="card c-teal"><h4>156 weeks</h4><p class="small mb0">One row per week for the whole region. Draw 156 weeks with replacement, recompute the correlation, repeat 5,000 times.</p></div>
+    <div class="card c-coral"><h4>43,840 hotel-days</h4><p class="small mb0">Forty hotels share one day's weather and ticket total; resampled as independent, they give an interval far too narrow.</p></div>
+    <div class="card c-teal"><h4>156 weeks</h4><p class="small mb0">One row per week. Draw 156 weeks with replacement, recompute the correlation, repeat 5,000 times.</p></div>
   </div>
   <pre class="code s"><code class="language-python">k = gen.integers(0, len(x), len(x))        # 156 weeks, drawn with replacement
 r[i] = np.corrcoef(x[k], y[k])[0, 1]</code></pre>
-  <div class="callout warn"><b>What goes wrong.</b> Counting rows as evidence. The number that matters is how many independent units there are.</div>
+  <div class="callout warn"><b>What goes wrong:</b> counting rows as evidence instead of independent units.</div>
   <aside class="notes"><p>A recap of DS-201, Day 2 ("resample the right unit"), applied to a table built on Day 2 of this course. The bootstrap imitates the way the data came about; if the data came in clusters, resample clusters. Neighbouring weeks are still somewhat alike, so even this interval is a little optimistic; a block bootstrap would address it and is beyond this course. Say so: a stated limit beats silent precision.</p></aside>
 </section>
 
@@ -110,7 +109,7 @@ r[i] = np.corrcoef(x[k], y[k])[0, 1]</code></pre>
   </div>
   <ul class="bullets tight mt">
     <li>The interval stays far from zero: weeks with busy sites do have fuller hotels.</li>
-    <li>Part of the 0.70 is the shared season. What remains is smaller and still positive.</li>
+    <li>Part of the 0.70 is the shared season.</li>
     <li>Decision: <b>qualify</b>. The check answers "is it chance", never "is it cause".</li>
   </ul>
   <aside class="notes"><p>The third number is the lab's stretch: interval 0.31 to 0.56 after subtracting the month-of-year means. Day 2 said season moves both series; today puts a number on how much of the relation that explains. The sentence for the board: weeks with more ticket sales have fuller hotels, partly because both follow the season; the data does not show that visits to the sites fill the hotels.</p></aside>
@@ -120,14 +119,13 @@ r[i] = np.corrcoef(x[k], y[k])[0, 1]</code></pre>
   <div class="kicker">Before deciding</div>
   <h2>A chance check answers one question out of four</h2>
   <table class="t small">
-    <tr><th>Question</th><th>Answered by</th><th>Session</th></tr>
-    <tr><td>Could it be chance?</td><td>a permutation test or a bootstrap interval</td><td>this one</td></tr>
-    <tr><td>Is it large enough to matter?</td><td>the size of the effect, in the units of the decision</td><td>this one</td></tr>
-    <tr><td>Was it found by searching?</td><td>counting the comparisons that were made</td><td>4.3</td></tr>
-    <tr><td>Is it the mix, the season or the measure?</td><td>the checks of Day 2</td><td>2.2 to 2.4</td></tr>
+    <tr><th>Question</th><th>Answered by</th></tr>
+    <tr><td>Could it be chance?</td><td>a permutation test or a bootstrap interval</td></tr>
+    <tr><td>Is it large enough to matter?</td><td>the size of the effect, in the units of the decision</td></tr>
+    <tr><td>Was it found by searching?</td><td>counting the comparisons that were made (session 3)</td></tr>
+    <tr><td>Is it the mix, the season or the measure?</td><td>the checks of Day 2</td></tr>
   </table>
-  <div class="callout tip mt"><b>The decision carries its reason.</b> "Drop: p about 0.35 and a gap of 0.02." "Qualify: interval 0.60 to 0.78; season raises both."</div>
-  <aside class="notes"><p>Passing a chance check is necessary and far from sufficient. The checks of Day 2 come first, because a pattern produced by a change of mix can be highly "significant". The third row is the trap this afternoon is built around: the Honey Museum headline passes the first two rows.</p></aside>
+  <aside class="notes"><p>The decision carries its reason: "Drop: p about 0.35 and a gap of 0.02." "Qualify: interval 0.60 to 0.78; season raises both." Passing a chance check is necessary and far from sufficient. The checks of Day 2 come first, because a pattern produced by a change of mix can be highly "significant". The third row is the trap this afternoon is built around: the Honey Museum headline passes the first two rows.</p></aside>
 </section>
 
 <section class="slide" id="check-chance" data-lo="LO5">
@@ -177,15 +175,14 @@ r[i] = np.corrcoef(x[k], y[k])[0, 1]</code></pre>
     <tr><th>Site</th><th class="num">Responses</th><th class="num">Mean</th><th class="num">95% interval</th></tr>
     <tr><td>Terrace Farms</td><td class="num">59</td><td class="num">4.24</td><td class="num">4.02 to 4.44</td></tr>
     <tr><td>Souq Walk</td><td class="num">442</td><td class="num">4.22</td><td class="num">4.13 to 4.30</td></tr>
-    <tr><td>Honey Museum</td><td class="num">167</td><td class="num">4.10</td><td class="num">3.97 to 4.24</td></tr>
     <tr><td>Cable Car</td><td class="num">510</td><td class="num">3.93</td><td class="num">3.84 to 4.00</td></tr>
     <tr><td>Wadi Trail</td><td class="num">132</td><td class="num">3.91</td><td class="num">3.76 to 4.05</td></tr>
   </table>
   <ul class="bullets tight mt">
-    <li>The fewer the responses, the wider the interval: roughly with one over the square root of n.</li>
+    <li>Fewer responses, wider interval: width grows like one over the square root of n.</li>
     <li>The site at the top has the widest interval of all.</li>
   </ul>
-  <aside class="notes"><p>Five of the nine sites; bootstrap intervals with 4,000 resamples of each site's responses. The top of a ranking is where small groups collect, because their means move most; the same is true of the bottom. Schools, hospitals and branches topping a league table are small more often than they are good. Ask who has seen that at work.</p></aside>
+  <aside class="notes"><p>Four of the nine sites; bootstrap intervals with 4,000 resamples of each site's responses. The top of a ranking is where small groups collect, because their means move most; the same is true of the bottom. Schools, hospitals and branches topping a league table are small more often than they are good. Ask who has seen that at work.</p></aside>
 </section>
 
 <section class="slide" id="points-with-intervals" data-lo="LO5" data-label="Points with intervals">
@@ -213,8 +210,7 @@ r[i] = np.corrcoef(x[k], y[k])[0, 1]</code></pre>
     </ul>
     <div class="card c-teal"><h4>Guided against unguided visits, 2025</h4><p class="small mb0">Difference in mean satisfaction: <b>+0.39</b> point, interval <b>+0.31 to +0.47</b>, from 680 guided and 1,520 unguided responses. The whole interval is far above zero: <b>report</b>.</p></div>
   </div>
-  <div class="callout warn mt"><b>What goes wrong.</b> Reading "overlapping" as "the same" and announcing that all sites perform equally.</div>
-  <aside class="notes"><p>This pattern is not one of the three the board wanted to announce, and it is the one with a clean outcome: guided visits being rated higher stands, and session 3 shows it was also planned in advance. The limit still goes in the sentence: visitors choose a guided visit, so the data does not show that guiding causes the higher rating.</p></aside>
+  <aside class="notes"><p>What goes wrong: reading "overlapping" as "the same" and announcing that all sites perform equally. This pattern is not one of the three the board wanted to announce, and it is the one with a clean outcome: guided visits being rated higher stands, and session 3 shows it was also planned in advance. The limit still goes in the sentence: visitors choose a guided visit, so the data does not show that guiding causes the higher rating.</p></aside>
 </section>
 
 <section class="slide" id="marks-for-uncertainty" data-lo="LO5" data-label="Marks for uncertainty">
@@ -225,7 +221,7 @@ r[i] = np.corrcoef(x[k], y[k])[0, 1]</code></pre>
     <div class="card c-cyan"><h4>Band around a line</h4><p class="small mb0">For an estimate over time: a shaded band from the lower to the upper end at each date.</p></div>
     <div class="card c-coral"><h4>The data itself</h4><p class="small mb0">With small groups, draw every value as a faint point behind the estimate. Twelve points say "twelve" better than any interval.</p></div>
   </div>
-  <div class="callout warn mt"><b>Avoid</b> a bar with a whisker on top: the bar still says "this much from zero", and readers judge by the bar. And never draw an interval without saying what it is.</div>
+  <div class="callout warn mt"><b>Avoid</b> a bar with a whisker: readers judge by the bar. Label every interval.</div>
   <aside class="notes"><p>A whisker can mean a standard deviation, a standard error, a 95% interval or a range, which on the same data can differ tenfold or more; an unlabelled error bar carries no information. The third card is a reminder from Day 1: showing the values is often the most honest display, as long as no individual can be singled out.</p></aside>
 </section>
 
@@ -236,11 +232,7 @@ r[i] = np.corrcoef(x[k], y[k])[0, 1]</code></pre>
     <div class="msg user"><span class="who">As published</span>Terrace Farms is our best-rated site.</div>
     <div class="msg bot"><span class="who">Rewritten</span>Mean satisfaction in 2025 by site with 95% bootstrap intervals. The Souq Walk (4.22, n = 442) rates above the Cable Car (3.93, n = 510); Terrace Farms' 4.24 rests on 59 responses and cannot be ranked first. The intervals show how far each mean could move with another sample of respondents; they do not correct for who chose to answer or for the mix of visitors at each site.</div>
   </div>
-  <ul class="bullets tight mt">
-    <li>An interval covers sampling variation only.</li>
-    <li>Who answers a survey, how the question is put and the mix of visitors are outside it.</li>
-  </ul>
-  <aside class="notes"><p>A caption has three duties: what the marks are, what can be concluded, what the interval leaves out. The last sentence is the one analysts omit. A narrow interval around a biased number is a precise wrong answer; Day 2's reversal would pass any interval test. Participants write their own caption without the assistant.</p></aside>
+  <aside class="notes"><p>An interval covers sampling variation only; who answers a survey, how the question is put and the mix of visitors are outside it. A caption has three duties: what the marks are, what can be concluded, what the interval leaves out. The last sentence is the one analysts omit. A narrow interval around a biased number is a precise wrong answer; Day 2's reversal would pass any interval test. Participants write their own caption without the assistant.</p></aside>
 </section>
 
 <section class="slide" id="check-uncertainty" data-lo="LO5">
@@ -275,11 +267,10 @@ r[i] = np.corrcoef(x[k], y[k])[0, 1]</code></pre>
     <div class="stat"><div class="big">167</div><div class="lbl">responses: 68 weekend, 99 weekday</div></div>
   </div>
   <ul class="bullets tight mt">
-    <li>Fourteen times the gap that was dropped this morning.</li>
     <li>It passes a chance check. It is large enough to matter.</li>
     <li>One question is left: <b>how was it found?</b></li>
   </ul>
-  <aside class="notes"><p>Present this as the communications officer would: with enthusiasm, and with a programme idea attached, weekend events at the museum. Ask the room to vote: report, qualify or drop. By this morning's two tests it is a "report". Hold the vote; you will return to it in ten minutes.</p></aside>
+  <aside class="notes"><p>The gap is fourteen times the one dropped this morning. Present this as the communications officer would: with enthusiasm, and with a programme idea attached, weekend events at the museum. Ask the room to vote: report, qualify or drop. By this morning's two tests it is a "report". Hold the vote; you will return to it in ten minutes.</p></aside>
 </section>
 
 <section class="slide" id="count-the-comparisons" data-lo="LO1" data-label="Count the comparisons">
@@ -307,9 +298,8 @@ r[i] = np.corrcoef(x[k], y[k])[0, 1]</code></pre>
   <ul class="bullets tight">
     <li>A p-value of 0.05 means: one time in twenty, nothing looks like something.</li>
     <li>Look twenty-seven times and it is three chances in four.</li>
-    <li>135 is what the search becomes if it also splits by origin market.</li>
   </ul>
-  <aside class="notes"><p>DS-201 showed this arithmetic for tests planned in advance and gave corrections for it. The exploratory situation is worse in one respect: nobody wrote down that there were 27 tests. The analyst remembers one interesting result. The arithmetic assumes independent comparisons, which is close enough here.</p></aside>
+  <aside class="notes"><p>Split by origin market as well and the search becomes 135 comparisons. DS-201 showed this arithmetic for tests planned in advance and gave corrections for it. The exploratory situation is worse in one respect: nobody wrote down that there were 27 tests. The analyst remembers one interesting result. The arithmetic assumes independent comparisons, which is close enough here.</p></aside>
 </section>
 
 <section class="slide" id="simulate-the-search" data-lo="LO1" data-label="Simulate the search">
@@ -341,7 +331,7 @@ r[i] = np.corrcoef(x[k], y[k])[0, 1]</code></pre>
     </ul>
     <div class="card c-coral"><h4>In the board's past report</h4><p class="small mb0">"Visitors who arrive on a Tuesday spend the most": spend tabulated by every day of the week, every origin and every purpose, and the largest cell reported.</p></div>
   </div>
-  <div class="callout note mt"><b>No bad faith is needed.</b> An honest analyst who looks until something stands out has run many tests and remembers one.</div>
+  <div class="callout note mt"><b>No bad faith is needed:</b> looking until something stands out is many tests, remembered as one.</div>
   <aside class="notes"><p>This is why the count is usually unknown and larger than anyone thinks. Each choice is reasonable on its own; the problem is that they were made while watching the result. Everything this course taught on Days 1 to 3 is such a choice: bin widths, denominators, baselines, facets. Exploring is not the fault. Reporting it as a test is.</p></aside>
 </section>
 
@@ -375,6 +365,18 @@ r[i] = np.corrcoef(x[k], y[k])[0, 1]</code></pre>
   <aside class="notes"><p>The headline is neither printed as a finding nor thrown away: it becomes a written question with a date. If no new data will ever come, a portion of the data can be set aside before exploring and opened once; that has to be decided at the start, which is what the plan of Day 1 is for. Planned experiments are DS-205.</p></aside>
 </section>
 
+<section class="slide" id="findings-table" data-lo="LO6" data-label="The findings table">
+  <div class="kicker">In every exploratory report, and in your capstone README</div>
+  <h2>Every finding carries its status, its check and its limit</h2>
+  <table class="t small">
+    <tr><th>Finding</th><th>Status</th><th>Check</th><th>Limit</th></tr>
+    <tr><td>Weeks with more ticket sales have fuller hotels (0.70)</td><td>exploratory</td><td>bootstrap of 156 weeks: 0.60 to 0.78</td><td>season raises both</td></tr>
+    <tr><td>Weekend gap at the Honey Museum (0.30)</td><td>exploratory</td><td>most striking of 27</td><td>to be tested on the 2026 survey</td></tr>
+  </table>
+  <div class="callout tip mt"><b>No row goes without a limit:</b> a busy reader reads only this table.</div>
+  <aside class="notes"><p>Two rows of the board note. A confirmed row would read: "Guided visits were rated 0.4 point higher in 2025", confirmed, question written before the 2024 survey was opened, visitors choose a guided visit. The capstone README needs this same table. Writing the report for the director is DS-308's subject; here the table is what makes an exploratory report honest.</p></aside>
+</section>
+
 <section class="slide" id="check-exploring" data-lo="LO1">
   <div class="kicker">Checkpoint</div>
   <h2>What is this finding worth?</h2>
@@ -386,7 +388,7 @@ r[i] = np.corrcoef(x[k], y[k])[0, 1]</code></pre>
       <div class="opt" data-why="A larger resample makes the same p-value more exact; it does not undo the search across 40 features">It will be confirmed once the test is rerun with more shuffles</div>
       <div class="opt" data-why="A pattern found by searching can be real; the label and a fresh test are the fair response, not silence">It should be discarded and left out of the report entirely</div>
     </div>
-    <div class="callout tip why"><b>Why.</b> With 40 comparisons, at least one p-value below 0.05 has an 87% chance when nothing is there. The data that suggested the pattern cannot confirm it.</div>
+    <div class="callout tip why"><b>Why.</b> With 40 comparisons of nothing, at least one p below 0.05 has an 87% chance.</div>
   </div>
   <aside class="notes"><p>Answer: the first. One minus 0.95 to the power 40 is 0.87. Also note "reduces": even a confirmed difference between users and non-users of a feature would not show that the feature causes it.</p></aside>
 </section>
@@ -398,118 +400,137 @@ r[i] = np.corrcoef(x[k], y[k])[0, 1]</code></pre>
 <!-- ======================= SESSION 4 ======================= -->
 <section class="slide section" id="s4" data-auto="section" data-session="4"></section>
 
-<section class="slide" id="what-reruns-means" data-lo="LO6" data-label="A report that reruns">
-  <div class="kicker">The promise</div>
-  <h2>A report that reruns has one path from the raw data to the page</h2>
-  <div class="flow">
-    <div class="step c-teal"><b>Raw data</b>read-only, never edited by hand</div>
-    <div class="arrow">→</div>
-    <div class="step c-cyan"><b>One source</b>text and code together, parameters at the top</div>
-    <div class="arrow">→</div>
-    <div class="step c-coral"><b>One command</b>runs everything in a fresh process</div>
-    <div class="arrow">→</div>
-    <div class="step c-purple"><b>The page</b>every number computed by that run</div>
-  </div>
-  <ul class="bullets tight mt">
-    <li>No number is typed; no chart is pasted.</li>
-    <li>A correction to the data reaches every figure at the next render.</li>
-    <li>Somebody else can run it and get the same page.</li>
-  </ul>
-  <aside class="notes"><p>The capstone asks for exactly this: a notebook that reruns from the raw data with a fixed seed, and the report rendered from a clean run. Here the source is report/board_note.py and the command is U.render_report, which executes it top to bottom in a new process and writes an HTML page. Quarto, a parameterised notebook or a script all serve; the tool matters less than the single path.</p></aside>
-</section>
-
-<section class="slide" id="two-renders-differ" data-lo="LO6" data-label="Two renders differ">
-  <div class="kicker">Lab 4.4, steps 1 and 2</div>
-  <h2>Render twice and compare: the first test of any report</h2>
-  <pre class="code s"><code class="language-text">first render : out/draft_a.html, digest 27942ef6cebc
-second render: out/draft_b.html, digest 319a4f665407
-  correlation_high: 0.783 then 0.78
-  correlation_low:  0.602 then 0.6</code></pre>
-  <ul class="bullets tight">
-    <li>Nothing was changed between the two runs. The bootstrap drew different resamples.</li>
-    <li>A fixed seed, passed as a parameter, makes two runs agree.</li>
-    <li>A third decimal is enough for two people to hold two versions of "the" report.</li>
-  </ul>
-  <aside class="notes"><p>Real output of the lab. The digest is a short fingerprint of all the numbers the report printed: equal digests, equal numbers. Other things that make runs differ: today's date used as a filter, a query without an ORDER BY, rows read from a live system, library versions. The lock file of the labs pins the versions; the seed pins the draws.</p></aside>
-</section>
-
-<section class="slide" id="stale-cache" data-lo="LO6" data-label="The stale cache">
-  <div class="kicker">Lab 4.4, step 3</div>
-  <h2>A cached number is a number with no code behind it</h2>
-  <table class="t">
-    <tr><th>In the report</th><th class="num">From the cache</th><th class="num">From the raw data</th></tr>
-    <tr><td>Stays</td><td class="num">40,600</td><td class="num">40,000</td></tr>
-    <tr><td>Stays from the Gulf</td><td class="num">5,553</td><td class="num">6,063</td></tr>
-    <tr><td>Mean length of stay, nights</td><td class="num">11.27</td><td class="num">3.30</td></tr>
-  </table>
-  <ul class="bullets tight mt">
-    <li>The summary was saved once, before lab 1.2 found the duplicate rows, the 999 nights and the three spellings of "Gulf".</li>
-    <li>It was right on the day it was saved. Later decisions about the data never reached it.</li>
-  </ul>
-  <aside class="notes"><p>The numbers of Day 1 return: 600 rows entered twice, 320 stays coded 999, 586 odd spellings. A report that reads a saved summary is two reports glued together, one of them frozen. The rule: every number is computed from the raw files by the render that prints it, or it is marked as taken from elsewhere, with its date and its source.</p></aside>
-</section>
-
-<section class="slide" id="findings-table" data-lo="LO6" data-label="The findings table">
-  <div class="kicker">Lab 4.4, step 4</div>
-  <h2>Every finding carries its status, its check and its limit</h2>
-  <table class="t small">
-    <tr><th>Finding</th><th>Status</th><th>Check</th><th>Limit</th></tr>
-    <tr><td>Weeks with more ticket sales are weeks with fuller hotels (0.70)</td><td>exploratory</td><td>bootstrap of 156 weeks: 0.60 to 0.78</td><td>season raises both; no causal claim</td></tr>
-    <tr><td>Guided visits were rated 0.4 point higher in 2025</td><td>confirmed</td><td>question written before the 2024 survey was opened</td><td>visitors choose a guided visit</td></tr>
-    <tr><td>Weekend gap at the Honey Museum (0.30)</td><td>exploratory</td><td>most striking of 27; as striking in half of shuffles</td><td>to be tested on the 2026 survey</td></tr>
-  </table>
-  <div class="callout tip mt"><b>The table is the report's spine.</b> A reader with two minutes reads it and nothing else, so no finding may sit in it without a limit.</div>
-  <aside class="notes"><p>Three of the five rows of the board note. The draft the participants receive has two planted flaws: one row with an empty limit, and the Honey Museum row marked "confirmed". The lab has them write a small function that finds both, then repair the table and render the final report. The capstone README needs this same table.</p></aside>
-</section>
-
-<section class="slide" id="writing-for-the-director" data-lo="LO6" data-label="Writing for a non-specialist">
-  <div class="kicker">The reader is not an analyst</div>
-  <h2>An exploratory report says what was seen, how sure, and what is still open</h2>
+<section class="slide" id="who-is-coming" data-lo="LO7" data-label="Segments without labels">
+  <div class="kicker">Lab 4.4 · 4,000 holders of the visitor pass</div>
+  <h2>No column says what kind of visitor a holder is</h2>
   <div class="cols cols-2">
     <ul class="bullets">
-      <li><b>Findings first</b>, each one sentence with its number, in the reader's words.</li>
-      <li><b>One chart per finding</b>, titled with the finding, drawn with its uncertainty.</li>
-      <li><b>Open questions</b>: what the data suggested and has not tested.</li>
-      <li><b>Limits</b>: what the data cannot show, and who is missing from it.</li>
+      <li>Six columns per holder: trips, nights, spend, weekend share, booking lead, sites.</li>
+      <li><b>Segmentation</b> looks for groups that behave alike, with no label to learn from.</li>
     </ul>
-    <div class="card c-coral"><h4>Words to keep out</h4><p class="small mb0">"Proves", "causes", "significant" with no number, "the data says". An exploratory report writes "we saw", "in this data", "to be tested".</p></div>
+    <div class="card c-teal"><h4>k-means in four steps</h4><p class="small mb0">Place k centres. Give each unit to its nearest centre. Move each centre to the mean of its units. Repeat until nothing moves.</p></div>
   </div>
-  <aside class="notes"><p>The director asked five questions on Day 1; the note answers them in her order and in her terms, with methods in the table at the end. "Significant" means "important" to a director and "unlikely under a null hypothesis" to an analyst; give the number and avoid the word. Open questions are a deliverable, not an admission: they are the next plan.</p></aside>
+  <aside class="notes"><p>The director's first question on Day 1 was "who is actually coming?". The answers so far were by origin market, a column somebody chose. Here the groups come from behaviour. k-means makes the sum of squared distances from each unit to its centre as small as it can; distance adds the squared differences over all columns. Predicting a label that is known is supervised learning, later in the track. Reference: scikit-learn user guide, clustering, k-means.</p></aside>
+</section>
+
+<section class="slide" id="distance-is-units" data-lo="LO7" data-label="Distance adds the units">
+  <div class="kicker">Lab 4.4, steps 1 and 2</div>
+  <h2>On the raw columns, distance is riyals</h2>
+  <table class="t">
+    <tr><th>Column</th><th class="num">Standard deviation</th><th class="num">Share of the variance</th></tr>
+    <tr><td>Spend per trip, SAR</td><td class="num">3,773</td><td class="num">99.99%</td></tr>
+    <tr><td>Booking lead, days</td><td class="num">30</td><td class="num">0.01%</td></tr>
+    <tr><td>Weekend share</td><td class="num">0.26</td><td class="num">0.00%</td></tr>
+  </table>
+  <ul class="bullets tight mt">
+    <li>Raw k-means cuts the long holidays in two by spend alone.</li>
+  </ul>
+  <aside class="notes"><p>The other three columns hold even less. A difference of 1 in the weekend share is its whole range; a difference of 1 riyal is nothing. The raw segments have 1,914, 1,433, 440 and 213 holders. The 440 and the 213 are both one trip of about nine nights booked two months ahead: one kind of holder, split by spend (medians of about 8,100 and 13,400 riyals). Meanwhile the weekday business trips share a segment with weekend breaks.</p></aside>
+</section>
+
+<section class="slide" id="scale-first" data-lo="LO7" data-label="Scale before k-means">
+  <div class="kicker">Lab 4.4, step 3</div>
+  <h2>Log the money, then put every column on one scale</h2>
+  <pre class="code s" data-file="python"><code class="language-python">X["spend_per_trip_sar"] = np.log10(X["spend_per_trip_sar"])
+Z = StandardScaler().fit_transform(X)   # (x - mean) / sd
+labels = KMeans(n_clusters=4, n_init=10).fit(Z).labels_</code></pre>
+  <ul class="bullets tight">
+    <li>One standard deviation now weighs the same on every column.</li>
+    <li>Four segments of 1,598, 1,201, 720 and 481 holders.</li>
+  </ul>
+  <aside class="notes"><p>The log comes first because spend multiplies, as on Day 1: its long tail would still stretch the standardised column. Standardising is itself a decision: it says every column matters equally. Leaving a column out, or weighting one, belongs in the plan. In R the same steps are scale() and kmeans(). The four segments match the four kinds of holder the generator planted, to within seven holders; real data is rarely this clean.</p></aside>
+</section>
+
+<section class="slide" id="choose-k" data-lo="LO7" data-label="Choosing k">
+  <div class="kicker">Lab 4.4, step 4</div>
+  <h2>The elbow, the silhouette and the use agree on four</h2>
+  <div class="cols cols-32">
+    <figure class="figure">
+      <img src="../assets/figs/d4_4_choose_k.svg" alt="Two line charts against k from 2 to 8. The within-segment sum of squares falls steeply to k equals 4 and slowly after it. The mean silhouette is 0.56 at 2, 0.48 at 3, highest at 0.58 at 4, then falls to about 0.40 by 7 and 8">
+    </figure>
+    <ul class="bullets">
+      <li>The sum of squares always falls: by 2,791 from 3 to 4, then by 707.</li>
+      <li>Silhouette 0.58 at k = 4, the highest from 2 to 8.</li>
+      <li>Four groups the board can act on.</li>
+    </ul>
+  </div>
+  <aside class="notes"><p>The silhouette (Rousseeuw, 1987) compares, for each unit, the mean distance to its own segment with the mean distance to the nearest other one: near 1 means well placed, near 0 means on a border. k = 2 scores 0.56, close to 4; two segments would merge holders who behave differently, so the third reading, use, decides. No single number chooses k.</p></aside>
+</section>
+
+<section class="slide" id="stable-segments" data-lo="LO7" data-label="Stable segments">
+  <div class="kicker">Lab 4.4, step 4</div>
+  <h2>Segments that are really there come back from another start</h2>
+  <pre class="code s" data-file="segment sizes, one random start per seed"><code class="language-text">k = 4   seeds 0, 1, 3, 4:  481  720  1,201  1,598
+        seed 2:            719  760    840  1,681
+k = 6   seed 0:            412  481  544  644  720  1,199
+        seed 1:            200  481  520  686  914  1,199</code></pre>
+  <ul class="bullets tight">
+    <li>Keep the best of many starts, then rerun with other seeds.</li>
+  </ul>
+  <aside class="notes"><p>Extra segments that change with the seed are cuts through a group, not groups. k-means can stop in a local optimum, as seed 2 did: that is why n_init runs ten starts and keeps the best. Stability is the check that unsupervised work has instead of a test set. A stronger version: segment two random halves of the holders and see whether the same profiles appear in both.</p></aside>
+</section>
+
+<section class="slide" id="profile-segments" data-lo="LO7" data-label="Profiling segments">
+  <div class="kicker">Lab 4.4, step 5</div>
+  <h2>A segment is named by what its members share</h2>
+  <div class="cols cols-32">
+    <figure class="figure">
+      <img src="../assets/figs/d4_4_profiles.svg" alt="Heatmap of four segments by six columns, each cell the median of the standardised column on a diverging blue to orange scale: frequent day trips high on trips and low on nights, spend and lead; long holidays high on nights, spend, lead and sites; weekday business trips low on weekend share; weekend breaks high on weekend share">
+    </figure>
+    <ul class="bullets">
+      <li>Size first: 40%, 30%, 18%, 12%.</li>
+      <li>Then medians in the original units: 12 trips and no nights; one trip of 9 nights booked 62 days ahead.</li>
+    </ul>
+  </div>
+  <aside class="notes"><p>Names describe behaviour, never a person: "frequent day trips", "weekend breaks", "long holidays", "weekday business trips". Origin was not used to segment; it describes the segments afterwards (85% of the frequent day trips come from the Tilal region). The profile is a table of medians, the summary of Day 1, read against all holders.</p></aside>
+</section>
+
+<section class="slide" id="kmeans-always-answers" data-lo="LO7" data-label="Groups that are not there">
+  <div class="kicker">Lab 4.4, stretch</div>
+  <h2>k-means returns k groups even where there are none</h2>
+  <div class="cols cols-2">
+    <div class="card c-amber"><h4>The stay register</h4><p class="small mb0">Silhouette 0.26 to 0.28 for every k from 2 to 6: no k stands out, and each k still gives k tidy segments.</p></div>
+    <ul class="bullets">
+      <li>A segment is an exploratory finding: one year, one table.</li>
+      <li>Check it on new data before services are planned around it.</li>
+    </ul>
+  </div>
+  <aside class="notes"><p>Session 3 applies: the analyst chose the columns, the scaling and k after looking, so the segments are suggested by the data. The pass table is personal data under the Personal Data Protection Law even with a pseudonymised key; segments are used for planning services, and the purpose is stated before the analysis.</p></aside>
+</section>
+
+<section class="slide" id="check-segments" data-lo="LO7">
+  <div class="kicker">Checkpoint</div>
+  <h2>What comes first?</h2>
+  <div class="quiz" data-type="single" data-lo="LO7">
+    <p class="lead">An analyst runs k-means on 12,000 members using age in years, yearly spend in riyals and visits per year. The segments differ mainly in spend. What should the analyst do first?</p>
+    <div class="opts">
+      <div class="opt" data-why="More segments add more cuts along spend, because spend still sets the distance">Raise k until age and visits start to differ between the segments</div>
+      <div class="opt" data-ok>Log the spend, standardise all three columns, then segment again</div>
+      <div class="opt" data-why="A high silhouette on these columns still measures spend alone">Keep the k with the highest silhouette, as the method intends</div>
+      <div class="opt" data-why="The cause is the units; any other wide column would dominate the same way">Drop the spend column, since it dominates every segment</div>
+    </div>
+    <div class="callout tip why"><b>Why.</b> Distance adds the columns in their own units, so the widest column decides. Put the columns on one scale, then choose k.</div>
+  </div>
+  <aside class="notes"><p>Answer: the second. Spend in riyals varies by thousands, age by tens, visits by units. After scaling, the analyst may still decide spend matters more and weight it, but that is then a written decision.</p></aside>
+</section>
+
+<section class="slide lab" id="lab-4-4" data-auto="lab" data-lab="4.4">
+  <aside class="notes"><p>Starts from U.pass_holders() and needs nothing from earlier labs. The k table of step 4 runs seven k-means fits and takes under a minute. Naming the segments and the two sentences for the director are done without the assistant. Common failures: standardising without the log of spend, and naming segments after people ("young families") when no column records who they are.</p></aside>
 </section>
 
 <section class="slide" id="capstone-briefing" data-lo="LO6" data-label="The capstone">
   <div class="kicker">Capstone day</div>
   <h2>An exploratory report on a dataset you have not seen</h2>
   <div class="cols cols-3">
-    <div class="card c-teal"><h4>Ruwaq Museums Network</h4><p class="small mb0">One row per visit: museum, visitor type, minutes inside, exit rating. For the head of programmes.</p></div>
-    <div class="card c-cyan"><h4>Awan Parks Department</h4><p class="small mb0">One row per maintenance request: park, category, days to close, resident rating. For the head of operations.</p></div>
-    <div class="card c-coral"><h4>Miqdam Driving Schools</h4><p class="small mb0">One row per driving test: branch, attempt, waiting days, result. For the director of training.</p></div>
+    <div class="card c-teal"><h4>Ruwaq Museums Network</h4><p class="small mb0">One row per visit. For the head of programmes.</p></div>
+    <div class="card c-cyan"><h4>Awan Parks Department</h4><p class="small mb0">One row per maintenance request. For the head of operations.</p></div>
+    <div class="card c-coral"><h4>Miqdam Driving Schools</h4><p class="small mb0">One row per driving test. For the director of training.</p></div>
   </div>
   <ul class="bullets tight mt">
-    <li>Submit a public repository: a notebook that reruns with a fixed seed, the rendered report, a README with the findings table.</li>
-    <li>Defend it live in <b>8 minutes</b>, and redraw one chart with a different encoding when asked.</li>
+    <li>A public repository: a notebook that reruns from the raw data with a fixed seed, the rendered report, a README with the findings table.</li>
+    <li>An 8-minute defence; one chart redrawn on request.</li>
   </ul>
-  <aside class="notes"><p>All three datasets are synthetic, in labs/capstone/data, with their dictionaries in datasets.json; an approved public dataset is also accepted with the trainer's agreement. Each has planted features of the kinds met this week, and no participant has seen them. Use of an assistant is free in the capstone and must be marked in the notebook; the live redraw is where the participant shows the work is their own.</p></aside>
-</section>
-
-<section class="slide" id="check-report" data-lo="LO6">
-  <div class="kicker">Checkpoint</div>
-  <h2>Will this report rerun?</h2>
-  <div class="quiz" data-type="single" data-lo="LO6">
-    <p class="lead">A colleague sends a notebook and a PDF report. In the notebook, one cell loads <code>cleaned_final_v3.csv</code> from their desktop, and the bootstrap has no seed. Which request comes first?</p>
-    <div class="opts">
-      <div class="opt" data-why="A seed makes the draws repeatable, but the numbers would still rest on a file nobody else can rebuild">Set a seed, so that the intervals stop changing</div>
-      <div class="opt" data-why="A copy of the cleaned file lets the notebook run and still hides every decision made in cleaning it">Send the cleaned file along with the notebook</div>
-      <div class="opt" data-why="Pinned versions help once the path from the raw data exists; they cannot replace it">List the library versions that were used</div>
-      <div class="opt" data-ok>Start from the raw data, with the cleaning steps as code</div>
-    </div>
-    <div class="callout tip why"><b>Why.</b> One path from raw data to page comes first: a hand-made intermediate file is a cache with no code behind it. Then the seed, then the versions.</div>
-  </div>
-  <aside class="notes"><p>Answer: the fourth. All four requests are right and will all be made; the question is the order. Without the path from raw data nothing else can be checked.</p></aside>
-</section>
-
-<section class="slide lab" id="lab-4-4" data-auto="lab" data-lab="4.4">
-  <aside class="notes"><p>Starts from the three supplied files in labs/report. Each render takes about half a minute on a laptop and there are six, so participants read the next step while one runs. Have them open out/draft_a.html in a browser. Protect the last seven minutes: everyone leaves with a capstone dataset chosen and two questions written, without the assistant.</p></aside>
+  <aside class="notes"><p>All three datasets are synthetic, in labs/capstone/data, with their dictionaries in datasets.json; an approved public dataset is also accepted with the trainer's agreement. A report that reruns is FN-102's habit: one notebook, the seed in its first cell, rendered from a clean kernel; the capstone README gives the command. Use of an assistant is free in the capstone and marked in the notebook; the live redraw shows the work is the participant's own.</p></aside>
 </section>
 
 <section class="slide" id="wrap-up" data-label="Wrap-up">
@@ -527,7 +548,7 @@ second render: out/draft_b.html, digest 319a4f665407
 <section class="slide dark" id="next" data-label="Next">
   <div class="kicker">Capstone</div>
   <h1>Your report, your defence</h1>
-  <p class="lead">Tonight: read the data dictionary of your dataset and turn your two questions into a one-page plan.</p>
+  <p class="lead">Tonight: choose your dataset, read its dictionary and write a one-page plan with two questions.</p>
   <ul class="bullets">
     <li>Do not open the data before the plan is written.</li>
     <li>Bring the repository with a first render that reruns, however short.</li>

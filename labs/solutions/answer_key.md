@@ -43,9 +43,11 @@ For trainers. Every number here comes from a run of the solution notebooks on th
 | 4.2 | A top-ranked site on few responses | Terrace Farms 4.24 on 59 responses, interval 4.02 to 4.44; seven of the other eight intervals overlap it. Guided minus unguided in 2025: +0.39, interval +0.31 to +0.47: **report** |
 | 4.3 | A headline chosen from 27 comparisons | Honey Museum 2025: gap +0.30, 68 weekend and 99 weekday responses, p about 0.03 alone, 2.2 standard errors, the only one of 27 beyond 2. Chance of at least one p below 0.05 among 27: 75%. A gap as striking somewhere among 27: about 0.55 of shuffles |
 | 4.3 | Five past findings | F1 confirmed · F2 exploratory · F3 confirmed · F4 exploratory · F5 exploratory |
-| 4.4 | A report with no seed | Two renders differ in the ends of the bootstrap interval only |
-| 4.4 | A stale cache | Cache: 40,600 stays, 5,553 Gulf stays, mean 11.27 nights. From the raw data: 40,000, 6,063, 3.30 |
-| 4.4 | Two flaws in the findings table | Row 3 has no limit; row 4 (Honey Museum) is marked "confirmed" without a plan |
+| 4.4 | Four behaviour segments in the pass-holder table | Generated as 1,600 frequent day trips, 1,200 weekend breaks, 720 long holidays and 480 weekday business trips; the segment column is not in the file. Spend in riyals holds more than 99.9% of the raw variance |
+| 4.4 | k-means on the raw columns | Sizes 1,914 · 1,433 · 440 · 213: the long holidays are split in two by spend (433 and 213, 74 elsewhere); 452 of the 480 weekday business trips share a segment with 907 weekend breaks |
+| 4.4 | k-means after log spend and standardising | Sizes 1,598 · 1,201 · 720 · 481, the four generated segments. Silhouette by k from 2 to 8: 0.558, 0.481, **0.575**, 0.550, 0.417, 0.394, 0.396; the within-segment sum of squares falls by 2,791 from 3 to 4 and by 707 from 4 to 5. With one start, four of five seeds give the same four sizes at k = 4; k = 6 changes with the seed |
+| 4.4 | Profiles | Frequent day trips 40%, 12 trips, 0.1 nights, SAR 216 a trip, 85% from the Tilal region · weekend breaks 30%, 2.2 nights, weekend share 0.84, 12 days' lead · long holidays 18%, one trip of 9 nights, SAR 9,086, 62 days' lead · weekday business trips 12%, weekend share 0.15 |
+| 4.4 | Stretch: no segments planted | On a sample of the stay register, standardised: silhouette 0.26 to 0.28 for k from 2 to 6, no k stands out; k-means still returns k groups |
 
 The weekend pattern at the Honey Museum is chance by construction: the generator gives no site a weekend effect and searches seeds until the smallest of the 27 p-values lies between 0.01 and 0.03 and the next one is above 0.06.
 

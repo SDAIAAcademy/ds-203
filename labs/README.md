@@ -37,7 +37,7 @@ Run `00_setup_check.ipynb` first. It imports the libraries, reads the six tables
 | Day 4 | Session 1 · Could it be chance | [`D4_1_chance_checks.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_1_chance_checks.ipynb) |
 | Day 4 | Session 2 · Showing uncertainty | [`D4_2_intervals_caption.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_2_intervals_caption.ipynb) |
 | Day 4 | Session 3 · The traps of exploring | [`D4_3_count_comparisons.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_3_count_comparisons.ipynb) |
-| Day 4 | Session 4 · A report that reruns | [`D4_4_report_reruns.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_4_report_reruns.ipynb) |
+| Day 4 | Session 4 · Segments without labels | [`D4_4_visitor_segments.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_4_visitor_segments.ipynb) |
 | Capstone | The brief, the rubric and three unseen datasets | [`capstone/README.md`](capstone/README.md) |
 | After the course | The follow-up task | [`followup/README.md`](followup/README.md) |
 
@@ -60,6 +60,7 @@ Run `00_setup_check.ipynb` first. It imports the libraries, reads the six tables
 | `occupancy.csv.gz` | one hotel on one day | 43,840 |
 | `survey.csv` | one visitor's survey response | 6,000 |
 | `complaints.csv` | one complaint | 2,418 |
+| `pass_holders.csv` | one holder of the visitor pass in 2025 (lab 4.4) | 4,000 |
 
 Also in `data/`: `brief.md` (the director's brief), `data_dictionary.json`, `labels.json` (Arabic and English texts for charts), `publication_rule.json` (the board's rule for small cells), `claims.json` and `past_findings.json` (Day 4).
 

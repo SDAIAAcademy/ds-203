@@ -266,4 +266,4 @@ except NotImplementedError:
 #
 # ## Carry forward
 #
-# The findings table of lab 4.4 has a `status` column. The Honey Museum row is in it, wrongly marked.
+# The segments you find in lab 4.4 are exploratory in exactly this sense: the data suggested them. Your capstone README marks each finding exploratory or confirmed.

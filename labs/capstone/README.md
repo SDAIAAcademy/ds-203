@@ -38,7 +38,7 @@ report.html          the rendered report
 data/                the raw file, unchanged
 ```
 
-`labs/report/board_note.py` and `U.render_report` of lab 4.4 show one way to do this; any tool that gives one path from the raw data to the page is accepted.
+One way, as in FN-102: keep the analysis in one notebook with the seed set in its first cell and render it from a clean kernel with `jupyter nbconvert --to html --execute report.ipynb`. Any tool that gives one path from the raw data to the page is accepted.
 
 ## The defence · 8 minutes
 
