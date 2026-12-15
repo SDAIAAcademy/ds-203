@@ -47,7 +47,7 @@
   <h2>Which check answers which question?</h2>
   <div class="cols cols-2">
     <div>
-      <div class="callout recap"><b>Recap.</b> A <dfn>permutation test</dfn> shuffles the group labels and recomputes the gap, many times. Its <dfn>p-value</dfn> is the share of shuffled gaps as large as the observed one.</div>
+      <div class="callout recap"><b>Recap.</b> A <dfn>permutation test</dfn> shuffles the group labels and recomputes the gap, many times. Its <dfn>p-value</dfn> is the share of shuffled gaps at least as far from zero as the observed one.</div>
       <p class="small frag">It asks: could this gap arise if the label meant nothing?</p>
     </div>
     <div class="frag">
@@ -442,7 +442,7 @@ r[i] = np.corrcoef(x[k], y[k])[0, 1]</code></pre>
 Z = StandardScaler().fit_transform(X)   # (x - mean) / sd
 labels = KMeans(n_clusters=4, n_init=10).fit(Z).labels_</code></pre>
   <ul class="bullets tight">
-    <li class="frag"><dfn data-term="standardising|standardise|standardised">Standardising</dfn> subtracts each column's mean and divides by its standard deviation: each column now weighs the same.</li>
+    <li class="frag"><dfn data-term="standardising|standardise|standardised">Standardising</dfn> subtracts each column's mean and divides by its standard deviation (SD): each column now weighs the same.</li>
     <li class="frag">Four segments of 1,598, 1,201, 720 and 481 holders.</li>
   </ul>
   <aside class="notes"><p>Lab 4.4, step 3. Read the code. Press: what standardising does. Press: the four segments. The log comes first because spend multiplies, as on Day 1: its long tail would still stretch the standardised column. Standardising is itself a decision: it says every column matters equally. Leaving a column out, or weighting one, belongs in the plan. In R the same steps are scale() and kmeans(). The four segments match the four kinds of holder the generator planted, to within seven holders; real data is rarely this clean.</p></aside>
