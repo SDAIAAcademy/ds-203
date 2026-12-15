@@ -1,7 +1,7 @@
 ---
 course: "Exploratory Analysis and Visualisation"
 code: "DS-203"
-version: "2027.2.0"
+version: "2027.3.0"
 deck: "day2"
 day: 2
 language: "en"
@@ -63,7 +63,6 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 
 - Bring each table to the unit of the answer, then join.
 - **Count the rows before and after.** More rows: something was repeated. Fewer: something was dropped.
-- The day's ticket total is repeated on 40 hotels. That is intended, and it has a consequence you will see.
 
 #### [day2#overplotting] 43,840 opaque points draw a block, not a relation
 
@@ -72,7 +71,6 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 Figure: Every point is there. Nothing can be read.
 
 - A scatter plot shows each unit as a point. Past a few thousand, points hide points.
-- The block says only where data exists: 152 to 836 tickets a day, 0 to 100% of rooms.
 - **Overplotting** hides density, and density is the message.
 
 #### [day2#transparency] Transparency turns overlap into darkness
@@ -83,7 +81,6 @@ Figure: The same points at opacity 0.04.
 
 - A dark band now rises from left to right.
 - The horizontal stripes are **banding**: a hotel of 8 rooms can only be 0, 1/8, 2/8 … full, nine possible values.
-- Banding is a feature of the unit, not of tourism. Name it so that nobody explains it.
 
 ```python
 alt.Chart(hd).mark_circle(size=8, opacity=0.04).encode(x="tickets_day:Q", y="rate:Q")
@@ -96,7 +93,6 @@ alt.Chart(hd).mark_circle(size=8, opacity=0.04).encode(x="tickets_day:Q", y="rat
 Figure: A histogram in two dimensions.
 
 - Each cell counts the hotel-days that fall in it. The count goes to colour.
-- It works for a million points as well as for forty thousand.
 - It shows **where** the points are. It does not yet say **how much** occupancy rises.
 
 #### [day2#binned-medians] To read "how much", summarise y inside bins of x
@@ -122,12 +118,21 @@ Figure: Eight groups of days, equal in size, by tickets sold.
 
 > **There is no "the correlation".** Report the coefficient with its unit and its number of units.
 
+#### [day2#correlation-is-straight] A correlation near zero can hide a strong relation
+
+*A parallel example: one viewpoint, 365 days*
+
+Figure: Synthetic data, not one of the case tables.
+
+- r = −0.05, yet visitors double from cold days to mild ones and fall by more than half in the heat.
+- The coefficient measures **straight-line** association only.
+- Draw the points before quoting r.
+
 #### [day2#what-a-relation-does-not-say] A relation between two series is not yet a reason
 
 *The second sentence of the reading*
 
 - Summer raises ticket sales. Summer raises hotel bookings.
-- Festivals do the same, in October and February.
 - Two series that share a calendar move together whether or not one feeds the other.
 
 - **What the reading may say.** "Weeks with more ticket sales are weeks with fuller hotels (0.70 across 156 weeks). Both rise in summer and at festivals, so the data does not show that site visits fill hotels."
@@ -178,13 +183,13 @@ Plot hotel occupancy against ticket sales for 43,840 hotel-days, first as a soli
 | --- | --- | --- |
 | Cable Car | 599 | 100,822 |
 | Souq Walk | 394 | 77,599 |
-| Tilal Fort | 296 | 53,558 |
+| Upland Fort | 296 | 53,558 |
 | Wadi Trail | 243 | 21,408 |
 | Terrace Farms | 167 | 12,083 |
 
 - "A lot of complaints about the Cable Car": 599 of 2,418, a quarter of the log.
 - It also receives a quarter of all visitors.
-- The count answers "where is the workload?". It does not answer "where does a visit go wrong most often?".
+- A count answers "where is the workload?", not "where does a visit go wrong?".
 
 #### [day2#choose-a-denominator] The denominator is whoever could have produced the event
 
@@ -196,7 +201,6 @@ Plot hotel occupancy against ticket sales for 43,840 hotel-days, first as a soli
 | Which market complains most readily? | complaints per thousand visitors of that origin | tickets sold to that origin |
 | Is the queue the issue on busy days? | queue complaints per thousand visitors, by day | tickets sold that day |
 
-- Per thousand, so that the reader sees numbers like 5.9, not 0.0059.
 - A rate travels with its two parts: **599 of 100,822**.
 
 #### [day2#aggregate-then-join] Bring each table to the unit of the answer, then join
@@ -214,7 +218,7 @@ ORDER BY per_thousand DESC
 ```
 
 - Nine rows in, nine rows out. The totals still read 2,418 complaints and all tickets sold.
-- Joining the raw tables on `site` pairs every complaint with every sale: millions of rows and a rate that means nothing.
+- Joining raw tables on `site` pairs every complaint with every sale.
 
 #### [day2#two-rankings] By rate, the Cable Car is fifth and the smallest site is first
 
@@ -259,8 +263,7 @@ Figure: Call-outs per 100,000 visitor-days, 2025. Synthetic data.
 | Honey Museum × Asia | 8 | 2,075 | withheld |
 
 - The board's rule: publish a cell only with at least **10 complaints and 1,000 visitors**.
-- Four of 45 cells are held back. Two of them, above 12 per thousand on 6 and 4 complaints, would have been among the four highest rates in the table.
-- One more complaint moves a rate built on 4 by a quarter.
+- Four of 45 cells are held back; two would have been among the four highest rates.
 
 #### [day2#withheld-is-not-hidden] A withheld cell beside a published total can be recovered
 
@@ -272,7 +275,7 @@ Figure: Call-outs per 100,000 visitor-days, 2025. Synthetic data.
   - checks each row and column for a single withheld cell
   - hands the table to the person who owns the rule
 
-> **Where this continues.** Second-cell suppression, differencing between releases and the classification of outputs are taught in DS-207. Here you learn to see the problem and to mark the cells.
+> **Where this continues:** second-cell suppression and output checks are DS-207.
 
 #### [day2#check-rates] Which sentence can be printed?
 
@@ -367,8 +370,6 @@ Figure: Actual arrivals and the baseline, dashed.
 - **It assumes steady growth.** One growth figure for every month and every market. Session 4 shows the markets grew at different speeds.
 - **It does not name a cause.** "29% above the baseline in the festival month" is what the data shows. A school holiday in the same month would look the same.
 
-> **In the report.** State the baseline in one line under the chart, and give the excess as a percentage and as arrivals.
-
 #### [day2#check-time] Compared with what?
 
 *Checkpoint*
@@ -415,7 +416,7 @@ Plot monthly arrivals, separate the summer season from the trend and mark the tw
 
 | Origin market | 2024 | 2025 |
 | --- | --- | --- |
-| Tilal region | 4.50 | 4.60 |
+| This region | 4.50 | 4.60 |
 | Other regions | 4.20 | 4.30 |
 | Gulf | 3.70 | 3.80 |
 | Asia | 3.41 | 3.49 |
@@ -444,7 +445,7 @@ overall mean  =  sum over groups of ( share of the group  ×  mean of the group 
 
 | Item | Value |
 | --- | --- |
-| Tilal region | 40% → 26% |
+| This region | 40% → 26% |
 | Other regions | 35% → 30% |
 | Gulf | 12% → 19% |
 | Asia | 7% → 13% |
@@ -453,7 +454,6 @@ overall mean  =  sum over groups of ( share of the group  ×  mean of the group 
 Bars: share of survey responses in 2025. Values: 2024 → 2025.
 
 - International visitors rate lower in both years, and there are far more of them in 2025.
-- That is the board's own strategy working: Day 3 shows international arrivals up 42% to 67% since 2023.
 
 #### [day2#reversal-chart] One chart can hold the parts and the total
 
@@ -478,7 +478,7 @@ at_2024_mix = (mean_2025_by_origin * share_2024_by_origin).sum()   # 4.25
 ```
 
 - With last year's mix of visitors, this year would have scored **up 0.10**, not down 0.08.
-- Say which mix was used. Another reference mix gives another figure, with the same direction here.
+- Say which mix was used.
 
 #### [day2#which-answer] The total and the fixed-mix figure answer different questions
 
@@ -490,7 +490,7 @@ at_2024_mix = (mean_2025_by_origin * share_2024_by_origin).sum()   # 4.25
 | Did the experience of comparable visitors improve? | by market, or at a fixed mix | up about 0.10 in every market |
 | Why did the total fall? | the change of mix | more visitors from markets that rate lower |
 
-> **When to suspect a reversal.** Groups differ in level, and their shares changed between the things you compare. Check the mix before explaining any change in a total.
+> **Suspect a reversal** when groups differ in level and their shares changed.
 
 #### [day2#check-reversal] What do you check first?
 
@@ -535,4 +535,3 @@ Find the satisfaction reversal once visitor origin is taken into account: down o
 A chart as a specification, small multiples, six misleading charts to repair, and one chart in Arabic and English.
 
 - Tonight, look at one chart in a report you receive at work and ask where its y axis starts.
-- Every lab of Day 3 starts from the supplied tables.

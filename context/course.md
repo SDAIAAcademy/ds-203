@@ -1,7 +1,7 @@
 ---
 course: "Exploratory Analysis and Visualisation"
 code: "DS-203"
-version: "2027.2.0"
+version: "2027.3.0"
 scope: "course"
 language: "en"
 view: "trainee"
@@ -10,13 +10,13 @@ source: "https://sdaiaacademy.github.io/ds-203/"
 
 # Exploratory Analysis and Visualisation
 
-Answer a director's questions from her own data: written questions first, charts that do not mislead, patterns checked against chance, and a report that reruns from raw data
+Answer a director's questions from her own data: written questions first, charts that do not mislead, patterns checked against chance, and segments found without labels
 
-Participants answer a fictional regional tourism board's questions by exploring its data, starting every analysis from written questions. They profile tables, examine distributions, relationships and change over time, build charts with a grammar of graphics and scales that do not mislead, and test by resampling whether a pattern could be chance. They repair misleading charts and write findings that state what is and is not shown, in a notebook that reruns from raw data.
+Participants answer a fictional regional tourism board's questions by exploring its data, starting every analysis from written questions. They profile tables, examine distributions, relationships and change over time, build charts with a grammar of graphics and scales that do not mislead, test by resampling whether a pattern could be chance, and find segments without labels with k-means on scaled data. They repair misleading charts and write findings that state what is and is not shown, in a notebook that reruns from raw data.
 
 - **Audience:** Practitioners. Graduates and early-career analysts who have completed the FN courses or passed the placement test, and analysts moving into data science.
 - **Prerequisites:** FN-101 Python for Data and AI Work; FN-104 SQL and Data Wrangling; DS-201 Statistical Inference by Simulation; Makes a basic chart in any plotting library; Pre-work: about two hours of dataframe and plotting practice, labs/P0_prework_dataframes_plotting.ipynb, before the supervised entry quiz; Setup: a laptop with uv, or Google Colab. Nothing calls or downloads a model. Run 00_setup_check before Day 1; see labs/README.md.
-- **Case study:** Tilal Regional Tourism Board: Tilal Regional Tourism Board (مجلس تِلال الإقليمي للسياحة) is a fictional board of a highland region with nine visitor sites. Its director's brief is answered from three years of seeded synthetic data, 2023 to 2025: monthly arrivals by five origin markets, 150,000 ticket sales, 40,000 visitor stays, the daily occupancy of 40 hotels, 6,000 survey responses in Arabic and English and 2,418 complaints. The data holds what the sessions teach: entry errors in the stay register, a summer season, two festivals, a busiest site that is not the worst, satisfaction that falls overall while it rises in every origin market, and patterns that are only chance. Participants work as the board's junior analyst; stays and hotels appear under pseudonymised keys and small groups are not published.
+- **Case study:** A regional tourism board: The case organisation (مجلس إقليمي للسياحة) is a fictional tourism board of a highland region with nine visitor sites. Its director's brief is answered from three years of seeded synthetic data, 2023 to 2025: monthly arrivals by five origin markets, 150,000 ticket sales, 40,000 visitor stays, the daily occupancy of 40 hotels, 6,000 survey responses in Arabic and English and 2,418 complaints. The data holds what the sessions teach: entry errors in the stay register, a summer season, two festivals, a busiest site that is not the worst, satisfaction that falls overall while it rises in every origin market, and patterns that are only chance. Participants work as the board's junior analyst; stays and hotels appear under pseudonymised keys and small groups are not published.
 
 ## Outcomes
 
@@ -26,6 +26,7 @@ Participants answer a fictional regional tourism board's questions by exploring 
 - LO4 (Applied): Use a grammar of graphics to map variables to position, colour and facets with honest scales, baselines and labels, given six misleading charts from earlier reports
 - LO5 (Applied): Test whether an apparent difference or correlation could arise by chance, using permutation or bootstrap resampling, given three patterns the board wants to announce
 - LO6 (Performance): Deliver a reproducible exploratory report that states findings, uncertainty, open questions and limits for a non-specialist reader, given an unseen dataset and a named audience
+- LO7 (Applied): Segment units without labels with k-means after bringing the variables to one scale, choose the number of segments from the elbow, the silhouette and stability, and profile each segment, given a table of 4,000 visitor-pass holders
 
 ## Day 1: Questions and first looks
 
@@ -48,7 +49,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - **Session 3 · Distributions**: Histograms, density and box plots: what each shows of a distribution and what each hides
 - **Session 4 · Summaries that fit the shape**: Choosing a centre and a spread by the shape of the variable: long tails, counts, zero-heavy variables and scores
 
-#### [day1#the-board] Tilal Regional Tourism Board: three years, six tables
+#### [day1#the-board] A regional tourism board: three years, six tables
 
 *The case study*
 
@@ -57,7 +58,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - **40,000** visitor stays in the register
 - **6,000** survey responses, Arabic and English
 
-You work as **the board's junior analyst**. **The director** wrote the brief. The sites and ticketing manager runs the sites and their ticket sales, the accommodation liaison collects the hotels' occupancy returns, the visitor experience lead owns the survey and the complaints log, the communications officer drew the charts of last year's report, and the data protection officer owns the publication rule. The board, its people and every record are fictional and generated with a fixed seed.
+You work as **the board's junior analyst** for **the director**. Each table has an owner, named by role. The board, its people and every record are fictional, generated with a fixed seed.
 
 #### [day1#how-the-course-works] Question, chart, reading: in that order, every time
 
@@ -66,24 +67,24 @@ You work as **the board's junior analyst**. **The director** wrote the brief. Th
 1. **1 · Ask** a question with a unit and a comparison
 2. **2 · Look** with a chart and a summary that fit the variable
 3. **3 · Write** two sentences: what it shows, what it does not
-4. **4 · Check** could it be chance, and does it rerun
+4. **4 · Check** could it be chance
 
 | Part of the course | Assistant |
 | --- | --- |
 | Supervised quizzes, and the first draft of every chart reading | Off |
-| Plotting and dataframe syntax in the labs | A tutor that hints one step at a time and writes no chart for you |
-| The capstone | Free; assisted charts and sentences are marked and defended live |
+| Plotting and dataframe syntax in the labs | A tutor that hints one step at a time |
+| The capstone | Free, marked and defended live |
 
 #### [day1#setup-and-data-rules] One notebook proves the setup; three rules govern the data
 
 *Before the first lab*
 
-- **Setup check.** Open `00_setup_check.ipynb` in Colab or locally and run all cells. It imports the libraries, reads the six tables and draws one chart.
+- **Setup check.** Run all cells of `00_setup_check.ipynb` in Colab or locally.
   ```text
   uv sync
   uv run jupyter lab
   ```
-- **Handled as personal data.** The data is synthetic and is still handled as the board would handle the real thing:
+- **Handled as personal data.** Synthetic, and handled as the real thing:
   - stays and hotels appear only under pseudonymised keys
   - no chart singles out one visitor or one hotel
   - small groups are not published, and a rate travels with its denominator
@@ -106,8 +107,6 @@ You work as **the board's junior analyst**. **The director** wrote the brief. Th
 
 **The director:** The visitor experience team logged a lot of complaints about the Cable Car. Is that our problem site?
 
-**The director:** Satisfaction went down last year. Why, and whose fault is it?
-
 > **The trap.** Open the data now and you will chart whatever is easiest to chart, then call it the answer.
 
 #### [day1#anatomy-of-a-question] An answerable question names four things
@@ -121,7 +120,7 @@ You work as **the board's junior analyst**. **The director** wrote the brief. Th
 | **Comparison** | what is set against what | complaints per thousand visitors, by site |
 | **Kind** | exploring, or testing a claim fixed in advance | exploratory |
 
-> **The test.** Could a colleague answer it without phoning you? "How many complaints per thousand visitors does each site receive?" passes. "Is it our problem site?" does not.
+> **The test:** could a colleague answer it without phoning you?
 
 #### [day1#unit-of-observation] "Visitors" is a different thing in every table
 
@@ -131,9 +130,9 @@ You work as **the board's junior analyst**. **The director** wrote the brief. Th
 | --- | --- | --- |
 | arrivals | one origin market in one month | 180 |
 | tickets | one ticket sale at one site | 150,000 |
-| stays | one visiting party's stay in the region | 40,000 |
+| stays | one visiting party's stay | 40,000 |
 | occupancy | one hotel on one day | 43,840 |
-| survey | one visitor's response after a site visit | 6,000 |
+| survey | one survey response | 6,000 |
 | complaints | one complaint | 2,418 |
 
 - Counting rows counts units: 40,000 stays are parties, not people.
@@ -146,13 +145,9 @@ You work as **the board's junior analyst**. **The director** wrote the brief. Th
 - **Exploratory.**
   - You look at the data to see what is there
   - Many cuts, many charts, the choice made after looking
-  - Output: patterns worth a question
-  - Honest wording: "we saw", "in this data"
 - **Confirmatory.**
   - The comparison was written down before the data was seen
   - One planned analysis on data not used to find the pattern
-  - Output: evidence for or against a claim
-  - Honest wording: "the test planned in advance showed"
 
 > **Why a found pattern needs a fresh test.** The data that suggested a pattern cannot also confirm it: you chose the pattern because it stood out there.
 
@@ -171,7 +166,6 @@ You work as **the board's junior analyst**. **The director** wrote the brief. Th
 ```
 
 - The checklist rejects a question with a word nobody can measure, a unit that is not the table's, fewer than two variables, or no comparison.
-- It does not judge whether the question is interesting. That stays with you and the director.
 
 #### [day1#what-the-plan-cannot-do] The plan answers "what happened", not "why"
 
@@ -194,7 +188,7 @@ You work as **the board's junior analyst**. **The director** wrote the brief. Th
 - A. Were the festivals successful for the region?
 - B. How many arrivals were recorded in the festival months?
 - C. By how much did arrivals in each festival month exceed the baseline for that month of the year?
-- D. Did the festivals cause visitors to choose Tilal over other regions?
+- D. Did the festivals cause visitors to choose this region over other regions?
 
 #### [day1#lab-1-1] Five questions from the brief
 
@@ -253,7 +247,7 @@ Turn the director's brief into five questions, each with its table, unit of obse
 
 - **40,600** rows in the export
 - **40,000** distinct stay keys
-- **600** rows that repeat an earlier row in every column
+- **600** exact duplicate rows
 
 - Every repeated key is an exact copy: a double entry, safe to drop.
 - Had the copies differed in any column, the repair would be the owner's decision, not yours.
@@ -283,7 +277,7 @@ Turn the director's brief into five questions, each with its table, unit of obse
 - One market is stored as `Gulf`, `GCC` and `gulf ` with a trailing space: 586 stays would fall out of any group-by.
 - 14 stays arrive in 2032.
 
-> **Look at the smallest and the largest value of every column**, and at every distinct value of a category with few of them.
+> **Read the minimum, the maximum and the distinct values** of every column.
 
 #### [day1#issue-log] An issue log holds evidence and a decision someone can dispute
 
@@ -291,13 +285,13 @@ Turn the director's brief into five questions, each with its table, unit of obse
 
 | Issue | Rows | Decision |
 | --- | --- | --- |
-| Rows that repeat an earlier row in every column | 600 | drop the copies |
-| Nights is 999 where the length was not recorded | 320 | set to missing |
+| Exact duplicate rows | 600 | drop the copies |
+| Nights coded 999 (not recorded) | 320 | set to missing |
 | The Gulf market under three spellings | 586 | recode to one spelling |
 | Spend missing, mostly for day visits | 2,577 | keep and report the share |
 | Arrival dates in 2032 | 14 | set to missing; ask the owner |
 
-The log travels with every chart made from the table. The supplied clean register, `U.stays()`, applies exactly these decisions, and every later lab starts from it.
+`U.stays()` applies these decisions; every later lab starts from it.
 
 #### [day1#check-profile] What do you do with the 999s?
 
@@ -351,18 +345,18 @@ Figure: Lab 1.3, step 1: nights in the region, all parties, one bin per night.
 
 - **Too wide.** Bins of 7 nights put 13,205 of the 17,367 stays from other regions into the first bar. Two humps become one.
 - **Fitted to the variable.** Nights is a count: one bin per night. Spend spans three orders of magnitude: equal steps on a log scale.
-- **Too narrow.** Bins of 10 riyals of spend leave a handful of stays in each bar: the shape drowns in noise.
+- **Too narrow.** Bins of 10 riyals leave a handful of stays per bar: noise.
 
-> **Try two or three widths** and keep the one where the shape stops changing. Say the width in the axis title or the caption.
+> **Try two or three widths**; state the one you keep.
 
 #### [day1#shares-not-counts] To compare groups of unequal size, compare shares
 
 *Lab 1.3, step 2*
 
-Figure: Five histograms of nights, one per origin market, as shares on a common scale: Tilal region 80% at zero nights; Other regions with a hump at 2 nights and another at 6 to 7; Gulf and Asia with one hump at 3 to 4; Europe spread from 2 to more than 20 nights
+Figure: Five histograms of nights, one per origin market, as shares on a common scale: This region 80% at zero nights; Other regions with a hump at 2 nights and another at 6 to 7; Gulf and Asia with one hump at 3 to 4; Europe spread from 2 to more than 20 nights
 
 - Counts would show the size of each market, not its shape.
-- 80% of parties from the Tilal region are day visits; none from Europe.
+- 80% of parties from this region are day visits; none from Europe.
 - "Other regions" has two humps with nothing at 4 nights.
 
 #### [day1#box-plot] A box plot draws five numbers and takes one line per group
@@ -371,7 +365,7 @@ Figure: Five histograms of nights, one per origin market, as shares on a common 
 
 Figure: The same stays as the five histograms.
 
-- Box: first quartile, median, third quartile. Whiskers: the rest, short of far points.
+- Box: first quartile, median, third quartile. Whiskers reach to 1.5 box lengths; points beyond are drawn singly.
 - Good for many groups and for comparing middles and spreads.
 - "Other regions" and "Asia" look alike here: medians 3 and 4, boxes 2 to 6 and 2 to 5.
 
@@ -385,14 +379,13 @@ Figure: The same stays as the five histograms.
 
 - 63% of these stays last 1 to 3 nights and 37% last 5 or more. None lasts 4.
 - The median, 3 nights, belongs to the short trips only. The box, 2 to 6, runs straight across the valley.
-- The box plot is not wrong. It was asked "what kinds of trip are there" and answers "where is the middle half".
 
 #### [day1#density-and-small-groups] Smooth curves and small groups both invent detail
 
 *Two cautions*
 
-- **Density curves.** A density plot is a smoothed histogram with a bandwidth in place of a bin width. It overlays well, and it draws mass where no value can be: below zero nights, between whole nights. For counts and scores, prefer bars.
-- **Small groups.** A histogram of 40 values has bumps that mean nothing. Read a group's size before its shape: Europe has 2,166 stays here, one site in one month may have a dozen.
+- **Density curves.** A smoothed histogram. It overlays well, and draws mass where no value can be: below zero nights, between whole nights.
+- **Small groups.** A histogram of 40 values has bumps that mean nothing. Read a group's size before its shape.
 
 > **Responsible use.** A point drawn for one extreme party can single out an identifiable visitor. Show far points only where a group is large, or summarise them.
 
@@ -456,6 +449,18 @@ Compare length of stay by visitor origin with histograms and box plots, and find
 - The standard deviation squares distances, so a few large bills dominate it.
 - Removing the top 1% of spend cuts the standard deviation by 24% and the median by 1.5%.
 
+#### [day1#iqr-flags] A far point is a flag to check, not a row to delete
+
+*The quartiles again: the 1.5 × IQR rule*
+
+| Spend per party | Riyal scale | Log scale |
+| --- | --- | --- |
+| Fences | below 0 and above 7,625 | 39 and 49,130 riyals |
+| Parties beyond them | 2,880 (7.7%) | 94 |
+
+- Upper fence: Q3 + 1.5 × IQR = 3,392.5 + 1.5 × 2,821.5 ≈ 7,625.
+- On a long tail the raw rule flags ordinary long stays: median 8 nights.
+
 #### [day1#log-scale] Variables that multiply are symmetric on a log scale
 
 *Lab 1.4, step 3*
@@ -476,7 +481,6 @@ Figure: Spend per party, equal steps on a log scale.
 
 - Two populations share one column: walk-ins and bookers.
 - First the share at zero, then a summary of the rest.
-- The same shape: spend on tickets among all residents, complaints per visitor, days absent.
 
 #### [day1#scores-need-shares] A score from 1 to 5 is summarised by shares
 
@@ -491,7 +495,7 @@ Figure: Spend per party, equal steps on a log scale.
 | 1 | 0.4% |
 
 - "77% score 4 or 5" is a sentence a board can repeat. "Mean 4.12" hides whether the rest are at 3 or at 1.
-- A mean of scores assumes the step from 4 to 5 equals the step from 1 to 2. It is still used to compare groups, as Day 2 will; show the shares beside it.
+- A mean of scores assumes equal steps between scores; show the shares beside it.
 
 #### [day1#summary-carries-n] Every question gets a chart, a summary and two sentences
 
@@ -504,7 +508,7 @@ Figure: Spend per party, equal steps on a log scale.
 | Zero-heavy (booking lead) | share of zeros, median of the rest | quartiles of the rest | two parts |
 | Score (satisfaction) | share scoring 4 or 5 | all five shares | bars of shares |
 
-> **A summary always carries** the number of values it rests on and what was left out: here the 2,577 stays with no stated spend, most of them day visits.
+> **A summary carries its n** and what was left out.
 
 #### [day1#check-summary] Which sentence goes into the report?
 
@@ -537,9 +541,9 @@ Choose centre and spread measures for four skewed variables (spend, nights, book
 
 *Day 1*
 
-- **The question comes first.** Unit of observation, variables, comparison, and whether you are exploring or confirming. A plan that passes a checklist before any chart.
-- **Profile, then log.** Grain, types, missing values, ranges, categories, coverage. Each issue with its rows and a decision someone can dispute.
-- **Shape before summary.** Look at the distribution, then choose the centre and the spread that describe it. Always with the number of values and what was left out.
+- **The question comes first.** Unit, variables, comparison, kind: a plan checked before any chart.
+- **Profile, then log.** Six checks; each issue logged with its rows and a decision.
+- **Shape before summary.** The distribution first, then the centre and spread that describe it, with n.
 
 #### [day1#next] Relationships and time
 
@@ -548,7 +552,6 @@ Choose centre and spread measures for four skewed variables (spend, nights, book
 Two variables at once, counts against rates, three years of monthly arrivals, and a total that says the opposite of its parts.
 
 - Keep your plan from lab 1.1 at hand: Day 2 answers questions 2 to 5.
-- Every lab starts from the supplied tables. Nothing from today's notebooks is needed.
 
 ## Day 2: Relationships and time
 
@@ -602,7 +605,6 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 
 - Bring each table to the unit of the answer, then join.
 - **Count the rows before and after.** More rows: something was repeated. Fewer: something was dropped.
-- The day's ticket total is repeated on 40 hotels. That is intended, and it has a consequence you will see.
 
 #### [day2#overplotting] 43,840 opaque points draw a block, not a relation
 
@@ -611,7 +613,6 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 Figure: Every point is there. Nothing can be read.
 
 - A scatter plot shows each unit as a point. Past a few thousand, points hide points.
-- The block says only where data exists: 152 to 836 tickets a day, 0 to 100% of rooms.
 - **Overplotting** hides density, and density is the message.
 
 #### [day2#transparency] Transparency turns overlap into darkness
@@ -622,7 +623,6 @@ Figure: The same points at opacity 0.04.
 
 - A dark band now rises from left to right.
 - The horizontal stripes are **banding**: a hotel of 8 rooms can only be 0, 1/8, 2/8 … full, nine possible values.
-- Banding is a feature of the unit, not of tourism. Name it so that nobody explains it.
 
 ```python
 alt.Chart(hd).mark_circle(size=8, opacity=0.04).encode(x="tickets_day:Q", y="rate:Q")
@@ -635,7 +635,6 @@ alt.Chart(hd).mark_circle(size=8, opacity=0.04).encode(x="tickets_day:Q", y="rat
 Figure: A histogram in two dimensions.
 
 - Each cell counts the hotel-days that fall in it. The count goes to colour.
-- It works for a million points as well as for forty thousand.
 - It shows **where** the points are. It does not yet say **how much** occupancy rises.
 
 #### [day2#binned-medians] To read "how much", summarise y inside bins of x
@@ -661,12 +660,21 @@ Figure: Eight groups of days, equal in size, by tickets sold.
 
 > **There is no "the correlation".** Report the coefficient with its unit and its number of units.
 
+#### [day2#correlation-is-straight] A correlation near zero can hide a strong relation
+
+*A parallel example: one viewpoint, 365 days*
+
+Figure: Synthetic data, not one of the case tables.
+
+- r = −0.05, yet visitors double from cold days to mild ones and fall by more than half in the heat.
+- The coefficient measures **straight-line** association only.
+- Draw the points before quoting r.
+
 #### [day2#what-a-relation-does-not-say] A relation between two series is not yet a reason
 
 *The second sentence of the reading*
 
 - Summer raises ticket sales. Summer raises hotel bookings.
-- Festivals do the same, in October and February.
 - Two series that share a calendar move together whether or not one feeds the other.
 
 - **What the reading may say.** "Weeks with more ticket sales are weeks with fuller hotels (0.70 across 156 weeks). Both rise in summer and at festivals, so the data does not show that site visits fill hotels."
@@ -717,13 +725,13 @@ Plot hotel occupancy against ticket sales for 43,840 hotel-days, first as a soli
 | --- | --- | --- |
 | Cable Car | 599 | 100,822 |
 | Souq Walk | 394 | 77,599 |
-| Tilal Fort | 296 | 53,558 |
+| Upland Fort | 296 | 53,558 |
 | Wadi Trail | 243 | 21,408 |
 | Terrace Farms | 167 | 12,083 |
 
 - "A lot of complaints about the Cable Car": 599 of 2,418, a quarter of the log.
 - It also receives a quarter of all visitors.
-- The count answers "where is the workload?". It does not answer "where does a visit go wrong most often?".
+- A count answers "where is the workload?", not "where does a visit go wrong?".
 
 #### [day2#choose-a-denominator] The denominator is whoever could have produced the event
 
@@ -735,7 +743,6 @@ Plot hotel occupancy against ticket sales for 43,840 hotel-days, first as a soli
 | Which market complains most readily? | complaints per thousand visitors of that origin | tickets sold to that origin |
 | Is the queue the issue on busy days? | queue complaints per thousand visitors, by day | tickets sold that day |
 
-- Per thousand, so that the reader sees numbers like 5.9, not 0.0059.
 - A rate travels with its two parts: **599 of 100,822**.
 
 #### [day2#aggregate-then-join] Bring each table to the unit of the answer, then join
@@ -753,7 +760,7 @@ ORDER BY per_thousand DESC
 ```
 
 - Nine rows in, nine rows out. The totals still read 2,418 complaints and all tickets sold.
-- Joining the raw tables on `site` pairs every complaint with every sale: millions of rows and a rate that means nothing.
+- Joining raw tables on `site` pairs every complaint with every sale.
 
 #### [day2#two-rankings] By rate, the Cable Car is fifth and the smallest site is first
 
@@ -798,8 +805,7 @@ Figure: Call-outs per 100,000 visitor-days, 2025. Synthetic data.
 | Honey Museum × Asia | 8 | 2,075 | withheld |
 
 - The board's rule: publish a cell only with at least **10 complaints and 1,000 visitors**.
-- Four of 45 cells are held back. Two of them, above 12 per thousand on 6 and 4 complaints, would have been among the four highest rates in the table.
-- One more complaint moves a rate built on 4 by a quarter.
+- Four of 45 cells are held back; two would have been among the four highest rates.
 
 #### [day2#withheld-is-not-hidden] A withheld cell beside a published total can be recovered
 
@@ -811,7 +817,7 @@ Figure: Call-outs per 100,000 visitor-days, 2025. Synthetic data.
   - checks each row and column for a single withheld cell
   - hands the table to the person who owns the rule
 
-> **Where this continues.** Second-cell suppression, differencing between releases and the classification of outputs are taught in DS-207. Here you learn to see the problem and to mark the cells.
+> **Where this continues:** second-cell suppression and output checks are DS-207.
 
 #### [day2#check-rates] Which sentence can be printed?
 
@@ -906,8 +912,6 @@ Figure: Actual arrivals and the baseline, dashed.
 - **It assumes steady growth.** One growth figure for every month and every market. Session 4 shows the markets grew at different speeds.
 - **It does not name a cause.** "29% above the baseline in the festival month" is what the data shows. A school holiday in the same month would look the same.
 
-> **In the report.** State the baseline in one line under the chart, and give the excess as a percentage and as arrivals.
-
 #### [day2#check-time] Compared with what?
 
 *Checkpoint*
@@ -954,7 +958,7 @@ Plot monthly arrivals, separate the summer season from the trend and mark the tw
 
 | Origin market | 2024 | 2025 |
 | --- | --- | --- |
-| Tilal region | 4.50 | 4.60 |
+| This region | 4.50 | 4.60 |
 | Other regions | 4.20 | 4.30 |
 | Gulf | 3.70 | 3.80 |
 | Asia | 3.41 | 3.49 |
@@ -983,7 +987,7 @@ overall mean  =  sum over groups of ( share of the group  ×  mean of the group 
 
 | Item | Value |
 | --- | --- |
-| Tilal region | 40% → 26% |
+| This region | 40% → 26% |
 | Other regions | 35% → 30% |
 | Gulf | 12% → 19% |
 | Asia | 7% → 13% |
@@ -992,7 +996,6 @@ overall mean  =  sum over groups of ( share of the group  ×  mean of the group 
 Bars: share of survey responses in 2025. Values: 2024 → 2025.
 
 - International visitors rate lower in both years, and there are far more of them in 2025.
-- That is the board's own strategy working: Day 3 shows international arrivals up 42% to 67% since 2023.
 
 #### [day2#reversal-chart] One chart can hold the parts and the total
 
@@ -1017,7 +1020,7 @@ at_2024_mix = (mean_2025_by_origin * share_2024_by_origin).sum()   # 4.25
 ```
 
 - With last year's mix of visitors, this year would have scored **up 0.10**, not down 0.08.
-- Say which mix was used. Another reference mix gives another figure, with the same direction here.
+- Say which mix was used.
 
 #### [day2#which-answer] The total and the fixed-mix figure answer different questions
 
@@ -1029,7 +1032,7 @@ at_2024_mix = (mean_2025_by_origin * share_2024_by_origin).sum()   # 4.25
 | Did the experience of comparable visitors improve? | by market, or at a fixed mix | up about 0.10 in every market |
 | Why did the total fall? | the change of mix | more visitors from markets that rate lower |
 
-> **When to suspect a reversal.** Groups differ in level, and their shares changed between the things you compare. Check the mix before explaining any change in a total.
+> **Suspect a reversal** when groups differ in level and their shares changed.
 
 #### [day2#check-reversal] What do you check first?
 
@@ -1074,7 +1077,6 @@ Find the satisfaction reversal once visitor origin is taken into account: down o
 A chart as a specification, small multiples, six misleading charts to repair, and one chart in Arabic and English.
 
 - Tonight, look at one chart in a report you receive at work and ask where its y axis starts.
-- Every lab of Day 3 starts from the supplied tables.
 
 ## Day 3: Building honest charts
 
@@ -1145,6 +1147,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 
 - Colour hue tells categories apart; it does not order them.
 - A small difference shows in position long before it shows in area or shade.
+- Sort bars by value, unless the categories have an order of their own.
 
 #### [day3#specification-to-code] The written specification and the code have the same four parts
 
@@ -1393,6 +1396,16 @@ Figure: Repaired: three periods of equal length.
 - A year, half a year and a month were drawn as equal steps.
 - Yearly arrivals: 842,000, 914,000, 998,000.
 
+#### [day3#decoration-and-3d] 3D and decoration distort the values they wrap
+
+*Not one of the six, and just as common*
+
+- A 3D bar is read against a back plane the eye cannot place: its height is ambiguous.
+- In a tilted 3D pie, near slices look larger than far slices of the same value.
+- Shadows, pictures and gradients add ink that encodes nothing.
+
+- **Repair.** Flat marks on a plain background. Every mark encodes a variable, or it goes.
+
 #### [day3#before-you-publish] Five questions before a chart goes out
 
 *Lab 3.3, step 4*
@@ -1400,7 +1413,7 @@ Figure: Repaired: three periods of equal length.
 - Does a bar or an area start at zero?
 - Is the whole period shown, in equal steps?
 - Is it the right measure: rate, per period, per unit?
-- Is there one y axis?
+- Is there one y axis, and no 3D or decoration?
 - Does the title say what the chart shows, and no more?
 
 - **The test of a repair.** Write what a reader concludes from the chart before and after. If the two sentences agree, the fault was cosmetic. In all six cases here they disagree.
@@ -1449,6 +1462,15 @@ Repair six misleading charts from the board's earlier report and name each fault
 - **Diverging.** Two directions from a midpoint: above and below a baseline. Two hues meeting in a neutral colour.
 
 > **What goes wrong.** A rainbow for a quantity: the eye sees bands where the data has none. Or a light-to-dark ramp for names: the reader sees an order that does not exist.
+
+#### [day3#diverging-scale] Centre a diverging scale on the value that means "as expected"
+
+*A diverging scale at work*
+
+Figure: Heatmap of 24 months, 2024 and 2025 in two rows and January to December in columns, each cell the percentage of arrivals above or below the seasonal baseline, coloured blue below zero, white at zero and orange above, each cell labelled: almost every cell is pale, between minus 5 and plus 4, and three cells are strong orange, October 2024 plus 29, February 2025 plus 18 and October 2025 plus 29
+
+- Excess over the baseline of lab 2.3: orange above, blue below, white at zero.
+- Equal ends, −30 to +30, so equal gaps look equal.
 
 #### [day3#colour-vision] Test the palette for colour-vision deficiency
 
@@ -1548,35 +1570,35 @@ Make one chart readable in Arabic and English and colour-blind safe: test the pa
 - **Six faults.** Baseline, window, measure, axes, running totals, steps. Test a repair by what a reader concludes.
 - **The finish.** A tested palette, a second channel, a title that states the finding, one function for two languages.
 
-#### [day3#next] Check and report
+#### [day3#next] Check and segment
 
 *Day 4*
 
-Could it be chance, how to draw what is not known, why the best of many comparisons looks real, and a report that anyone can run again.
+Could it be chance, how to draw what is not known, why the best of many comparisons looks real, and segments found without labels.
 
 - Tomorrow uses the bootstrap and the permutation test of DS-201. Reread your notes on both.
-- In lab 4.4 you choose your capstone dataset.
+- Tomorrow evening you choose your capstone dataset.
 
-## Day 4: Check and report
+## Day 4: Check and segment
 
-Which patterns survive a chance check, how to draw what is not known, and a report that anyone can run again
+Which patterns survive a chance check, how to draw what is not known, and segments found without labels
 
-#### [day4#title] Check and report
+#### [day4#title] Check and segment
 
 *SDAIA Academy · Exploratory Analysis and Visualisation*
 
-Day 4: Which patterns survive a chance check, how to draw what is not known, and a report that anyone can run again
+Day 4: Which patterns survive a chance check, how to draw what is not known, and segments found without labels
 
 Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · DS-203
 
-#### [day4#agenda] Check and report
+#### [day4#agenda] Check and segment
 
 *Today*
 
 - **Session 1 · Could it be chance**: Applying the resampling of DS-201 to patterns found by exploring: which rule for which pattern, and what to do with the result
 - **Session 2 · Showing uncertainty**: Drawing uncertainty: interval marks, what a bar hides, and captions that say what the interval is
 - **Session 3 · The traps of exploring**: Why the best of many comparisons looks real, how to count the comparisons made, and what turns an exploratory finding into a confirmed one
-- **Session 4 · A report that reruns**: What makes a report rerun: raw data read-only, one path from raw data to the page, fixed seeds, and findings written with their limits
+- **Session 4 · Segments without labels**: Segmentation without labels: k-means after a log and standardising, choosing k with the elbow, the silhouette and stability, and profiling segments by behaviour
 
 #### [day4#review-day-3] Where may this axis start?
 
@@ -1622,9 +1644,8 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 | **Question** | could this gap arise if the label meant nothing? | how far could this estimate move with another sample? |
 | **Procedure** | shuffle the labels, recompute the gap | draw the units again with replacement, recompute |
 | **Result** | a p-value | an interval |
-| **Here** | the weekend gap | the weekly correlation |
 
-> **New today.** Not the procedures: applying them to patterns found by exploring, and deciding what to do with the result.
+> **New today:** applying them to patterns found by exploring.
 
 #### [day4#weekend-gap] Shuffled labels give this gap one time in three
 
@@ -1643,22 +1664,22 @@ Figure: Gaps under shuffled labels; the lines mark the observed gap.
 - **Not supported.** "The day of the week makes no difference to satisfaction."
 - **Supported.** "The survey shows no clear difference between weekend and weekday visitors (gap 0.02 point, p about 0.35)."
 
-- A p-value of 0.35 is the absence of evidence for a difference. It is not evidence of absence.
+- p about 0.35 is absence of evidence, not evidence of absence.
 - To claim "no difference worth acting on", give the interval of the gap and say what size would matter.
 
 #### [day4#resample-the-unit] Resample the unit that was sampled: here, the week
 
 *Lab 4.1, steps 4 and 5*
 
-- **43,840 hotel-days.** Forty hotels share one day's weather and one day's ticket total. Days in a week resemble each other. Resampling them as if independent gives an interval far too narrow.
-- **156 weeks.** One row per week for the whole region. Draw 156 weeks with replacement, recompute the correlation, repeat 5,000 times.
+- **43,840 hotel-days.** Forty hotels share one day's weather and ticket total; resampled as independent, they give an interval far too narrow.
+- **156 weeks.** One row per week. Draw 156 weeks with replacement, recompute the correlation, repeat 5,000 times.
 
 ```python
 k = gen.integers(0, len(x), len(x))        # 156 weeks, drawn with replacement
 r[i] = np.corrcoef(x[k], y[k])[0, 1]
 ```
 
-> **What goes wrong.** Counting rows as evidence. The number that matters is how many independent units there are.
+> **What goes wrong:** counting rows as evidence instead of independent units.
 
 #### [day4#correlation-interval] The correlation is not chance, and still needs a qualifier
 
@@ -1669,21 +1690,19 @@ r[i] = np.corrcoef(x[k], y[k])[0, 1]
 - **0.44** with each calendar month's mean removed
 
 - The interval stays far from zero: weeks with busy sites do have fuller hotels.
-- Part of the 0.70 is the shared season. What remains is smaller and still positive.
+- Part of the 0.70 is the shared season.
 - Decision: **qualify**. The check answers "is it chance", never "is it cause".
 
 #### [day4#what-a-chance-check-settles] A chance check answers one question out of four
 
 *Before deciding*
 
-| Question | Answered by | Session |
-| --- | --- | --- |
-| Could it be chance? | a permutation test or a bootstrap interval | this one |
-| Is it large enough to matter? | the size of the effect, in the units of the decision | this one |
-| Was it found by searching? | counting the comparisons that were made | 4.3 |
-| Is it the mix, the season or the measure? | the checks of Day 2 | 2.2 to 2.4 |
-
-> **The decision carries its reason.** "Drop: p about 0.35 and a gap of 0.02." "Qualify: interval 0.60 to 0.78; season raises both."
+| Question | Answered by |
+| --- | --- |
+| Could it be chance? | a permutation test or a bootstrap interval |
+| Is it large enough to matter? | the size of the effect, in the units of the decision |
+| Was it found by searching? | counting the comparisons that were made (session 3) |
+| Is it the mix, the season or the measure? | the checks of Day 2 |
 
 #### [day4#check-chance] Which procedure, on which unit?
 
@@ -1740,11 +1759,10 @@ Figure: As published: mean satisfaction in 2025.
 | --- | --- | --- | --- |
 | Terrace Farms | 59 | 4.24 | 4.02 to 4.44 |
 | Souq Walk | 442 | 4.22 | 4.13 to 4.30 |
-| Honey Museum | 167 | 4.10 | 3.97 to 4.24 |
 | Cable Car | 510 | 3.93 | 3.84 to 4.00 |
 | Wadi Trail | 132 | 3.91 | 3.76 to 4.05 |
 
-- The fewer the responses, the wider the interval: roughly with one over the square root of n.
+- Fewer responses, wider interval: width grows like one over the square root of n.
 - The site at the top has the widest interval of all.
 
 #### [day4#points-with-intervals] A point, a line for the interval, and n beside the name
@@ -1766,8 +1784,6 @@ Figure: Mean satisfaction in 2025 with 95% bootstrap intervals.
 
 - **Guided against unguided visits, 2025.** Difference in mean satisfaction: **+0.39** point, interval **+0.31 to +0.47**, from 680 guided and 1,520 unguided responses. The whole interval is far above zero: **report**.
 
-> **What goes wrong.** Reading "overlapping" as "the same" and announcing that all sites perform equally.
-
 #### [day4#marks-for-uncertainty] Uncertainty has its own marks
 
 *Which mark for which chart*
@@ -1776,7 +1792,7 @@ Figure: Mean satisfaction in 2025 with 95% bootstrap intervals.
 - **Band around a line.** For an estimate over time: a shaded band from the lower to the upper end at each date.
 - **The data itself.** With small groups, draw every value as a faint point behind the estimate. Twelve points say "twelve" better than any interval.
 
-> **Avoid** a bar with a whisker on top: the bar still says "this much from zero", and readers judge by the bar. And never draw an interval without saying what it is.
+> **Avoid** a bar with a whisker: readers judge by the bar. Label every interval.
 
 #### [day4#caption-for-uncertainty] The caption names the interval, the sample and the limit
 
@@ -1785,9 +1801,6 @@ Figure: Mean satisfaction in 2025 with 95% bootstrap intervals.
 **As published:** Terrace Farms is our best-rated site.
 
 **Rewritten:** Mean satisfaction in 2025 by site with 95% bootstrap intervals. The Souq Walk (4.22, n = 442) rates above the Cable Car (3.93, n = 510); Terrace Farms' 4.24 rests on 59 responses and cannot be ranked first. The intervals show how far each mean could move with another sample of respondents; they do not correct for who chose to answer or for the mix of visitors at each site.
-
-- An interval covers sampling variation only.
-- Who answers a survey, how the question is put and the mix of visitors are outside it.
 
 #### [day4#check-uncertainty] What may the report say?
 
@@ -1833,7 +1846,6 @@ Add intervals to the satisfaction bar chart of the earlier report, find which si
 - **0.03** p-value by permutation, taken alone
 - **167** responses: 68 weekend, 99 weekday
 
-- Fourteen times the gap that was dropped this morning.
 - It passes a chance check. It is large enough to matter.
 - One question is left: **how was it found?**
 
@@ -1860,7 +1872,6 @@ Figure: Twenty-seven points, one per site and year, showing the weekend minus we
 
 - A p-value of 0.05 means: one time in twenty, nothing looks like something.
 - Look twenty-seven times and it is three chances in four.
-- 135 is what the search becomes if it also splits by origin market.
 
 #### [day4#simulate-the-search] Check the method that was used, search included
 
@@ -1883,7 +1894,7 @@ Figure: The most striking of 27 gaps when the labels mean nothing.
 
 - **In the board's past report.** "Visitors who arrive on a Tuesday spend the most": spend tabulated by every day of the week, every origin and every purpose, and the largest cell reported.
 
-> **No bad faith is needed.** An honest analyst who looks until something stands out has run many tests and remembers one.
+> **No bad faith is needed:** looking until something stands out is many tests, remembered as one.
 
 #### [day4#exploratory-or-confirmed] What makes a finding confirmed is the order of events
 
@@ -1905,6 +1916,17 @@ Figure: The most striking of 27 gaps when the labels mean nothing.
 4. **4 · Test once** on data that did not suggest it
 
 > **In the report.** "Exploratory: among 27 comparisons, the most striking gap was 0.30 point at the Honey Museum in 2025; shuffled labels produce one as striking about half the time. The question will be tested once on the 2026 survey."
+
+#### [day4#findings-table] Every finding carries its status, its check and its limit
+
+*In every exploratory report, and in your capstone README*
+
+| Finding | Status | Check | Limit |
+| --- | --- | --- | --- |
+| Weeks with more ticket sales have fuller hotels (0.70) | exploratory | bootstrap of 156 weeks: 0.60 to 0.78 | season raises both |
+| Weekend gap at the Honey Museum (0.30) | exploratory | most striking of 27 | to be tested on the 2026 survey |
+
+> **No row goes without a limit:** a busy reader reads only this table.
 
 #### [day4#check-exploring] What is this finding worth?
 
@@ -1933,116 +1955,129 @@ Count the comparisons behind a headline pattern, simulate the most striking of 2
 - [ ] Rewrite the finding (3 min)
 - [ ] ✱ Stretch: Count again with origin added to site and year
 
-### Session 4: A report that reruns
+### Session 4: Segments without labels
 
-#### [day4#s4] A report that reruns
+#### [day4#s4] Segments without labels
 
 *Session 4*
 
-- Render a report from raw data with one command and prove that two runs agree
-- Find what makes a report change between runs
-- Write findings with their check, their limit and an open question
+- Bring variables to one scale before k-means, and say why the raw columns fail
+- Choose the number of segments from the elbow, the silhouette and stability across starts
+- Profile and name segments by behaviour, and report them as exploratory
 
-#### [day4#what-reruns-means] A report that reruns has one path from the raw data to the page
+#### [day4#who-is-coming] No column says what kind of visitor a holder is
 
-*The promise*
+*Lab 4.4 · 4,000 holders of the visitor pass*
 
-1. **Raw data** read-only, never edited by hand
-2. **One source** text and code together, parameters at the top
-3. **One command** runs everything in a fresh process
-4. **The page** every number computed by that run
+- Six columns per holder: trips, nights, spend, weekend share, booking lead, sites.
+- **Segmentation** looks for groups that behave alike, with no label to learn from.
 
-- No number is typed; no chart is pasted.
-- A correction to the data reaches every figure at the next render.
-- Somebody else can run it and get the same page.
+- **k-means in four steps.** Place k centres. Give each unit to its nearest centre. Move each centre to the mean of its units. Repeat until nothing moves.
 
-#### [day4#two-renders-differ] Render twice and compare: the first test of any report
+#### [day4#distance-is-units] On the raw columns, distance is riyals
 
 *Lab 4.4, steps 1 and 2*
 
-```text
-first render : out/draft_a.html, digest 27942ef6cebc
-second render: out/draft_b.html, digest 319a4f665407
-  correlation_high: 0.783 then 0.78
-  correlation_low:  0.602 then 0.6
-```
+| Column | Standard deviation | Share of the variance |
+| --- | --- | --- |
+| Spend per trip, SAR | 3,773 | 99.99% |
+| Booking lead, days | 30 | 0.01% |
+| Weekend share | 0.26 | 0.00% |
 
-- Nothing was changed between the two runs. The bootstrap drew different resamples.
-- A fixed seed, passed as a parameter, makes two runs agree.
-- A third decimal is enough for two people to hold two versions of "the" report.
+- Raw k-means cuts the long holidays in two by spend alone.
 
-#### [day4#stale-cache] A cached number is a number with no code behind it
+#### [day4#scale-first] Log the money, then put every column on one scale
 
 *Lab 4.4, step 3*
 
-| In the report | From the cache | From the raw data |
-| --- | --- | --- |
-| Stays | 40,600 | 40,000 |
-| Stays from the Gulf | 5,553 | 6,063 |
-| Mean length of stay, nights | 11.27 | 3.30 |
+```python
+# file: python
+X["spend_per_trip_sar"] = np.log10(X["spend_per_trip_sar"])
+Z = StandardScaler().fit_transform(X)   # (x - mean) / sd
+labels = KMeans(n_clusters=4, n_init=10).fit(Z).labels_
+```
 
-- The summary was saved once, before lab 1.2 found the duplicate rows, the 999 nights and the three spellings of "Gulf".
-- It was right on the day it was saved. Later decisions about the data never reached it.
+- One standard deviation now weighs the same on every column.
+- Four segments of 1,598, 1,201, 720 and 481 holders.
 
-#### [day4#findings-table] Every finding carries its status, its check and its limit
+#### [day4#choose-k] The elbow, the silhouette and the use agree on four
 
 *Lab 4.4, step 4*
 
-| Finding | Status | Check | Limit |
-| --- | --- | --- | --- |
-| Weeks with more ticket sales are weeks with fuller hotels (0.70) | exploratory | bootstrap of 156 weeks: 0.60 to 0.78 | season raises both; no causal claim |
-| Guided visits were rated 0.4 point higher in 2025 | confirmed | question written before the 2024 survey was opened | visitors choose a guided visit |
-| Weekend gap at the Honey Museum (0.30) | exploratory | most striking of 27; as striking in half of shuffles | to be tested on the 2026 survey |
+Figure: Two line charts against k from 2 to 8. The within-segment sum of squares falls steeply to k equals 4 and slowly after it. The mean silhouette is 0.56 at 2, 0.48 at 3, highest at 0.57 at 4, then falls to about 0.40 by 7 and 8
 
-> **The table is the report's spine.** A reader with two minutes reads it and nothing else, so no finding may sit in it without a limit.
+- The sum of squares always falls: by 2,791 from 3 to 4, then by 707.
+- Silhouette 0.57 at k = 4, the highest from 2 to 8.
+- Four groups the board can act on.
 
-#### [day4#writing-for-the-director] An exploratory report says what was seen, how sure, and what is still open
+#### [day4#stable-segments] Segments that are really there come back from another start
 
-*The reader is not an analyst*
+*Lab 4.4, step 4*
 
-- **Findings first**, each one sentence with its number, in the reader's words.
-- **One chart per finding**, titled with the finding, drawn with its uncertainty.
-- **Open questions**: what the data suggested and has not tested.
-- **Limits**: what the data cannot show, and who is missing from it.
+```text
+# file: segment sizes, one random start per seed
+k = 4   seeds 0, 1, 3, 4:  481  720  1,201  1,598
+        seed 2:            719  760    840  1,681
+k = 6   seed 0:            412  481  544  644  720  1,199
+        seed 1:            200  481  520  686  914  1,199
+```
 
-- **Words to keep out.** "Proves", "causes", "significant" with no number, "the data says". An exploratory report writes "we saw", "in this data", "to be tested".
+- Keep the best of many starts, then rerun with other seeds.
+
+#### [day4#profile-segments] A segment is named by what its members share
+
+*Lab 4.4, step 5*
+
+Figure: Heatmap of four segments by six columns, each cell the median of the standardised column on a diverging blue to orange scale: frequent day trips high on trips and low on nights, spend and lead; long holidays high on nights, spend, lead and sites; weekday business trips low on weekend share; weekend breaks high on weekend share
+
+- Size first: 40%, 30%, 18%, 12%.
+- Then medians in the original units: 12 trips and no nights; one trip of 9 nights booked 62 days ahead.
+
+#### [day4#kmeans-always-answers] k-means returns k groups even where there are none
+
+*Lab 4.4, stretch*
+
+- **The stay register.** Silhouette 0.26 to 0.28 for every k from 2 to 6: no k stands out, and each k still gives k tidy segments.
+
+- A segment is an exploratory finding: one year, one table.
+- Check it on new data before services are planned around it.
+
+#### [day4#check-segments] What comes first?
+
+*Checkpoint*
+
+**Question:** An analyst runs k-means on 12,000 members using age in years, yearly spend in riyals and visits per year. The segments differ mainly in spend. What should the analyst do first?
+
+- A. Raise k until age and visits start to differ between the segments
+- B. Log the spend, standardise all three columns, then segment again
+- C. Keep the k with the highest silhouette, as the method intends
+- D. Drop the spend column, since it dominates every segment
+
+#### [day4#lab-4-4] Segments of the pass holders
+
+Lab 4.4 · 25 min
+
+Run k-means on 4,000 visitor-pass holders, see spend in riyals decide the raw segments, log and standardise the columns, choose k and profile four segments for the director.
+
+[D4_4_visitor_segments.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_4_visitor_segments.ipynb)
+
+- [ ] Profile the six columns and their scales (4 min)
+- [ ] k-means on the columns as they are (4 min)
+- [ ] Log the money, standardise, segment again (5 min)
+- [ ] Choose k: elbow, silhouette and stability (6 min)
+- [ ] Profile and name the segments for the director (6 min)
+- [ ] ✱ Stretch: Run the same steps on the stay register, where no segments were planted, and read the silhouette
 
 #### [day4#capstone-briefing] An exploratory report on a dataset you have not seen
 
 *Capstone day*
 
-- **Ruwaq Museums Network.** One row per visit: museum, visitor type, minutes inside, exit rating. For the head of programmes.
-- **Awan Parks Department.** One row per maintenance request: park, category, days to close, resident rating. For the head of operations.
-- **Miqdam Driving Schools.** One row per driving test: branch, attempt, waiting days, result. For the director of training.
+- **A museums network.** One row per visit. For the head of programmes.
+- **A municipal parks department.** One row per maintenance request. For the head of operations.
+- **A group of driving schools.** One row per driving test. For the director of training.
 
-- Submit a public repository: a notebook that reruns with a fixed seed, the rendered report, a README with the findings table.
-- Defend it live in **8 minutes**, and redraw one chart with a different encoding when asked.
-
-#### [day4#check-report] Will this report rerun?
-
-*Checkpoint*
-
-**Question:** A colleague sends a notebook and a PDF report. In the notebook, one cell loads `cleaned_final_v3.csv` from their desktop, and the bootstrap has no seed. Which request comes first?
-
-- A. Set a seed, so that the intervals stop changing
-- B. Send the cleaned file along with the notebook
-- C. List the library versions that were used
-- D. Start from the raw data, with the cleaning steps as code
-
-#### [day4#lab-4-4] A report that reruns
-
-Lab 4.4 · 25 min
-
-Render a notebook to a report from raw data, find why two runs disagree and why the cached numbers are stale, then choose the capstone dataset.
-
-[D4_4_report_reruns.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_4_report_reruns.ipynb)
-
-- [ ] Render the draft twice and compare (5 min)
-- [ ] Fix the seed (4 min)
-- [ ] Read raw data, not the cache (5 min)
-- [ ] Check the findings table: status, check and limit (4 min)
-- [ ] Choose the capstone dataset and write two questions (7 min)
-- [ ] ✱ Stretch: Write the one line of a change log that says which numbers differ between two renders
+- A public repository: a notebook that reruns from the raw data with a fixed seed, the rendered report, a README with the findings table.
+- An 8-minute defence; one chart redrawn on request.
 
 #### [day4#wrap-up] Four habits to take home
 
@@ -2057,7 +2092,7 @@ Render a notebook to a report from raw data, find why two runs disagree and why 
 
 *Capstone*
 
-Tonight: read the data dictionary of your dataset and turn your two questions into a one-page plan.
+Tonight: choose your dataset, read its dictionary and write a one-page plan with two questions.
 
 - Do not open the data before the plan is written.
 - Bring the repository with a first render that reruns, however short.

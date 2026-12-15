@@ -1,7 +1,7 @@
 ---
 course: "Exploratory Analysis and Visualisation"
 code: "DS-203"
-version: "2027.2.0"
+version: "2027.3.0"
 language: "en"
 view: "trainee"
 source: "https://sdaiaacademy.github.io/ds-203/index.html"
@@ -13,9 +13,9 @@ source: "https://sdaiaacademy.github.io/ds-203/index.html"
 
 Data Science Track · 4 teaching days + capstone day · 26 hours · Level 200
 
-Answer a director's questions from her own data: written questions first, charts that do not mislead, patterns checked against chance, and a report that reruns from raw data
+Answer a director's questions from her own data: written questions first, charts that do not mislead, patterns checked against chance, and segments found without labels
 
-Participants answer a fictional regional tourism board's questions by exploring its data, starting every analysis from written questions. They profile tables, examine distributions, relationships and change over time, build charts with a grammar of graphics and scales that do not mislead, and test by resampling whether a pattern could be chance. They repair misleading charts and write findings that state what is and is not shown, in a notebook that reruns from raw data.
+Participants answer a fictional regional tourism board's questions by exploring its data, starting every analysis from written questions. They profile tables, examine distributions, relationships and change over time, build charts with a grammar of graphics and scales that do not mislead, test by resampling whether a pattern could be chance, and find segments without labels with k-means on scaled data. They repair misleading charts and write findings that state what is and is not shown, in a notebook that reruns from raw data.
 
 **Who it is for:** Practitioners. Graduates and early-career analysts who have completed the FN courses or passed the placement test, and analysts moving into data science.
 
@@ -23,7 +23,7 @@ Participants answer a fictional regional tourism board's questions by exploring 
 
 ## The case study
 
-**Tilal Regional Tourism Board.** Tilal Regional Tourism Board (مجلس تِلال الإقليمي للسياحة) is a fictional board of a highland region with nine visitor sites. Its director's brief is answered from three years of seeded synthetic data, 2023 to 2025: monthly arrivals by five origin markets, 150,000 ticket sales, 40,000 visitor stays, the daily occupancy of 40 hotels, 6,000 survey responses in Arabic and English and 2,418 complaints. The data holds what the sessions teach: entry errors in the stay register, a summer season, two festivals, a busiest site that is not the worst, satisfaction that falls overall while it rises in every origin market, and patterns that are only chance. Participants work as the board's junior analyst; stays and hotels appear under pseudonymised keys and small groups are not published.
+**A regional tourism board.** The case organisation (مجلس إقليمي للسياحة) is a fictional tourism board of a highland region with nine visitor sites. Its director's brief is answered from three years of seeded synthetic data, 2023 to 2025: monthly arrivals by five origin markets, 150,000 ticket sales, 40,000 visitor stays, the daily occupancy of 40 hotels, 6,000 survey responses in Arabic and English and 2,418 complaints. The data holds what the sessions teach: entry errors in the stay register, a summer season, two festivals, a busiest site that is not the worst, satisfaction that falls overall while it rises in every origin market, and patterns that are only chance. Participants work as the board's junior analyst; stays and hotels appear under pseudonymised keys and small groups are not published.
 
 ## The course
 
@@ -103,7 +103,7 @@ Slides: https://sdaiaacademy.github.io/ds-203/slides/day3.md
   - Produce one chart in Arabic and in English from the same code
   - [Lab 3.4: One chart, two languages, safe colours (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_4_bilingual_chart.ipynb)
 
-### Day 4: Check and report
+### Day 4: Check and segment
 
 Slides: https://sdaiaacademy.github.io/ds-203/slides/day4.md
 
@@ -122,11 +122,11 @@ Slides: https://sdaiaacademy.github.io/ds-203/slides/day4.md
   - Simulate the most striking gap that chance alone produces among that many comparisons
   - Mark a finding exploratory or confirmed and name the check it needs
   - [Lab 4.3: Count the comparisons (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_3_count_comparisons.ipynb)
-- **Session 4: A report that reruns**
-  - Render a report from raw data with one command and prove that two runs agree
-  - Find what makes a report change between runs
-  - Write findings with their check, their limit and an open question
-  - [Lab 4.4: A report that reruns (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_4_report_reruns.ipynb)
+- **Session 4: Segments without labels**
+  - Bring variables to one scale before k-means, and say why the raw columns fail
+  - Choose the number of segments from the elbow, the silhouette and stability across starts
+  - Profile and name segments by behaviour, and report them as exploratory
+  - [Lab 4.4: Segments of the pass holders (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_4_visitor_segments.ipynb)
 
 ### Capstone: Capstone: the exploratory report and its defence
 
@@ -154,6 +154,7 @@ An exploratory report on an unseen synthetic or approved public dataset, in a pu
 - **LO4** Use a grammar of graphics to map variables to position, colour and facets with honest scales, baselines and labels, given six misleading charts from earlier reports (Applied) Evidence: six repaired charts, each with the fault and the fix named
 - **LO5** Test whether an apparent difference or correlation could arise by chance, using permutation or bootstrap resampling, given three patterns the board wants to announce (Applied) Evidence: each pattern's resampling result and a decision to report, qualify or drop it
 - **LO6** Deliver a reproducible exploratory report that states findings, uncertainty, open questions and limits for a non-specialist reader, given an unseen dataset and a named audience (Performance) Evidence: a rendered report and notebook that rerun from raw data, defended live
+- **LO7** Segment units without labels with k-means after bringing the variables to one scale, choose the number of segments from the elbow, the silhouette and stability, and profile each segment, given a table of 4,000 visitor-pass holders (Applied) Evidence: segments with their sizes, the table used to choose k and a profile of each segment, read in two sentences
 
 ## Tools
 
@@ -161,6 +162,7 @@ An exploratory report on an unseen synthetic or approved public dataset, in a pu
 - **Dataframes and analytical SQL engine:** DuckDB, Polars, pandas
 - **Plotting with a grammar of graphics:** Vega-Altair, plotnine, ggplot2
 - **Resampling:** NumPy and SciPy, R with the infer package
+- **Clustering:** scikit-learn, R with the stats package (kmeans)
 
 ## Prerequisites
 
@@ -192,6 +194,9 @@ An exploratory report on an unseen synthetic or approved public dataset, in a pu
 - [DuckDB: the SUMMARIZE statement](https://duckdb.org/docs/stable/guides/meta/summarize)
 - [SciPy: scipy.stats.bootstrap](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.bootstrap.html)
 - [SciPy: scipy.stats.permutation_test](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.permutation_test.html)
+- [scikit-learn user guide: clustering, k-means](https://scikit-learn.org/stable/modules/clustering.html#k-means)
+- [scikit-learn: StandardScaler](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html)
+- [scikit-learn: silhouette_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.silhouette_score.html)
 - [nbconvert: executing notebooks](https://nbconvert.readthedocs.io/en/latest/execute_api.html)
 - [plotnine, a grammar of graphics for Python (an interchangeable example)](https://plotnine.org/)
 - [Quarto: computations in Python (an interchangeable example for reports)](https://quarto.org/docs/computations/python.html)
@@ -206,6 +211,10 @@ An exploratory report on an unseen synthetic or approved public dataset, in a pu
 - [Okabe and Ito: Color Universal Design, how to make figures that are friendly to colour-blind people](https://jfly.uni-koeln.de/color/)
 - [Machado, Oliveira and Fernandes (2009): A physiologically-based model for simulation of color vision deficiency](https://www.inf.ufrgs.br/~oliveira/pubs_files/CVD_Simulation/CVD_Simulation.html)
 - [W3C Internationalization: structural markup and right-to-left text](https://www.w3.org/International/questions/qa-html-dir)
+- [Anscombe (1973): Graphs in statistical analysis, The American Statistician 27(1)](https://doi.org/10.1080/00031305.1973.10478966)
+- [Wilke: Fundamentals of Data Visualization, chapter "Don't go 3D"](https://clauswilke.com/dataviz/no-3d.html)
+- [NIST/SEMATECH e-Handbook of Statistical Methods: outliers and the fences of a box plot](https://www.itl.nist.gov/div898/handbook/prc/section1/prc16.htm)
+- [Rousseeuw (1987): Silhouettes, a graphical aid to the interpretation and validation of cluster analysis, Journal of Computational and Applied Mathematics 20](https://doi.org/10.1016/0377-0427(87)90125-7)
 
 ### Exploring and checking
 
@@ -217,4 +226,4 @@ An exploratory report on an unseen synthetic or approved public dataset, in a pu
 
 SDAIA Academy · Data Science Track · Exploratory Analysis and Visualisation
 
-Course version 2027.2.0 · engine 1.0.3 · built 2026-12-14 · commit f18e2a7
+Course version 2027.3.0 · engine 1.0.3 · built 2026-12-15 · commit 9c1158d

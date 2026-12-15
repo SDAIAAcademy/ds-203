@@ -11,7 +11,7 @@
     "y": {
      "field": "origin",
      "sort": [
-      "Tilal region",
+      "This region",
       "Other regions",
       "Gulf",
       "Asia",
@@ -57,10 +57,10 @@
   "__chart__": {
    "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
    "data": {
-    "name": "data-34d8f906c34bcd7f0fbacf92aae66bab"
+    "name": "data-a694f8112c13a3e3224378385fb34f2d"
    },
    "datasets": {
-    "data-34d8f906c34bcd7f0fbacf92aae66bab": [
+    "data-a694f8112c13a3e3224378385fb34f2d": [
      {
       "nights": 1,
       "origin": "Asia",
@@ -443,37 +443,37 @@
      },
      {
       "nights": 0,
-      "origin": "Tilal region",
+      "origin": "This region",
       "share": 0.8010352342898656
      },
      {
       "nights": 1,
-      "origin": "Tilal region",
+      "origin": "This region",
       "share": 0.11024337086814384
      },
      {
       "nights": 2,
-      "origin": "Tilal region",
+      "origin": "This region",
       "share": 0.0625681075190701
      },
      {
       "nights": 3,
-      "origin": "Tilal region",
+      "origin": "This region",
       "share": 0.021521976026153286
      },
      {
       "nights": 4,
-      "origin": "Tilal region",
+      "origin": "This region",
       "share": 0.00408645114420632
      },
      {
       "nights": 5,
-      "origin": "Tilal region",
+      "origin": "This region",
       "share": 0.0004540501271340356
      },
      {
       "nights": 6,
-      "origin": "Tilal region",
+      "origin": "This region",
       "share": 9.081002542680712e-05
      }
     ]
@@ -486,7 +486,7 @@
       "labelAngle": 0
      },
      "sort": [
-      "Tilal region",
+      "This region",
       "Other regions",
       "Gulf",
       "Asia",
@@ -530,7 +530,7 @@
  "humps": [
   "Other regions"
  ],
- "reading": "Visitors do not all pop in and leave: 80% of parties from the Tilal region are day visits, while parties from Europe stay a median of 7 nights and parties from other regions come either for a weekend of 1 to 3 nights (63%) or for about a week. The chart shows how long parties stay, not how many people or how much money each kind of trip brings, and 320 stays with no recorded length are left out.",
+ "reading": "Visitors do not all pop in and leave: 80% of parties from this region are day visits, while parties from Europe stay a median of 7 nights and parties from other regions come either for a weekend of 1 to 3 nights (63%) or for about a week. The chart shows how long parties stay, not how many people or how much money each kind of trip brings, and 320 stays with no recorded length are left out.",
  "shares": {
   "__frame__": {
    "columns": [
@@ -920,37 +920,37 @@
      5.75805e-05
     ],
     [
-     "Tilal region",
+     "This region",
      0,
      0.8010352343
     ],
     [
-     "Tilal region",
+     "This region",
      1,
      0.1102433709
     ],
     [
-     "Tilal region",
+     "This region",
      2,
      0.0625681075
     ],
     [
-     "Tilal region",
+     "This region",
      3,
      0.021521976
     ],
     [
-     "Tilal region",
+     "This region",
      4,
      0.0040864511
     ],
     [
-     "Tilal region",
+     "This region",
      5,
      0.0004540501
     ],
     [
-     "Tilal region",
+     "This region",
      6,
      9.081e-05
     ]

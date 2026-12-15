@@ -6,7 +6,7 @@
     "code": "DS-203",
     "title": "Exploratory Analysis and Visualisation",
     "lang": "en",
-    "version": "2027.2.0"
+    "version": "2027.3.0"
   },
   "questions": [
     {
@@ -17,12 +17,12 @@
         "Were the festivals successful for the region?",
         "How many arrivals were recorded in the festival months?",
         "By how much did arrivals in each festival month exceed the baseline for that month of the year?",
-        "Did the festivals cause visitors to choose Tilal over other regions?"
+        "Did the festivals cause visitors to choose this region over other regions?"
       ],
       "correct": [
         2
       ],
-      "explanation": "It names the unit (a month), the variable (arrivals) and the comparison (the festival month against what season and trend lead us to expect).",
+      "explanation": "It names a unit (a month), a variable (arrivals) and a comparison (an expected baseline).",
       "misconceptions": [
         "Keeps a word nobody can measure: 'successful' has no unit and no comparison",
         "Names a variable and no comparison: a count of arrivals in October says nothing about what October would have been",
@@ -52,7 +52,7 @@
       "correct": [
         0
       ],
-      "explanation": "The length of those stays is unknown. Missing says so; any other value claims knowledge nobody has. The rows keep their other columns.",
+      "explanation": "Missing says the length is unknown; any other value claims knowledge nobody has.",
       "misconceptions": [
         "",
         "Hides 320 unknown values inside the most common answer and shrinks the spread",
@@ -82,7 +82,7 @@
       "correct": [
         3
       ],
-      "explanation": "\"One kind or several\" is a question about humps. Only a histogram with bins fine enough to separate them can show two.",
+      "explanation": "\"One kind or several\" asks about humps; only bins fine enough to separate them show two.",
       "misconceptions": [
         "Draws five numbers: two humps and one hump with the same quartiles give the same box",
         "One number for a variable whose shape is the question",
@@ -231,7 +231,7 @@
       "correct": [
         2
       ],
-      "explanation": "The baseline is the same month a year earlier, grown by the usual 3%: 11,330. The excess is 170 loans, small enough to be within the baseline's own wobble.",
+      "explanation": "Baseline: March 2024 grown by 3%, 11,330; the excess is 170 loans.",
       "misconceptions": [
         "Compares March with February, which mixes the campaign with the usual seasonal rise in March",
         "Uses the same month but forgets that loans were already growing 3% a year",
@@ -440,7 +440,7 @@
       "correct": [
         2
       ],
-      "explanation": "A point or a line is read by its position, so its axis may start where the data starts if the chart says so. Bars and areas are read from their base.",
+      "explanation": "A line is read by position, so its axis may start near the data if the chart says so; bars and areas are read from their base.",
       "misconceptions": [
         "A bar is read by its length, so an axis from 40 makes 46 look six times 41",
         "Honest and unreadable: the changes of interest are flattened into a level band",
@@ -529,7 +529,7 @@
       "correct": [
         0
       ],
-      "explanation": "With 40 comparisons, at least one p-value below 0.05 has an 87% chance when nothing is there. The data that suggested the pattern cannot confirm it.",
+      "explanation": "With 40 comparisons of nothing, at least one p below 0.05 has an 87% chance.",
       "misconceptions": [
         "",
         "A p-value below 0.05 for one comparison out of forty is what chance alone usually delivers",
@@ -547,31 +547,31 @@
       "timer": 30
     },
     {
-      "id": "check-report-q1",
+      "id": "check-segments-q1",
       "type": "single",
-      "prompt": "A colleague sends a notebook and a PDF report. In the notebook, one cell loads cleaned_final_v3.csv from their desktop, and the bootstrap has no seed. Which request comes first?",
+      "prompt": "An analyst runs k-means on 12,000 members using age in years, yearly spend in riyals and visits per year. The segments differ mainly in spend. What should the analyst do first?",
       "options": [
-        "Set a seed, so that the intervals stop changing",
-        "Send the cleaned file along with the notebook",
-        "List the library versions that were used",
-        "Start from the raw data, with the cleaning steps as code"
+        "Raise k until age and visits start to differ between the segments",
+        "Log the spend, standardise all three columns, then segment again",
+        "Keep the k with the highest silhouette, as the method intends",
+        "Drop the spend column, since it dominates every segment"
       ],
       "correct": [
-        3
+        1
       ],
-      "explanation": "One path from raw data to page comes first: a hand-made intermediate file is a cache with no code behind it. Then the seed, then the versions.",
+      "explanation": "Distance adds the columns in their own units, so the widest column decides. Put the columns on one scale, then choose k.",
       "misconceptions": [
-        "A seed makes the draws repeatable, but the numbers would still rest on a file nobody else can rebuild",
-        "A copy of the cleaned file lets the notebook run and still hides every decision made in cleaning it",
-        "Pinned versions help once the path from the raw data exists; they cannot replace it",
-        ""
+        "More segments add more cuts along spend, because spend still sets the distance",
+        "",
+        "A high silhouette on these columns still measures spend alone",
+        "The cause is the units; any other wide column would dominate the same way"
       ],
       "lo": [
-        "LO6"
+        "LO7"
       ],
       "day": 4,
       "session": 4,
-      "slide": "check-report",
+      "slide": "check-segments",
       "pool": "checkpoint",
       "weight": 1,
       "timer": 30
@@ -1697,7 +1697,7 @@
       "type": "single",
       "prompt": "A line chart with five coloured lines will be printed in a black-and-white bulletin. Which change keeps every line identifiable?",
       "options": [
-        "Use five darker colours with higher contrast",
+        "Use five darker colours with higher contrast between them",
         "Move the legend from the right to the bottom",
         "Label each line at its end and vary the dash pattern",
         "Make all five lines the same thickness"
@@ -1793,7 +1793,7 @@
         "This data shows no clear effect of the training",
         "The training has a 40% chance of working",
         "The training has a 60% chance of working",
-        "The training has no effect on sales"
+        "The training has no effect on sales, since p is above 0.05"
       ],
       "correct": [
         0
@@ -1884,7 +1884,7 @@
       "prompt": "Two teams have mean resolution times with 95% intervals of 30 to 38 hours and 35 to 45 hours. An analyst must say whether the teams differ. What is the right next step?",
       "options": [
         "Compute an interval for the difference between the two means",
-        "State that they are equal, since the intervals overlap",
+        "State that they are equal, since the two intervals overlap by 3 hours",
         "State that they differ, since the means are different",
         "Widen both intervals to 99% and compare them again"
       ],
@@ -1916,7 +1916,7 @@
       "options": [
         "The intervals show that the survey is free of any bias",
         "The intervals cover sampling variation, not who chose to answer",
-        "The intervals prove which channel customers really prefer",
+        "The intervals prove which service channel customers really prefer",
         "The intervals contain 95% of all the customers' ratings"
       ],
       "correct": [
@@ -2007,7 +2007,7 @@
       "type": "single",
       "prompt": "While exploring, an analyst notices that customers who call on Mondays cancel more often. The pattern was one of many she looked at. What should her report say?",
       "options": [
-        "\"Monday callers cancel more often (p = 0.03)\", as a finding",
+        "\"Monday callers cancel more often (p = 0.03)\", reported as a confirmed finding",
         "\"Exploratory: one of many cuts; to be tested on next quarter's calls\"",
         "Nothing: exploratory patterns do not belong in a report",
         "\"Monday calls cause cancellations; move staff to Mondays\""
@@ -2065,73 +2065,11 @@
       "timer": 60
     },
     {
-      "id": "q-report-01",
-      "type": "single",
-      "prompt": "A report is rendered twice from the same data and code, and one interval reads 0.41 to 0.58 in the first run and 0.40 to 0.59 in the second. What is the most likely cause and its fix?",
-      "options": [
-        "Resampling without a fixed seed; set the seed as a parameter",
-        "Rounding differs between runs; print more decimals",
-        "The data changed between runs; lock the file",
-        "The two runs used different computers; use one computer"
-      ],
-      "correct": [
-        0
-      ],
-      "explanation": "A bootstrap draws random resamples. Without a fixed seed, each run draws others, and the ends of the interval move.",
-      "misconceptions": [
-        "",
-        "Rounding is deterministic and gives the same digits each time",
-        "The question states that the data was the same",
-        "The same seed and versions give the same result on any computer"
-      ],
-      "lo": [
-        "LO6"
-      ],
-      "day": 4,
-      "session": 4,
-      "slide": "two-renders-differ",
-      "level": "apply",
-      "pool": "practice",
-      "weight": 1,
-      "timer": 60
-    },
-    {
-      "id": "q-report-02",
-      "type": "single",
-      "prompt": "A quarterly report reads its headline numbers from a file \"summary.csv\" that an analyst saved a year ago. Since then, duplicate rows were removed from the raw data. What is the risk?",
-      "options": [
-        "The report will run more slowly than it needs to",
-        "The headline numbers no longer follow from the raw data",
-        "The summary file may be too large to send by e-mail",
-        "The report will show more decimals than the raw data has"
-      ],
-      "correct": [
-        1
-      ],
-      "explanation": "A saved summary keeps the numbers of the day it was saved. Later corrections to the data never reach it.",
-      "misconceptions": [
-        "Speed is the reason caches exist, not their risk",
-        "",
-        "File size is not the issue",
-        "Nothing about decimals follows from caching"
-      ],
-      "lo": [
-        "LO6"
-      ],
-      "day": 4,
-      "session": 4,
-      "slide": "stale-cache",
-      "level": "analyze",
-      "pool": "practice",
-      "weight": 1,
-      "timer": 60
-    },
-    {
       "id": "q-report-03",
       "type": "single",
       "prompt": "A findings table has the columns finding, status, check and limit. Which row is complete and honest?",
       "options": [
-        "\"Discounts cause loyalty\" · confirmed · correlation 0.6 · none needed",
+        "\"Discounts cause loyalty\" · confirmed · correlation of 0.6 across stores · none needed",
         "\"Weekend orders are larger\" · exploratory · best of 14 cuts · test next quarter",
         "\"Sales rose in the north\" · confirmed · looked at the chart · none",
         "\"Returns fell\" · exploratory · no check was run · the data may be wrong"
@@ -2150,7 +2088,7 @@
         "LO6"
       ],
       "day": 4,
-      "session": 4,
+      "session": 3,
       "slide": "findings-table",
       "level": "apply",
       "pool": "practice",
@@ -2158,66 +2096,626 @@
       "timer": 75
     },
     {
-      "id": "q-report-04",
+      "id": "q-plan-04",
       "type": "single",
-      "prompt": "An exploratory report for a director who is not an analyst is being edited. Which sentence should stay as it is?",
+      "prompt": "A transport authority's director writes \"Are the new express buses a success?\" before a budget meeting next month. The trip table has one row per bus trip, with route, date, service type (express or regular), passengers boarded and minutes late. Express buses started on three of the city's routes in March 2025, and regular buses still run on the same routes. Which question is ready for the analysis plan?",
       "options": [
-        "\"The data proves that evening visitors are more satisfied than others.\"",
-        "\"In this data, evening visitors rated 0.3 point higher (0.1 to 0.5).\"",
-        "\"Satisfaction is driven by the time of day at which people visit.\"",
-        "\"The difference between evening and daytime visitors is significant.\""
+        "How many passengers per trip did express and regular buses carry on the three routes, by month?",
+        "Did the express buses make passengers on the three routes more satisfied with the city's transport?",
+        "Were the express buses successful on the three routes where they were introduced in March?",
+        "How many passengers boarded all of the city's buses in 2025, compared with the year before?"
       ],
       "correct": [
-        1
+        0
       ],
-      "explanation": "It says what was seen, in which data and how sure, in words the reader understands, and claims no proof and no cause.",
+      "explanation": "It names the unit (a trip), the variables (service type, passengers boarded), the comparison (express against regular, by month) and the routes. The others ask about satisfaction the table lacks, keep a judgement word, or drop the comparison.",
       "misconceptions": [
-        "Exploration does not prove",
         "",
-        "\"Driven by\" claims a cause that nothing in the data supports",
-        "\"Significant\" with no number means \"important\" to this reader"
+        "Asks for a measure the table does not hold",
+        "Keeps \"successful\", which has no unit and no comparison",
+        "Counts all buses, so the express service cannot be seen"
       ],
       "lo": [
-        "LO6"
+        "LO2"
       ],
-      "day": 4,
-      "session": 4,
-      "slide": "writing-for-the-director",
-      "level": "evaluate",
+      "day": 1,
+      "session": 1,
+      "slide": "anatomy-of-a-question",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90
+    },
+    {
+      "id": "q-profile-04",
+      "type": "single",
+      "prompt": "A water utility profiles its meter-reading export before an analysis of household use:\nRows: 52,400; distinct reading keys: 51,900;\nEvery repeated key repeats its row in every column;\nDaily use in litres: minimum 0, maximum 99,999;\n310 rows show 99,999, a value that the data dictionary does not mention.\nWhat goes into the issue log?",
+      "options": [
+        "Drop the 500 exact copies; set the 310 values of 99,999 to missing, and ask the owner",
+        "Drop the 500 copies; replace the 310 values of 99,999 with the median daily use",
+        "Keep every row, since a large site can use 99,999 litres of water in one day",
+        "Delete all 810 rows that have a problem, so that the table is clean before any analysis starts"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "52,400 - 51,900 = 500 rows are exact copies, safe to drop. 99,999 is an undocumented code, so those 310 values are unknown: set them to missing and ask the owner of the export what the code means.",
+      "misconceptions": [
+        "",
+        "Fills unknown values with a typical one and hides them",
+        "Treats a code as a measurement",
+        "Throws away the sound columns of 310 rows along with the copies"
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": 1,
+      "session": 2,
+      "slide": "issue-log",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90
+    },
+    {
+      "id": "q-dist-03",
+      "type": "multi",
+      "prompt": "A box plot of trip length for one company's business travellers shows a median of 4 nights and a box from 2 to 7 nights. Which TWO checks come before the box goes into a report? (Choose TWO.)",
+      "options": [
+        "Draw a histogram with one bin per night, to see whether the trips form two humps",
+        "Compare the mean with the median, to see whether the box hides a valley inside it",
+        "Count how many trips the box rests on, before reading anything into its shape",
+        "Overlay a density curve with the default bandwidth, which will show every hump the data holds"
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "A box draws five numbers, so one hump and two humps with the same quartiles look alike; a histogram with fine bins shows the humps. A shape read from a handful of trips is noise, so the count comes first.",
+      "misconceptions": [
+        "",
+        "Mean and median can agree with or without a valley between two humps",
+        "",
+        "A density curve smooths with a bandwidth and can blur humps or invent them"
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": 1,
+      "session": 3,
+      "slide": "what-the-box-hides",
+      "level": "understand",
       "pool": "practice",
       "weight": 1,
       "timer": 60
     },
     {
-      "id": "q-report-05",
+      "id": "q-summary-04",
       "type": "single",
-      "prompt": "What does it mean for a report to \"rerun\"?",
+      "prompt": "A housing fund reports the monthly rent of 4,800 rented homes in one city, where the mean rent is SAR 3,950 and the median is SAR 2,600. Some large homes and villas rent for more than SAR 20,000 a month, while most of the homes are flats. The fund's newsletter, read by families who are looking for a home, wants one figure for what a typical family pays in rent. Which figure, with which reason, is best?",
       "options": [
-        "One command rebuilds every number from the raw data",
-        "It can be opened again without any software",
-        "Its charts can be edited by hand after export",
-        "It was reviewed twice before being sent out"
+        "SAR 3,950, because the mean uses every home in the city, the villas included, and wastes no data",
+        "SAR 3,275, halfway between the two, because neither figure alone describes this city",
+        "No single figure, because rents with a long tail cannot be summarised by one number",
+        "SAR 2,600, because half the homes rent for less; the high-rent tail pulls the mean 52% above it"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "The mean is 3,950 / 2,600 = 1.52 times the median: the long tail of high rents pulls it up. Half of the homes rent for less than SAR 2,600, so the median describes a typical family.",
+      "misconceptions": [
+        "Thinks that using every value makes the mean typical under a long tail",
+        "Averages two summaries, which describes nobody",
+        "A long tail calls for the median and the quartiles, not for no summary",
+        ""
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": 1,
+      "session": 4,
+      "slide": "mean-follows-tail",
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90
+    },
+    {
+      "id": "q-summary-05",
+      "type": "single",
+      "prompt": "A ministry's call centre profiles call length for 12,000 calls before a staffing review. Long calls may be recording faults, such as lines left open, or real calls about complex cases:\nFirst quartile: 3 minutes;\nMedian: 5 minutes;\nThird quartile: 9 minutes;\nLongest call: 94 minutes.\nThe team flags long calls with the 1.5 × IQR rule (IQR: the interquartile range). Which statement about the flagged calls is correct?",
+      "options": [
+        "Calls over 13.5 minutes are flagged; they are real calls, so no further check is needed",
+        "Calls over 14 minutes are flagged; delete them, because the rule shows that they are errors",
+        "Calls over 18 minutes are flagged; check them with the system owner before any decision",
+        "Calls over 27 minutes are flagged; check them with the system owner before any decision"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "IQR = 9 - 3 = 6 minutes, so the upper fence is 9 + 1.5 × 6 = 18 minutes. The rule finds candidates to check; it does not decide that a call is an error.",
+      "misconceptions": [
+        "Multiplies the third quartile by 1.5 instead of adding 1.5 IQR to it",
+        "Starts from the median, and deletes rows because a rule flagged them",
+        "",
+        "Uses the outer fence, Q3 + 3 × IQR, instead of the 1.5 × IQR rule the team chose"
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": 1,
+      "session": 4,
+      "slide": "iqr-flags",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90
+    },
+    {
+      "id": "q-two-04",
+      "type": "single",
+      "prompt": "An energy analyst has two years of daily electricity demand and midday temperature for one region:\nCorrelation of demand and temperature over 730 days: 0.08;\nMedian demand on days below 15 °C: 410 megawatts;\nMedian demand on days from 20 to 25 °C: 280 megawatts;\nMedian demand on days above 35 °C: 520 megawatts.\nA manager concludes that temperature does not affect demand. Which reply is best supported?",
+      "options": [
+        "Agree, because a correlation of 0.08 shows almost no relation between temperature and demand",
+        "Disagree, because 730 days is a large sample, so even a correlation of 0.08 is a strong relation",
+        "Agree for now, but recompute the correlation by week first, to remove the noise of single days",
+        "Disagree: demand is lowest in mild weather and rises in cold and heat; r measures straight lines"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Demand is 280 megawatts on mild days, 410 on cold days (46% more) and 520 on hot days (86% more): a strong U-shaped relation. A correlation measures straight-line association only, so it is near zero here.",
+      "misconceptions": [
+        "Reads a correlation near zero as no relation",
+        "Confuses the size of the sample with the strength of the relation",
+        "A different unit changes the coefficient, not the curve",
+        ""
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": 2,
+      "session": 1,
+      "slide": "correlation-is-straight",
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90
+    },
+    {
+      "id": "q-rate-05",
+      "type": "single",
+      "prompt": "A health directorate is preparing a map of road-traffic injuries by district for its annual report. The draft map is shaded by the number of injuries. The figures for 2025 are:\nNorth: 420 injuries; 600,000 residents;\nCentral: 900 injuries; 2,000,000 residents;\nCoastal: 150 injuries; 150,000 residents.\nA highway crosses the Coastal district and carries many travellers who do not live there. The communications lead wants the map to show where a person on the district's roads is most likely to be injured, using only figures the directorate already holds. Which map should go into the report?",
+      "options": [
+        "Shade by count: Central has the most injuries, 900, so that is where the risk is highest",
+        "Shade by injuries per 100,000 residents (Coastal 100, North 70, Central 45), noting the travellers",
+        "Shade by share of all injuries: Central has 61%, so that is where the risk is highest",
+        "Shade by injuries per square kilometre, so that large and empty districts do not dominate the whole map"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Per 100,000 residents: 150 / 150,000 = 100, 420 / 600,000 = 70 and 900 / 2,000,000 = 45. A count and a share both follow population. The note matters because Coastal's injured travellers are not in its denominator, so its rate overstates the risk per person on its roads.",
+      "misconceptions": [
+        "Maps population, not risk",
+        "",
+        "A share of all injuries also follows population",
+        "Area measures how crowded a district is, not how risky its roads are"
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": 2,
+      "session": 2,
+      "slide": "map-of-rates",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 120
+    },
+    {
+      "id": "q-time-04",
+      "type": "single",
+      "prompt": "A shopping centre counted 400,000 visitors in November 2024, 470,000 in December 2024, 410,000 in November 2025 and 520,000 in December 2025. December is always the busiest month of the year because of the school holidays. The centre ran a new marketing campaign in December 2025, and its manager wants to know before the January board meeting how the month really did. Which comparison best shows how December 2025 did?",
+      "options": [
+        "December against November 2025: up 27%, which is the effect of the campaign in its month",
+        "December 2025 against December 2024: up about 11%, against about 2.5% growth in November",
+        "December 2025 against the average month of 2025: far above it, so the campaign worked",
+        "No comparison yet, because a campaign can only be judged after a full year has passed"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "The same month a year earlier removes the season: 520,000 / 470,000 = 1.106, up about 11%, while November grew 410,000 / 400,000 = 1.025, about 2.5%. Against November, 520,000 / 410,000 = 1.27 mixes the campaign with the holidays.",
+      "misconceptions": [
+        "Compares with the previous month and credits the campaign with the season",
+        "",
+        "An average month hides the season, which puts December above it every year",
+        "Refuses a comparison that the data supports"
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": 2,
+      "session": 3,
+      "slide": "year-on-year",
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90
+    },
+    {
+      "id": "q-mix-04",
+      "type": "single",
+      "prompt": "A national exam body reports that the pass rate fell from 70% in 2024 to 66% in 2025, and a board member blames teaching. The analyst splits the candidates:\nFirst-time candidates, 2024: 6,000, of whom 80% passed;\nRepeat candidates, 2024: 3,000, of whom 50% passed;\nFirst-time candidates, 2025: 4,000, of whom 82% passed;\nRepeat candidates, 2025: 4,500, of whom 52% passed.\nNew rules in 2025 let more candidates resit the exam. The board discusses the figure tomorrow, before it decides whether to fund extra teacher training, and wants one sentence. Which sentence is best supported?",
+      "options": [
+        "Teaching fell short in 2025: the pass rate dropped by 4 points, from 70% to 66%",
+        "The 2025 results cannot be compared with those of 2024, so the board should not be given a sentence yet",
+        "Both groups passed 2 points more often; repeat candidates went from 33% to 53% of all candidates",
+        "First-time candidates did better, but repeat candidates did worse, and that explains the fall in the total"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Each group improved by 2 points (80% to 82%, 50% to 52%). Repeat candidates went from 3,000 / 9,000 = 33% to 4,500 / 8,500 = 53% of all candidates, so the weighted average fell: (4,000 × 0.82 + 4,500 × 0.52) / 8,500 = 66%.",
+      "misconceptions": [
+        "Reads a change of mix as a change in quality",
+        "Refuses a comparison that the split makes possible",
+        "",
+        "Misreads the table: repeat candidates also improved"
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": 2,
+      "session": 4,
+      "slide": "which-answer",
+      "level": "evaluate",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 120
+    },
+    {
+      "id": "q-grammar-04",
+      "type": "single",
+      "prompt": "A ministry compares the share of applications made online in each of 13 regions in 2025; the shares run from 38% to 81%. The draft chart for the annual report is a pie with 13 slices in rainbow colours, with the regions in alphabetical order around the circle. The reader must find quickly which regions lag behind the others. Which redesign answers that question best?",
+      "options": [
+        "Bars from zero, sorted from the highest share to the lowest, in one colour, with value labels",
+        "The same pie, with its slices sorted from largest to smallest and the percentages printed",
+        "Bars in alphabetical order of region, each region in its own colour so that it is easy to find",
+        "A line through the 13 regions in alphabetical order, with a point and a label at each share"
       ],
       "correct": [
         0
       ],
-      "explanation": "One path leads from the read-only raw data to the page, and anyone can run it and get the same page.",
+      "explanation": "Each share belongs to its own region and is not a part of one whole, so a pie is the wrong form. Position along a common axis is read most precisely, and sorting puts the regions that lag together at the end.",
       "misconceptions": [
         "",
-        "Being readable is not being reproducible",
-        "Hand edits break the path from data to page",
-        "Review is useful and is a different thing"
+        "A pie shows parts of one whole; these 13 shares do not add up to 100%",
+        "Alphabetical order and many hues make the reader search instead of compare",
+        "A line suggests an order or a trend between regions that has no meaning"
       ],
       "lo": [
-        "LO6"
+        "LO4"
       ],
-      "day": 4,
-      "session": 4,
-      "slide": "what-reruns-means",
+      "day": 3,
+      "session": 1,
+      "slide": "channels-ranked",
       "level": "understand",
       "pool": "practice",
       "weight": 1,
-      "timer": 45
+      "timer": 90
+    },
+    {
+      "id": "q-facet-03",
+      "type": "single",
+      "prompt": "A hospital group charts monthly emergency visits for its five hospitals as small multiples, one panel per hospital. Hospital A has about 9,000 visits a month, and the other four have between 600 and 1,500. The board asks which hospital is busiest and by how much, because it is deciding where to add staff. In the draft, each panel has its own y axis fitted to its own data. What should change?",
+      "options": [
+        "Keep a free y axis for each panel, so that each hospital's monthly pattern is easy to read",
+        "Put all five hospitals on one panel with two y axes, one for A and one for the others",
+        "Plot each hospital's share of its own yearly total, so that the five panels can be compared",
+        "Share one y axis from zero, so A's panel shows about six times the busiest other hospital"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "The board asks about levels, which only a shared scale shows: 9,000 / 1,500 = 6 times the next busiest. Free scales suit questions about shape; two axes and shares of each hospital's own total both hide the difference in level.",
+      "misconceptions": [
+        "Answers a question about shape when the board asked about level",
+        "Two axes let the designer set how far apart the lines look",
+        "Rescaling each hospital to its own total removes the levels the board asked about",
+        ""
+      ],
+      "lo": [
+        "LO4"
+      ],
+      "day": 3,
+      "session": 2,
+      "slide": "which-scale-for-which-question",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90
+    },
+    {
+      "id": "q-mislead-05",
+      "type": "single",
+      "prompt": "A slide in a retail report shows two lines from 2021 to 2025 on one chart:\nLeft axis: online orders, scale from 200,000 to 260,000;\nRight axis: store visits, scale from 1.0 million to 1.6 million;\nOnline orders rose from 210,000 to 250,000; store visits fell from 1.55 million to 1.10 million;\nThe two lines cross in 2023, under the title \"Online overtook stores in 2023\".\nWhat is wrong with the title?",
+      "options": [
+        "Nothing: online orders grew by 19% while store visits fell by 29%, so the lines had to cross",
+        "The crossing year depends on the two axis ranges that the designer chose, not on the data",
+        "The left axis should start at zero; then the lines would cross in 2023, as the title says",
+        "The lines should be smoothed first, because yearly points make the crossing year uncertain"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Orders grew 250,000 / 210,000 - 1 = 19% and visits fell 1.10 / 1.55 - 1 = -29%, but with two free axes the designer sets where each line sits, so moving either range moves the crossing. Orders never came near the number of store visits.",
+      "misconceptions": [
+        "Takes the size of the changes as proof that the crossing is real",
+        "",
+        "A zero baseline on one axis still leaves the other range free",
+        "Treats the crossing as real and only its timing as uncertain"
+      ],
+      "lo": [
+        "LO4"
+      ],
+      "day": 3,
+      "session": 3,
+      "slide": "fault-two-axes",
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90
+    },
+    {
+      "id": "q-mislead-06",
+      "type": "single",
+      "prompt": "A report shows a 3D bar chart of four budget lines, tilted in perspective and with shadows. Two of the bars have exactly the same value. Why might readers judge them to be different?",
+      "options": [
+        "Perspective changes apparent height with position, and tops are read against a back plane",
+        "The shadows are added to the height of each bar, so that every value is drawn larger than it is",
+        "A 3D chart always starts its axis above zero, so every difference is exaggerated",
+        "The bars are in different colours, and readers judge darker colours to be larger"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "In perspective, equal bars look different depending on where they stand, and the top of a 3D bar must be read against a back plane that the eye cannot place. Flat bars on a plain axis remove both problems.",
+      "misconceptions": [
+        "",
+        "Thinks shadows add length, when the trouble is where the eye reads the top",
+        "Confuses 3D with a cut baseline, a separate fault",
+        "Blames colour, which is not what makes equal bars look unequal here"
+      ],
+      "lo": [
+        "LO4"
+      ],
+      "day": 3,
+      "session": 3,
+      "slide": "decoration-and-3d",
+      "level": "understand",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 60
+    },
+    {
+      "id": "q-colour-04",
+      "type": "single",
+      "prompt": "A water authority maps each district's 2025 water consumption as a percentage above or below the same district's 2024 level. The values run from -22% to +9%, and the authority's aim is to reduce use. The draft map uses one blue ramp, from light at -22% to dark at +9%. Readers cannot tell which districts used less water than last year and which used more. What should the map use?",
+      "options": [
+        "A diverging scale centred on the mean change of -6.5%, the middle of the values shown",
+        "A diverging scale centred on 0%, with equal ends at -22% and +22%",
+        "A rainbow scale, so that every district has a colour of its own that readers can name",
+        "Red for the districts that used less and green for the districts that used more"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Zero means \"the same as last year\", so it is the midpoint with a meaning, and equal ends make equal changes look equal. The middle of the range, (-22 + 9) / 2 = -6.5%, would colour districts between -6.5% and 0% as if they had used more.",
+      "misconceptions": [
+        "Centres on the middle of the data instead of the value with a meaning",
+        "",
+        "A rainbow adds bands the data does not have and loses the zero",
+        "Red and green are hard to tell apart for many readers with colour-vision deficiency"
+      ],
+      "lo": [
+        "LO4"
+      ],
+      "day": 3,
+      "session": 4,
+      "slide": "diverging-scale",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90
+    },
+    {
+      "id": "q-chance-04",
+      "type": "single",
+      "prompt": "An analyst checks whether visitors who booked online rate a museum higher than walk-in visitors:\nOnline bookings: 1,840 ratings, mean 4.21 on a 1-to-5 scale;\nWalk-in visitors: 2,160 ratings, mean 4.17;\nPermutation test with 5,000 shuffles of the booking label: 1,550 shuffles give a gap at least as large in either direction.\nWhat should the report say?",
+      "options": [
+        "No clear difference: a gap of 0.04 point, matched by shuffled labels about 31% of the time",
+        "Online visitors rate higher by 0.04 point, a difference that 5,000 shuffles have confirmed",
+        "Booking online has no effect at all on how visitors rate the museum after their visit",
+        "A gap of 0.04 among 4,000 ratings is real, so the shuffle test adds nothing to it"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "The p-value is 1,550 / 5,000 = 0.31, so a gap of 4.21 - 4.17 = 0.04 point is what meaningless labels often produce. The report says the data shows no clear difference, not that there is none.",
+      "misconceptions": [
+        "",
+        "Reads the number of shuffles as a confirmation",
+        "Reads absence of evidence as evidence of absence",
+        "Thinks a large sample makes any gap real"
+      ],
+      "lo": [
+        "LO5"
+      ],
+      "day": 4,
+      "session": 1,
+      "slide": "weekend-gap",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90
+    },
+    {
+      "id": "q-uncert-04",
+      "type": "single",
+      "prompt": "A regulator ranks 12 clinics by the share of patients seen within 30 minutes. Clinic K tops the table at 92% from 50 patients; Clinic M is second at 88% from 1,400 patients. The 95% interval for K runs from 81% to 97%, and for M from 86% to 90%. The regulator wants to name the best clinic in a press release. What should the analyst advise?",
+      "options": [
+        "Name Clinic K, because its 92% is the highest share of all twelve clinics in the table",
+        "Name Clinic M, because its narrow interval shows that it is the most reliable clinic",
+        "Name neither: M's whole interval lies inside K's, so this data cannot order the two",
+        "Name both as equally good, because their two intervals overlap with each other"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "K's interval, 81% to 97%, contains all of M's, 86% to 90%, so the data fits either clinic being higher; K's figure rests on 50 patients. Overlap leaves the order open; it does not make the two equal.",
+      "misconceptions": [
+        "Ranks by a point estimate from 50 patients",
+        "Confuses a precise estimate with a better clinic",
+        "",
+        "Reads overlapping intervals as proof that the two are equal"
+      ],
+      "lo": [
+        "LO5"
+      ],
+      "day": 4,
+      "session": 2,
+      "slide": "reading-intervals",
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90
+    },
+    {
+      "id": "q-trap-05",
+      "type": "multi",
+      "prompt": "A tourism board's analyst compared weekend and weekday satisfaction at 8 sites in each of 3 years, 24 comparisons in all. One stood out: Site F in 2025, a gap of 0.35 point on a 1-to-5 scale from 70 weekend and 95 weekday responses, with p = 0.03 when taken alone. The communications officer wants to announce weekend events at Site F. The director wants a recommendation before the 2026 programme is fixed next month. Which TWO should the analyst recommend? (Choose TWO.)",
+      "options": [
+        "Announce the finding, because p = 0.03 is below 0.05 and a gap of 0.35 point matters to visitors",
+        "Report it as exploratory: with 24 comparisons and no real gap, at least one p below 0.05 is about 71% likely",
+        "Rerun the permutation test with 50,000 shuffles, so that the p-value of 0.03 becomes more exact and trustworthy",
+        "Write the question down now and test it once on the 2026 survey before any announcement"
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "With 24 comparisons and nothing there, the chance of at least one p below 0.05 is 1 - 0.95^24 = 0.71, so the gap is what a search usually finds. Label it exploratory, and confirm it once on data that did not suggest it.",
+      "misconceptions": [
+        "Ignores the 23 other comparisons behind the headline",
+        "",
+        "More shuffles make the same p-value more exact; they do not count the search",
+        ""
+      ],
+      "lo": [
+        "LO1"
+      ],
+      "day": 4,
+      "session": 3,
+      "slide": "from-exploratory-to-confirmed",
+      "level": "evaluate",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 120
+    },
+    {
+      "id": "q-segment-01",
+      "type": "single",
+      "prompt": "A sports club runs k-means with k = 3 on its 9,000 members, using three columns as they are:\nAge: standard deviation 14 years;\nVisits per month: standard deviation 6;\nYearly fees and spending: standard deviation SAR 4,200.\nThe three segments have median spending of SAR 1,900, SAR 6,800 and SAR 15,500, and almost the same median age and visits. Which reading of these segments is best supported?",
+      "options": [
+        "The members differ mainly in what they spend, and age and visits hardly matter to this club",
+        "Spending holds over 99.9% of the variance, so it alone set the segments; scale and rerun",
+        "Three segments are too few; raise k until age and visits also differ between the segments",
+        "The segments are ready to use, because k-means converged and returned three clear groups"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Spending's share of the variance is 4,200² / (14² + 6² + 4,200²) = 17,640,000 / 17,640,232, above 99.9%. Distance adds the columns in their own units, so spending decided the segments; take its log, standardise and run k-means again.",
+      "misconceptions": [
+        "Reads an effect of the units as a finding about members",
+        "",
+        "More segments only add more cuts along spending",
+        "Convergence says the algorithm stopped, not that the groups are real"
+      ],
+      "lo": [
+        "LO7"
+      ],
+      "day": 4,
+      "session": 4,
+      "slide": "distance-is-units",
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90
+    },
+    {
+      "id": "q-segment-02",
+      "type": "single",
+      "prompt": "An analyst segments 6,000 library members after standardising five columns, and records for each k:\nk = 2: within-segment sum of squares 18,400; mean silhouette 0.41;\nk = 3: sum of squares 12,100; silhouette 0.52;\nk = 4: sum of squares 10,900; silhouette 0.44;\nk = 5: sum of squares 10,000; silhouette 0.39.\nWith five random seeds, k = 3 gives the same three sizes every time, and k = 5 gives different sizes each time. How many segments are best supported?",
+      "options": [
+        "Five, because k = 5 has the lowest within-segment sum of squares of all four runs",
+        "Three, because the fall slows after 3, the silhouette peaks there and the sizes are stable",
+        "Two, because the largest single fall in the sum of squares comes after k = 2",
+        "Four, because it lies in the middle of the range of k values that the analyst decided to try"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "The sum of squares falls by 18,400 - 12,100 = 6,300 from 2 to 3, then by only 1,200 and 900: the elbow is at 3. The silhouette is highest at 3 (0.52), and k = 3 is stable across seeds while k = 5 is not.",
+      "misconceptions": [
+        "The sum of squares always falls as k grows, so its lowest value always has the largest k",
+        "",
+        "Places the elbow before the big fall instead of after it",
+        "Chooses by the range tried, not by the evidence"
+      ],
+      "lo": [
+        "LO7"
+      ],
+      "day": 4,
+      "session": 4,
+      "slide": "choose-k",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90
+    },
+    {
+      "id": "q-segment-03",
+      "type": "single",
+      "prompt": "A municipal sports centre segments its 5,000 members with k-means, after taking the log of spending and standardising six behaviour columns. Four segments come back, with 2,100, 1,500, 900 and 500 members, the same with every seed. The marketing lead wants to publish them as \"four types of people who use our centre\", with a persona name and an age for each, and to send each segment different offers from next month. The member table has no age column, and the segments come from 2025 data only. The data protection officer asks what the segments can support. Which answer is best?",
+      "options": [
+        "Describe them by behaviour, with shares of 42%, 30%, 18% and 10%, and check them on 2026 data first",
+        "Publish the four personas with names and ages, since the segments are the same with every seed",
+        "Add ages from the membership application forms, so that the personas describe real members accurately",
+        "Drop the segments, since k-means returns as many groups as it is asked for even when none exist"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Shares: 2,100 / 5,000 = 42%, then 30%, 18% and 10%. Stable segments describe behaviour in one year; they say nothing about age or identity, and a new use of personal data needs its own stated purpose. Checking them on new data comes before offers are built on them.",
+      "misconceptions": [
+        "",
+        "Treats stability across seeds as proof that the segments are kinds of people",
+        "Uses personal data for a purpose it was not collected for",
+        "Discards segments that are stable and clearly separated"
+      ],
+      "lo": [
+        "LO7"
+      ],
+      "day": 4,
+      "session": 4,
+      "slide": "profile-segments",
+      "level": "evaluate",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 120
     }
   ]
 }

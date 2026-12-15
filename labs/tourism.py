@@ -1,8 +1,8 @@
-"""Helpers for the DS-203 labs: the data of Tilal Regional Tourism Board, chart checks and safety nets.
+"""Helpers for the DS-203 labs: the data of a regional tourism board (the case organisation), chart checks and safety nets.
 
-    import tilal as U
+    import tourism as U
 
-pandas, NumPy, Vega-Altair and the standard library. Nothing calls a model.
+pandas, NumPy, Vega-Altair, scikit-learn (lab 4.4 only) and the standard library. Nothing calls a model.
 
 Environment variables
     DS203_QUICK=1      fewer resamples, for a fast run
@@ -41,8 +41,8 @@ FIGS = os.environ.get("DS203_FIGS", "")
 MODE = "quick" if QUICK else "full"
 SEED = 203
 
-ORIGINS = ["Tilal region", "Other regions", "Gulf", "Asia", "Europe"]
-SITES = ["Cable Car", "Souq Walk", "Tilal Fort", "Juniper Park", "Stone Village", "Honey Museum", "Cloud Lookout", "Wadi Trail", "Terrace Farms"]
+ORIGINS = ["This region", "Other regions", "Gulf", "Asia", "Europe"]
+SITES = ["Cable Car", "Souq Walk", "Upland Fort", "Juniper Park", "Stone Village", "Honey Museum", "Cloud Lookout", "Wadi Trail", "Terrace Farms"]
 # Okabe and Ito's palette, chosen to stay apart for the common colour-vision deficiencies
 OKABE_ITO = ["#0072B2", "#E69F00", "#009E73", "#CC79A7", "#D55E00", "#56B4E9", "#F0E442", "#000000"]
 
@@ -182,6 +182,14 @@ def stays() -> pd.DataFrame:
     return df
 
 
+def pass_holders() -> pd.DataFrame:
+    """4,000 holders of the board's visitor pass in 2025, one row each: six behaviour columns and the origin market.
+
+    pass_id is a pseudonymised key. The file has no segment column: lab 4.4 looks for segments.
+    """
+    return _csv("pass_holders.csv")
+
+
 def occupancy() -> pd.DataFrame:
     """43,840 rows: one hotel on one day. rooms, rooms_sold; hotel_id is a code, never a name."""
     return _csv("occupancy.csv.gz", parse_dates=["date"])
@@ -231,7 +239,7 @@ def alt():
 
         altair.data_transformers.disable_max_rows()
 
-        @altair.theme.register("tilal", enable=True)
+        @altair.theme.register("ds203", enable=True)
         def _theme():
             return altair.theme.ThemeConfig({"config": {
                 "view": {"continuousWidth": 520, "continuousHeight": 300, "stroke": None},
@@ -498,7 +506,7 @@ def misleading(k: int):
         return c.properties(title="Hotels follow the sites exactly"), w, "Hotels follow the sites exactly"
     if k == 5:  # a running total cannot go down
         a = arrivals()
-        r = a[a["origin"] == "Tilal region"].sort_values("month").assign(running=lambda d: d["arrivals"].cumsum())
+        r = a[a["origin"] == "This region"].sort_values("month").assign(running=lambda d: d["arrivals"].cumsum())
         c = A.Chart(r).mark_line().encode(x=A.X("month:T", title=None), y=A.Y("running:Q", title="Arrivals since January 2023"))
         return c.properties(title="Local visits keep climbing"), r, "Local visits keep climbing"
     if k == 6:  # uneven steps of time drawn as even steps
@@ -559,55 +567,21 @@ def closest_pair(palette: list[str], kind: str | None = None) -> tuple[float, st
     return best
 
 
-# ---------------------------------------------------------------- lab 4.4: a report that reruns
+# ---------------------------------------------------------------- lab 4.4: segments without labels
 
-def render_report(params: dict, name: str = "board_note") -> dict:
-    """Run report/board_note.py from top to bottom in a fresh kernel and write out/<name>.html.
+PASS_FEATURES = ["trips_2025", "nights_per_trip", "spend_per_trip_sar", "weekend_share", "lead_days", "sites_per_trip"]
 
-    `params` replaces the report's parameter cell. Returns the path of the HTML file, the numbers the report
-    printed and a digest of them: two runs that agree have the same digest.
-    """
-    import nbformat
-    from nbclient import NotebookClient
-    from nbconvert import HTMLExporter
 
-    cells, kind, buf = [], None, []
+def kmeans(X, k: int, seed: int = 0, starts: int = 10):
+    """k-means with scikit-learn: `starts` random starts, the best one kept. Returns the fitted model."""
+    from sklearn.cluster import KMeans
+    return KMeans(n_clusters=k, n_init=starts, random_state=seed).fit(X)
 
-    def flush():
-        if kind and "".join(buf).strip():
-            text = "\n".join(buf).strip("\n")
-            if kind == "markdown":
-                text = "\n".join(l[2:] if l.startswith("# ") else l.lstrip("#") for l in text.split("\n"))
-                cells.append(nbformat.v4.new_markdown_cell(text))
-            else:
-                if text.startswith("# parameters"):
-                    text = "# parameters\nPARAMS = " + repr(params)
-                cells.append(nbformat.v4.new_code_cell(text))
 
-    for line in (LABS / "report" / "board_note.py").read_text(encoding="utf-8").splitlines():
-        if line.startswith("# %%"):
-            flush()
-            kind, buf = ("markdown" if "[markdown]" in line else "code"), []
-        else:
-            buf.append(line)
-    flush()
-    nb = nbformat.v4.new_notebook(cells=cells, metadata={"kernelspec": {"name": "python3", "display_name": "Python 3", "language": "python"}})
-    env = dict(os.environ)
-    env.pop("DS203_WRITE_REF", None)
-    env.pop("DS203_FIGS", None)
-    NotebookClient(nb, timeout=300, kernel_name="python3", resources={"metadata": {"path": str(LABS)}}).execute(env=env)
-    numbers = {}
-    for c in nb.cells:
-        for o in c.get("outputs", []):
-            m = re.search(r"^NUMBERS (\{.*\})$", o.get("text", ""), re.M)
-            if m:
-                numbers.update(json.loads(m.group(1)))
-    html, _ = HTMLExporter(exclude_input=True).from_notebook_node(nb)
-    OUT.mkdir(exist_ok=True)
-    path = OUT / f"{name}.html"
-    path.write_text(html, encoding="utf-8")
-    digest = hashlib.sha256(json.dumps(numbers, sort_keys=True).encode()).hexdigest()[:12]
-    return {"path": str(path.relative_to(LABS)).replace("\\", "/"), "numbers": numbers, "digest": digest, "kilobytes": round(len(html) / 1024)}
+def silhouette(X, labels) -> float:
+    """Mean silhouette width, from -1 to 1: how much closer each unit is to its own segment than to the next one."""
+    from sklearn.metrics import silhouette_score
+    return float(silhouette_score(X, labels))
 
 
 def digest(obj) -> str:

@@ -1,7 +1,7 @@
 ---
 course: "Exploratory Analysis and Visualisation"
 code: "DS-203"
-version: "2027.2.0"
+version: "2027.3.0"
 deck: "day3"
 day: 3
 language: "en"
@@ -80,6 +80,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 
 - Colour hue tells categories apart; it does not order them.
 - A small difference shows in position long before it shows in area or shade.
+- Sort bars by value, unless the categories have an order of their own.
 
 #### [day3#specification-to-code] The written specification and the code have the same four parts
 
@@ -328,6 +329,16 @@ Figure: Repaired: three periods of equal length.
 - A year, half a year and a month were drawn as equal steps.
 - Yearly arrivals: 842,000, 914,000, 998,000.
 
+#### [day3#decoration-and-3d] 3D and decoration distort the values they wrap
+
+*Not one of the six, and just as common*
+
+- A 3D bar is read against a back plane the eye cannot place: its height is ambiguous.
+- In a tilted 3D pie, near slices look larger than far slices of the same value.
+- Shadows, pictures and gradients add ink that encodes nothing.
+
+- **Repair.** Flat marks on a plain background. Every mark encodes a variable, or it goes.
+
 #### [day3#before-you-publish] Five questions before a chart goes out
 
 *Lab 3.3, step 4*
@@ -335,7 +346,7 @@ Figure: Repaired: three periods of equal length.
 - Does a bar or an area start at zero?
 - Is the whole period shown, in equal steps?
 - Is it the right measure: rate, per period, per unit?
-- Is there one y axis?
+- Is there one y axis, and no 3D or decoration?
 - Does the title say what the chart shows, and no more?
 
 - **The test of a repair.** Write what a reader concludes from the chart before and after. If the two sentences agree, the fault was cosmetic. In all six cases here they disagree.
@@ -384,6 +395,15 @@ Repair six misleading charts from the board's earlier report and name each fault
 - **Diverging.** Two directions from a midpoint: above and below a baseline. Two hues meeting in a neutral colour.
 
 > **What goes wrong.** A rainbow for a quantity: the eye sees bands where the data has none. Or a light-to-dark ramp for names: the reader sees an order that does not exist.
+
+#### [day3#diverging-scale] Centre a diverging scale on the value that means "as expected"
+
+*A diverging scale at work*
+
+Figure: Heatmap of 24 months, 2024 and 2025 in two rows and January to December in columns, each cell the percentage of arrivals above or below the seasonal baseline, coloured blue below zero, white at zero and orange above, each cell labelled: almost every cell is pale, between minus 5 and plus 4, and three cells are strong orange, October 2024 plus 29, February 2025 plus 18 and October 2025 plus 29
+
+- Excess over the baseline of lab 2.3: orange above, blue below, white at zero.
+- Equal ends, −30 to +30, so equal gaps look equal.
 
 #### [day3#colour-vision] Test the palette for colour-vision deficiency
 
@@ -483,11 +503,11 @@ Make one chart readable in Arabic and English and colour-blind safe: test the pa
 - **Six faults.** Baseline, window, measure, axes, running totals, steps. Test a repair by what a reader concludes.
 - **The finish.** A tested palette, a second channel, a title that states the finding, one function for two languages.
 
-#### [day3#next] Check and report
+#### [day3#next] Check and segment
 
 *Day 4*
 
-Could it be chance, how to draw what is not known, why the best of many comparisons looks real, and a report that anyone can run again.
+Could it be chance, how to draw what is not known, why the best of many comparisons looks real, and segments found without labels.
 
 - Tomorrow uses the bootstrap and the permutation test of DS-201. Reread your notes on both.
-- In lab 4.4 you choose your capstone dataset.
+- Tomorrow evening you choose your capstone dataset.

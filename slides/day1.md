@@ -1,7 +1,7 @@
 ---
 course: "Exploratory Analysis and Visualisation"
 code: "DS-203"
-version: "2027.2.0"
+version: "2027.3.0"
 deck: "day1"
 day: 1
 language: "en"
@@ -32,7 +32,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - **Session 3 · Distributions**: Histograms, density and box plots: what each shows of a distribution and what each hides
 - **Session 4 · Summaries that fit the shape**: Choosing a centre and a spread by the shape of the variable: long tails, counts, zero-heavy variables and scores
 
-#### [day1#the-board] Tilal Regional Tourism Board: three years, six tables
+#### [day1#the-board] A regional tourism board: three years, six tables
 
 *The case study*
 
@@ -41,7 +41,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - **40,000** visitor stays in the register
 - **6,000** survey responses, Arabic and English
 
-You work as **the board's junior analyst**. **The director** wrote the brief. The sites and ticketing manager runs the sites and their ticket sales, the accommodation liaison collects the hotels' occupancy returns, the visitor experience lead owns the survey and the complaints log, the communications officer drew the charts of last year's report, and the data protection officer owns the publication rule. The board, its people and every record are fictional and generated with a fixed seed.
+You work as **the board's junior analyst** for **the director**. Each table has an owner, named by role. The board, its people and every record are fictional, generated with a fixed seed.
 
 #### [day1#how-the-course-works] Question, chart, reading: in that order, every time
 
@@ -50,24 +50,24 @@ You work as **the board's junior analyst**. **The director** wrote the brief. Th
 1. **1 · Ask** a question with a unit and a comparison
 2. **2 · Look** with a chart and a summary that fit the variable
 3. **3 · Write** two sentences: what it shows, what it does not
-4. **4 · Check** could it be chance, and does it rerun
+4. **4 · Check** could it be chance
 
 | Part of the course | Assistant |
 | --- | --- |
 | Supervised quizzes, and the first draft of every chart reading | Off |
-| Plotting and dataframe syntax in the labs | A tutor that hints one step at a time and writes no chart for you |
-| The capstone | Free; assisted charts and sentences are marked and defended live |
+| Plotting and dataframe syntax in the labs | A tutor that hints one step at a time |
+| The capstone | Free, marked and defended live |
 
 #### [day1#setup-and-data-rules] One notebook proves the setup; three rules govern the data
 
 *Before the first lab*
 
-- **Setup check.** Open `00_setup_check.ipynb` in Colab or locally and run all cells. It imports the libraries, reads the six tables and draws one chart.
+- **Setup check.** Run all cells of `00_setup_check.ipynb` in Colab or locally.
   ```text
   uv sync
   uv run jupyter lab
   ```
-- **Handled as personal data.** The data is synthetic and is still handled as the board would handle the real thing:
+- **Handled as personal data.** Synthetic, and handled as the real thing:
   - stays and hotels appear only under pseudonymised keys
   - no chart singles out one visitor or one hotel
   - small groups are not published, and a rate travels with its denominator
@@ -90,8 +90,6 @@ You work as **the board's junior analyst**. **The director** wrote the brief. Th
 
 **The director:** The visitor experience team logged a lot of complaints about the Cable Car. Is that our problem site?
 
-**The director:** Satisfaction went down last year. Why, and whose fault is it?
-
 > **The trap.** Open the data now and you will chart whatever is easiest to chart, then call it the answer.
 
 #### [day1#anatomy-of-a-question] An answerable question names four things
@@ -105,7 +103,7 @@ You work as **the board's junior analyst**. **The director** wrote the brief. Th
 | **Comparison** | what is set against what | complaints per thousand visitors, by site |
 | **Kind** | exploring, or testing a claim fixed in advance | exploratory |
 
-> **The test.** Could a colleague answer it without phoning you? "How many complaints per thousand visitors does each site receive?" passes. "Is it our problem site?" does not.
+> **The test:** could a colleague answer it without phoning you?
 
 #### [day1#unit-of-observation] "Visitors" is a different thing in every table
 
@@ -115,9 +113,9 @@ You work as **the board's junior analyst**. **The director** wrote the brief. Th
 | --- | --- | --- |
 | arrivals | one origin market in one month | 180 |
 | tickets | one ticket sale at one site | 150,000 |
-| stays | one visiting party's stay in the region | 40,000 |
+| stays | one visiting party's stay | 40,000 |
 | occupancy | one hotel on one day | 43,840 |
-| survey | one visitor's response after a site visit | 6,000 |
+| survey | one survey response | 6,000 |
 | complaints | one complaint | 2,418 |
 
 - Counting rows counts units: 40,000 stays are parties, not people.
@@ -130,13 +128,9 @@ You work as **the board's junior analyst**. **The director** wrote the brief. Th
 - **Exploratory.**
   - You look at the data to see what is there
   - Many cuts, many charts, the choice made after looking
-  - Output: patterns worth a question
-  - Honest wording: "we saw", "in this data"
 - **Confirmatory.**
   - The comparison was written down before the data was seen
   - One planned analysis on data not used to find the pattern
-  - Output: evidence for or against a claim
-  - Honest wording: "the test planned in advance showed"
 
 > **Why a found pattern needs a fresh test.** The data that suggested a pattern cannot also confirm it: you chose the pattern because it stood out there.
 
@@ -155,7 +149,6 @@ You work as **the board's junior analyst**. **The director** wrote the brief. Th
 ```
 
 - The checklist rejects a question with a word nobody can measure, a unit that is not the table's, fewer than two variables, or no comparison.
-- It does not judge whether the question is interesting. That stays with you and the director.
 
 #### [day1#what-the-plan-cannot-do] The plan answers "what happened", not "why"
 
@@ -178,7 +171,7 @@ You work as **the board's junior analyst**. **The director** wrote the brief. Th
 - A. Were the festivals successful for the region?
 - B. How many arrivals were recorded in the festival months?
 - C. By how much did arrivals in each festival month exceed the baseline for that month of the year?
-- D. Did the festivals cause visitors to choose Tilal over other regions?
+- D. Did the festivals cause visitors to choose this region over other regions?
 
 #### [day1#lab-1-1] Five questions from the brief
 
@@ -237,7 +230,7 @@ Turn the director's brief into five questions, each with its table, unit of obse
 
 - **40,600** rows in the export
 - **40,000** distinct stay keys
-- **600** rows that repeat an earlier row in every column
+- **600** exact duplicate rows
 
 - Every repeated key is an exact copy: a double entry, safe to drop.
 - Had the copies differed in any column, the repair would be the owner's decision, not yours.
@@ -267,7 +260,7 @@ Turn the director's brief into five questions, each with its table, unit of obse
 - One market is stored as `Gulf`, `GCC` and `gulf ` with a trailing space: 586 stays would fall out of any group-by.
 - 14 stays arrive in 2032.
 
-> **Look at the smallest and the largest value of every column**, and at every distinct value of a category with few of them.
+> **Read the minimum, the maximum and the distinct values** of every column.
 
 #### [day1#issue-log] An issue log holds evidence and a decision someone can dispute
 
@@ -275,13 +268,13 @@ Turn the director's brief into five questions, each with its table, unit of obse
 
 | Issue | Rows | Decision |
 | --- | --- | --- |
-| Rows that repeat an earlier row in every column | 600 | drop the copies |
-| Nights is 999 where the length was not recorded | 320 | set to missing |
+| Exact duplicate rows | 600 | drop the copies |
+| Nights coded 999 (not recorded) | 320 | set to missing |
 | The Gulf market under three spellings | 586 | recode to one spelling |
 | Spend missing, mostly for day visits | 2,577 | keep and report the share |
 | Arrival dates in 2032 | 14 | set to missing; ask the owner |
 
-The log travels with every chart made from the table. The supplied clean register, `U.stays()`, applies exactly these decisions, and every later lab starts from it.
+`U.stays()` applies these decisions; every later lab starts from it.
 
 #### [day1#check-profile] What do you do with the 999s?
 
@@ -335,18 +328,18 @@ Figure: Lab 1.3, step 1: nights in the region, all parties, one bin per night.
 
 - **Too wide.** Bins of 7 nights put 13,205 of the 17,367 stays from other regions into the first bar. Two humps become one.
 - **Fitted to the variable.** Nights is a count: one bin per night. Spend spans three orders of magnitude: equal steps on a log scale.
-- **Too narrow.** Bins of 10 riyals of spend leave a handful of stays in each bar: the shape drowns in noise.
+- **Too narrow.** Bins of 10 riyals leave a handful of stays per bar: noise.
 
-> **Try two or three widths** and keep the one where the shape stops changing. Say the width in the axis title or the caption.
+> **Try two or three widths**; state the one you keep.
 
 #### [day1#shares-not-counts] To compare groups of unequal size, compare shares
 
 *Lab 1.3, step 2*
 
-Figure: Five histograms of nights, one per origin market, as shares on a common scale: Tilal region 80% at zero nights; Other regions with a hump at 2 nights and another at 6 to 7; Gulf and Asia with one hump at 3 to 4; Europe spread from 2 to more than 20 nights
+Figure: Five histograms of nights, one per origin market, as shares on a common scale: This region 80% at zero nights; Other regions with a hump at 2 nights and another at 6 to 7; Gulf and Asia with one hump at 3 to 4; Europe spread from 2 to more than 20 nights
 
 - Counts would show the size of each market, not its shape.
-- 80% of parties from the Tilal region are day visits; none from Europe.
+- 80% of parties from this region are day visits; none from Europe.
 - "Other regions" has two humps with nothing at 4 nights.
 
 #### [day1#box-plot] A box plot draws five numbers and takes one line per group
@@ -355,7 +348,7 @@ Figure: Five histograms of nights, one per origin market, as shares on a common 
 
 Figure: The same stays as the five histograms.
 
-- Box: first quartile, median, third quartile. Whiskers: the rest, short of far points.
+- Box: first quartile, median, third quartile. Whiskers reach to 1.5 box lengths; points beyond are drawn singly.
 - Good for many groups and for comparing middles and spreads.
 - "Other regions" and "Asia" look alike here: medians 3 and 4, boxes 2 to 6 and 2 to 5.
 
@@ -369,14 +362,13 @@ Figure: The same stays as the five histograms.
 
 - 63% of these stays last 1 to 3 nights and 37% last 5 or more. None lasts 4.
 - The median, 3 nights, belongs to the short trips only. The box, 2 to 6, runs straight across the valley.
-- The box plot is not wrong. It was asked "what kinds of trip are there" and answers "where is the middle half".
 
 #### [day1#density-and-small-groups] Smooth curves and small groups both invent detail
 
 *Two cautions*
 
-- **Density curves.** A density plot is a smoothed histogram with a bandwidth in place of a bin width. It overlays well, and it draws mass where no value can be: below zero nights, between whole nights. For counts and scores, prefer bars.
-- **Small groups.** A histogram of 40 values has bumps that mean nothing. Read a group's size before its shape: Europe has 2,166 stays here, one site in one month may have a dozen.
+- **Density curves.** A smoothed histogram. It overlays well, and draws mass where no value can be: below zero nights, between whole nights.
+- **Small groups.** A histogram of 40 values has bumps that mean nothing. Read a group's size before its shape.
 
 > **Responsible use.** A point drawn for one extreme party can single out an identifiable visitor. Show far points only where a group is large, or summarise them.
 
@@ -440,6 +432,18 @@ Compare length of stay by visitor origin with histograms and box plots, and find
 - The standard deviation squares distances, so a few large bills dominate it.
 - Removing the top 1% of spend cuts the standard deviation by 24% and the median by 1.5%.
 
+#### [day1#iqr-flags] A far point is a flag to check, not a row to delete
+
+*The quartiles again: the 1.5 × IQR rule*
+
+| Spend per party | Riyal scale | Log scale |
+| --- | --- | --- |
+| Fences | below 0 and above 7,625 | 39 and 49,130 riyals |
+| Parties beyond them | 2,880 (7.7%) | 94 |
+
+- Upper fence: Q3 + 1.5 × IQR = 3,392.5 + 1.5 × 2,821.5 ≈ 7,625.
+- On a long tail the raw rule flags ordinary long stays: median 8 nights.
+
 #### [day1#log-scale] Variables that multiply are symmetric on a log scale
 
 *Lab 1.4, step 3*
@@ -460,7 +464,6 @@ Figure: Spend per party, equal steps on a log scale.
 
 - Two populations share one column: walk-ins and bookers.
 - First the share at zero, then a summary of the rest.
-- The same shape: spend on tickets among all residents, complaints per visitor, days absent.
 
 #### [day1#scores-need-shares] A score from 1 to 5 is summarised by shares
 
@@ -475,7 +478,7 @@ Figure: Spend per party, equal steps on a log scale.
 | 1 | 0.4% |
 
 - "77% score 4 or 5" is a sentence a board can repeat. "Mean 4.12" hides whether the rest are at 3 or at 1.
-- A mean of scores assumes the step from 4 to 5 equals the step from 1 to 2. It is still used to compare groups, as Day 2 will; show the shares beside it.
+- A mean of scores assumes equal steps between scores; show the shares beside it.
 
 #### [day1#summary-carries-n] Every question gets a chart, a summary and two sentences
 
@@ -488,7 +491,7 @@ Figure: Spend per party, equal steps on a log scale.
 | Zero-heavy (booking lead) | share of zeros, median of the rest | quartiles of the rest | two parts |
 | Score (satisfaction) | share scoring 4 or 5 | all five shares | bars of shares |
 
-> **A summary always carries** the number of values it rests on and what was left out: here the 2,577 stays with no stated spend, most of them day visits.
+> **A summary carries its n** and what was left out.
 
 #### [day1#check-summary] Which sentence goes into the report?
 
@@ -521,9 +524,9 @@ Choose centre and spread measures for four skewed variables (spend, nights, book
 
 *Day 1*
 
-- **The question comes first.** Unit of observation, variables, comparison, and whether you are exploring or confirming. A plan that passes a checklist before any chart.
-- **Profile, then log.** Grain, types, missing values, ranges, categories, coverage. Each issue with its rows and a decision someone can dispute.
-- **Shape before summary.** Look at the distribution, then choose the centre and the spread that describe it. Always with the number of values and what was left out.
+- **The question comes first.** Unit, variables, comparison, kind: a plan checked before any chart.
+- **Profile, then log.** Six checks; each issue logged with its rows and a decision.
+- **Shape before summary.** The distribution first, then the centre and spread that describe it, with n.
 
 #### [day1#next] Relationships and time
 
@@ -532,4 +535,3 @@ Choose centre and spread measures for four skewed variables (spend, nights, book
 Two variables at once, counts against rates, three years of monthly arrivals, and a total that says the opposite of its parts.
 
 - Keep your plan from lab 1.1 at hand: Day 2 answers questions 2 to 5.
-- Every lab starts from the supplied tables. Nothing from today's notebooks is needed.

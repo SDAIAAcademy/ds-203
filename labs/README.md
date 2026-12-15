@@ -1,6 +1,6 @@
 # Exploratory Analysis and Visualisation: labs
 
-Sixteen 25-minute labs on the data of one fictional organisation, Tilal Regional Tourism Board, a pre-work notebook, the capstone brief and the follow-up task. All data is synthetic and generated with a fixed seed. No lab calls or downloads a model; everything runs on a laptop CPU or in Google Colab.
+Sixteen 25-minute labs on the data of one fictional organisation, a regional tourism board (the case organisation), plus a pre-work notebook, the capstone brief and the follow-up task. All data is synthetic and generated with a fixed seed. No lab calls or downloads a model; everything runs on a laptop CPU or in Google Colab.
 
 ## Quick start
 
@@ -37,13 +37,13 @@ Run `00_setup_check.ipynb` first. It imports the libraries, reads the six tables
 | Day 4 | Session 1 · Could it be chance | [`D4_1_chance_checks.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_1_chance_checks.ipynb) |
 | Day 4 | Session 2 · Showing uncertainty | [`D4_2_intervals_caption.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_2_intervals_caption.ipynb) |
 | Day 4 | Session 3 · The traps of exploring | [`D4_3_count_comparisons.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_3_count_comparisons.ipynb) |
-| Day 4 | Session 4 · A report that reruns | [`D4_4_report_reruns.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_4_report_reruns.ipynb) |
+| Day 4 | Session 4 · Segments without labels | [`D4_4_visitor_segments.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_4_visitor_segments.ipynb) |
 | Capstone | The brief, the rubric and three unseen datasets | [`capstone/README.md`](capstone/README.md) |
 | After the course | The follow-up task | [`followup/README.md`](followup/README.md) |
 
 ## How a lab works
 
-- Every lab starts from the **supplied tables**, read through the helper module `tilal.py` (`import tilal as U`). Nothing from an earlier notebook is needed, so a lab that was not finished does not block the next one.
+- Every lab starts from the **supplied tables**, read through the helper module `tourism.py` (`import tourism as U`). Nothing from an earlier notebook is needed, so a lab that was not finished does not block the next one.
 - An exercise is a function to complete. Until it is written, the cells after it use the **reference result** from `data/reference/` and say so, so the notebook always runs to the end.
 - Each exercise is followed by a check that prints ✅ or ❌ with a reason. Chart exercises are checked by reading the chart's specification, so different code that draws the same chart passes.
 - Every lab ends with a written reading of two sentences: what the chart shows and what it does not. It is written without an assistant.
@@ -60,6 +60,7 @@ Run `00_setup_check.ipynb` first. It imports the libraries, reads the six tables
 | `occupancy.csv.gz` | one hotel on one day | 43,840 |
 | `survey.csv` | one visitor's survey response | 6,000 |
 | `complaints.csv` | one complaint | 2,418 |
+| `pass_holders.csv` | one holder of the visitor pass in 2025 (lab 4.4) | 4,000 |
 
 Also in `data/`: `brief.md` (the director's brief), `data_dictionary.json`, `labels.json` (Arabic and English texts for charts), `publication_rule.json` (the board's rule for small cells), `claims.json` and `past_findings.json` (Day 4).
 
@@ -67,7 +68,7 @@ Also in `data/`: `brief.md` (the director's brief), `data_dictionary.json`, `lab
 
 ## The tutor
 
-`tutor_instruction.md` is the instruction for a tutoring assistant named Bawsala. Paste it into an assistant the Academy has approved. It hints one step at a time at plotting and dataframe syntax, and it does not write a chart or a reading for you.
+`tutor_instruction.md` is the instruction for a hint-only tutoring assistant. Paste it into an assistant the Academy has approved. It hints one step at a time at plotting and dataframe syntax, and it does not write a chart or a reading for you.
 
 ## Editing the labs
 

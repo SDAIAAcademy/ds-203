@@ -2,9 +2,9 @@
   "v": 1,
   "engine": "1.0.3",
   "build": {
-    "at": "2026-12-14T18:27:43Z",
-    "version": "2027.2.0",
-    "commit": "f18e2a7"
+    "at": "2026-12-15T08:39:06Z",
+    "version": "2027.3.0",
+    "commit": "9c1158d"
   },
   "lang": "en",
   "dir": "ltr",
@@ -32,8 +32,8 @@
       "id": "the-board",
       "n": 3,
       "session": 0,
-      "title": "Tilal Regional Tourism Board: three years, six tables",
-      "text": "The case study Tilal Regional Tourism Board: three years, six tables 9 visitor sites in a highland region 150,000 ticket sales, 2023 to 2025 40,000 visitor stays in the register 6,000 survey responses, Arabic and English You work as the board's junior analyst. The director wrote the brief. The sites and ticketing manager runs the sites and their ticket sales, the accommodation liaison collects the hotels' occupancy returns, the visitor experience lead owns the survey and the complaints log, the communications officer drew the charts of last year's report, and the data protection officer owns the publication rule. The board, its people and every record are fictional and generated with a fixed seed.",
+      "title": "A regional tourism board: three years, six tables",
+      "text": "The case study A regional tourism board: three years, six tables 9 visitor sites in a highland region 150,000 ticket sales, 2023 to 2025 40,000 visitor stays in the register 6,000 survey responses, Arabic and English You work as the board's junior analyst for the director. Each table has an owner, named by role. The board, its people and every record are fictional, generated with a fixed seed.",
       "href": "../slides/day1.html#the-board"
     },
     {
@@ -42,7 +42,7 @@
       "n": 4,
       "session": 0,
       "title": "Question, chart, reading: in that order, every time",
-      "text": "The method of this course Question, chart, reading: in that order, every time 1 · Ask a question with a unit and a comparison → 2 · Look with a chart and a summary that fit the variable → 3 · Write two sentences: what it shows, what it does not → 4 · Check could it be chance, and does it rerun Part of the course Assistant Supervised quizzes, and the first draft of every chart reading Off Plotting and dataframe syntax in the labs A tutor that hints one step at a time and writes no chart for you The capstone Free; assisted charts and sentences are marked and defended live",
+      "text": "The method of this course Question, chart, reading: in that order, every time 1 · Ask a question with a unit and a comparison → 2 · Look with a chart and a summary that fit the variable → 3 · Write two sentences: what it shows, what it does not → 4 · Check could it be chance Part of the course Assistant Supervised quizzes, and the first draft of every chart reading Off Plotting and dataframe syntax in the labs A tutor that hints one step at a time The capstone Free, marked and defended live",
       "href": "../slides/day1.html#how-the-course-works"
     },
     {
@@ -51,7 +51,7 @@
       "n": 5,
       "session": 0,
       "title": "One notebook proves the setup; three rules govern the data",
-      "text": "Before the first lab One notebook proves the setup; three rules govern the data Setup check Open 00_setup_check.ipynb in Colab or locally and run all cells. It imports the libraries, reads the six tables and draws one chart. uv sync uv run jupyter lab Handled as personal data The data is synthetic and is still handled as the board would handle the real thing: stays and hotels appear only under pseudonymised keys no chart singles out one visitor or one hotel small groups are not published, and a rate travels with its denominator",
+      "text": "Before the first lab One notebook proves the setup; three rules govern the data Setup check Run all cells of 00_setup_check.ipynb in Colab or locally. uv sync uv run jupyter lab Handled as personal data Synthetic, and handled as the real thing: stays and hotels appear only under pseudonymised keys no chart singles out one visitor or one hotel small groups are not published, and a rate travels with its denominator",
       "href": "../slides/day1.html#setup-and-data-rules"
     },
     {
@@ -69,7 +69,7 @@
       "n": 7,
       "session": 1,
       "title": "Five asks, none of them answerable as written",
-      "text": "What the director sent Five asks, none of them answerable as written The directorWho is actually coming, and do they stay? I keep hearing that our visitors \"pop in and leave\". The directorThe visitor experience team logged a lot of complaints about the Cable Car. Is that our problem site? The directorSatisfaction went down last year. Why, and whose fault is it? The trap. Open the data now and you will chart whatever is easiest to chart, then call it the answer.",
+      "text": "What the director sent Five asks, none of them answerable as written The directorWho is actually coming, and do they stay? I keep hearing that our visitors \"pop in and leave\". The directorThe visitor experience team logged a lot of complaints about the Cable Car. Is that our problem site? The trap. Open the data now and you will chart whatever is easiest to chart, then call it the answer.",
       "href": "../slides/day1.html#the-brief"
     },
     {
@@ -78,7 +78,7 @@
       "n": 8,
       "session": 1,
       "title": "An answerable question names four things",
-      "text": "The tool of this session An answerable question names four things Part It says Ask 3, rewritten Unit of observation what one row is one complaint; one ticket sale Variables which columns are used site; tickets in the sale Comparison what is set against what complaints per thousand visitors, by site Kind exploring, or testing a claim fixed in advance exploratory The test. Could a colleague answer it without phoning you? \"How many complaints per thousand visitors does each site receive?\" passes. \"Is it our problem site?\" does not.",
+      "text": "The tool of this session An answerable question names four things Part It says Ask 3, rewritten Unit of observation what one row is one complaint; one ticket sale Variables which columns are used site; tickets in the sale Comparison what is set against what complaints per thousand visitors, by site Kind exploring, or testing a claim fixed in advance exploratory The test: could a colleague answer it without phoning you?",
       "href": "../slides/day1.html#anatomy-of-a-question"
     },
     {
@@ -87,7 +87,7 @@
       "n": 9,
       "session": 1,
       "title": "\"Visitors\" is a different thing in every table",
-      "text": "What one row is \"Visitors\" is a different thing in every table Table One row is Rows arrivals one origin market in one month 180 tickets one ticket sale at one site 150,000 stays one visiting party's stay in the region 40,000 occupancy one hotel on one day 43,840 survey one visitor's response after a site visit 6,000 complaints one complaint 2,418 Counting rows counts units: 40,000 stays are parties, not people. Two tables meet only after both are brought to one unit, such as the week.",
+      "text": "What one row is \"Visitors\" is a different thing in every table Table One row is Rows arrivals one origin market in one month 180 tickets one ticket sale at one site 150,000 stays one visiting party's stay 40,000 occupancy one hotel on one day 43,840 survey one survey response 6,000 complaints one complaint 2,418 Counting rows counts units: 40,000 stays are parties, not people. Two tables meet only after both are brought to one unit, such as the week.",
       "href": "../slides/day1.html#unit-of-observation"
     },
     {
@@ -96,7 +96,7 @@
       "n": 10,
       "session": 1,
       "title": "Exploring finds questions; confirming answers one fixed in advance",
-      "text": "Two kinds of work Exploring finds questions; confirming answers one fixed in advance Exploratory You look at the data to see what is there Many cuts, many charts, the choice made after looking Output: patterns worth a question Honest wording: \"we saw\", \"in this data\" Confirmatory The comparison was written down before the data was seen One planned analysis on data not used to find the pattern Output: evidence for or against a claim Honest wording: \"the test planned in advance showed\" Why a found pattern needs a fresh test. The data that suggested a pattern cannot also confirm it: you chose the pattern because it stood out there.",
+      "text": "Two kinds of work Exploring finds questions; confirming answers one fixed in advance Exploratory You look at the data to see what is there Many cuts, many charts, the choice made after looking Confirmatory The comparison was written down before the data was seen One planned analysis on data not used to find the pattern Why a found pattern needs a fresh test. The data that suggested a pattern cannot also confirm it: you chose the pattern because it stood out there.",
       "href": "../slides/day1.html#exploratory-or-confirmatory"
     },
     {
@@ -105,7 +105,7 @@
       "n": 11,
       "session": 1,
       "title": "The plan is a table, and it passes a checklist",
-      "text": "One page before any chart The plan is a table, and it passes a checklist {\"question\": \"How many complaints per thousand visitors does each site receive over the three years?\", \"table\": \"complaints\", \"also\": [\"tickets\"], \"unit\": \"one complaint logged by the visitor experience team\", \"variables\": [\"site\", \"tickets\"], \"comparison\": \"complaints per thousand visitors by site, with the count and the visitors beside it\", \"kind\": \"exploratory\"} The checklist rejects a question with a word nobody can measure, a unit that is not the table's, fewer than two variables, or no comparison. It does not judge whether the question is interesting. That stays with you and the director.",
+      "text": "One page before any chart The plan is a table, and it passes a checklist {\"question\": \"How many complaints per thousand visitors does each site receive over the three years?\", \"table\": \"complaints\", \"also\": [\"tickets\"], \"unit\": \"one complaint logged by the visitor experience team\", \"variables\": [\"site\", \"tickets\"], \"comparison\": \"complaints per thousand visitors by site, with the count and the visitors beside it\", \"kind\": \"exploratory\"} The checklist rejects a question with a word nobody can measure, a unit that is not the table's, fewer than two variables, or no comparison.",
       "href": "../slides/day1.html#the-plan"
     },
     {
@@ -123,7 +123,7 @@
       "n": 13,
       "session": 1,
       "title": "Which rewrite can be answered?",
-      "text": "Checkpoint Which rewrite can be answered? The director asks: \"Did the festivals bring people, or would they have come anyway?\" Which rewrite belongs in the plan? Were the festivals successful for the region? How many arrivals were recorded in the festival months? By how much did arrivals in each festival month exceed the baseline for that month of the year? Did the festivals cause visitors to choose Tilal over other regions?",
+      "text": "Checkpoint Which rewrite can be answered? The director asks: \"Did the festivals bring people, or would they have come anyway?\" Which rewrite belongs in the plan? Were the festivals successful for the region? How many arrivals were recorded in the festival months? By how much did arrivals in each festival month exceed the baseline for that month of the year? Did the festivals cause visitors to choose this region over other regions?",
       "href": "../slides/day1.html#check-question"
     },
     {
@@ -168,7 +168,7 @@
       "n": 18,
       "session": 2,
       "title": "40,600 rows hold 40,000 stays",
-      "text": "Lab 1.2, step 1 40,600 rows hold 40,000 stays 40,600 rows in the export 40,000 distinct stay keys 600 rows that repeat an earlier row in every column Every repeated key is an exact copy: a double entry, safe to drop. Had the copies differed in any column, the repair would be the owner's decision, not yours. Left in, the copies make every count 1.5% too high and nothing looks wrong.",
+      "text": "Lab 1.2, step 1 40,600 rows hold 40,000 stays 40,600 rows in the export 40,000 distinct stay keys 600 exact duplicate rows Every repeated key is an exact copy: a double entry, safe to drop. Had the copies differed in any column, the repair would be the owner's decision, not yours. Left in, the copies make every count 1.5% too high and nothing looks wrong.",
       "href": "../slides/day1.html#grain-and-key"
     },
     {
@@ -186,7 +186,7 @@
       "n": 20,
       "session": 2,
       "title": "A code that poses as a number moves every summary",
-      "text": "Lab 1.2, step 3 A code that poses as a number moves every summary 11.26 mean nights with the 320 rows of 999 left in 3.30 mean nights without them 999 means \"not recorded\". It is in 0.8% of the rows and more than triples the mean. One market is stored as Gulf, GCC and gulf with a trailing space: 586 stays would fall out of any group-by. 14 stays arrive in 2032. Look at the smallest and the largest value of every column , and at every distinct value of a category with few of them.",
+      "text": "Lab 1.2, step 3 A code that poses as a number moves every summary 11.26 mean nights with the 320 rows of 999 left in 3.30 mean nights without them 999 means \"not recorded\". It is in 0.8% of the rows and more than triples the mean. One market is stored as Gulf, GCC and gulf with a trailing space: 586 stays would fall out of any group-by. 14 stays arrive in 2032. Read the minimum, the maximum and the distinct values of every column.",
       "href": "../slides/day1.html#impossible-values"
     },
     {
@@ -195,7 +195,7 @@
       "n": 21,
       "session": 2,
       "title": "An issue log holds evidence and a decision someone can dispute",
-      "text": "The output of a profile An issue log holds evidence and a decision someone can dispute Issue Rows Decision Rows that repeat an earlier row in every column 600 drop the copies Nights is 999 where the length was not recorded 320 set to missing The Gulf market under three spellings 586 recode to one spelling Spend missing, mostly for day visits 2,577 keep and report the share Arrival dates in 2032 14 set to missing; ask the owner The log travels with every chart made from the table. The supplied clean register, U.stays(), applies exactly these decisions, and every later lab starts from it.",
+      "text": "The output of a profile An issue log holds evidence and a decision someone can dispute Issue Rows Decision Exact duplicate rows 600 drop the copies Nights coded 999 (not recorded) 320 set to missing The Gulf market under three spellings 586 recode to one spelling Spend missing, mostly for day visits 2,577 keep and report the share Arrival dates in 2032 14 set to missing; ask the owner U.stays() applies these decisions; every later lab starts from it.",
       "href": "../slides/day1.html#issue-log"
     },
     {
@@ -240,7 +240,7 @@
       "n": 26,
       "session": 3,
       "title": "The bin width decides what a histogram can show",
-      "text": "The one choice a histogram has The bin width decides what a histogram can show Too wide Bins of 7 nights put 13,205 of the 17,367 stays from other regions into the first bar. Two humps become one. Fitted to the variable Nights is a count: one bin per night. Spend spans three orders of magnitude: equal steps on a log scale. Too narrow Bins of 10 riyals of spend leave a handful of stays in each bar: the shape drowns in noise. Try two or three widths and keep the one where the shape stops changing. Say the width in the axis title or the caption.",
+      "text": "The one choice a histogram has The bin width decides what a histogram can show Too wide Bins of 7 nights put 13,205 of the 17,367 stays from other regions into the first bar. Two humps become one. Fitted to the variable Nights is a count: one bin per night. Spend spans three orders of magnitude: equal steps on a log scale. Too narrow Bins of 10 riyals leave a handful of stays per bar: noise. Try two or three widths ; state the one you keep.",
       "href": "../slides/day1.html#bin-width"
     },
     {
@@ -249,7 +249,7 @@
       "n": 27,
       "session": 3,
       "title": "To compare groups of unequal size, compare shares",
-      "text": "Lab 1.3, step 2 To compare groups of unequal size, compare shares Counts would show the size of each market, not its shape. 80% of parties from the Tilal region are day visits; none from Europe. \"Other regions\" has two humps with nothing at 4 nights.",
+      "text": "Lab 1.3, step 2 To compare groups of unequal size, compare shares Counts would show the size of each market, not its shape. 80% of parties from this region are day visits; none from Europe. \"Other regions\" has two humps with nothing at 4 nights.",
       "href": "../slides/day1.html#shares-not-counts"
     },
     {
@@ -258,7 +258,7 @@
       "n": 28,
       "session": 3,
       "title": "A box plot draws five numbers and takes one line per group",
-      "text": "Lab 1.3, step 3 A box plot draws five numbers and takes one line per group The same stays as the five histograms. Box: first quartile, median, third quartile. Whiskers: the rest, short of far points. Good for many groups and for comparing middles and spreads. \"Other regions\" and \"Asia\" look alike here: medians 3 and 4, boxes 2 to 6 and 2 to 5.",
+      "text": "Lab 1.3, step 3 A box plot draws five numbers and takes one line per group The same stays as the five histograms. Box: first quartile, median, third quartile. Whiskers reach to 1.5 box lengths; points beyond are drawn singly. Good for many groups and for comparing middles and spreads. \"Other regions\" and \"Asia\" look alike here: medians 3 and 4, boxes 2 to 6 and 2 to 5.",
       "href": "../slides/day1.html#box-plot"
     },
     {
@@ -267,7 +267,7 @@
       "n": 29,
       "session": 3,
       "title": "The box cannot show two humps",
-      "text": "Lab 1.3, step 4 The box cannot show two humps Nights, \"Other regions\" 1 2 3 4 5 6 7 8 9 Share of stays 15% 31% 16% 0% 4% 10% 10% 7% 4% 63% of these stays last 1 to 3 nights and 37% last 5 or more. None lasts 4. The median, 3 nights, belongs to the short trips only. The box, 2 to 6, runs straight across the valley. The box plot is not wrong. It was asked \"what kinds of trip are there\" and answers \"where is the middle half\".",
+      "text": "Lab 1.3, step 4 The box cannot show two humps Nights, \"Other regions\" 1 2 3 4 5 6 7 8 9 Share of stays 15% 31% 16% 0% 4% 10% 10% 7% 4% 63% of these stays last 1 to 3 nights and 37% last 5 or more. None lasts 4. The median, 3 nights, belongs to the short trips only. The box, 2 to 6, runs straight across the valley.",
       "href": "../slides/day1.html#what-the-box-hides"
     },
     {
@@ -276,7 +276,7 @@
       "n": 30,
       "session": 3,
       "title": "Smooth curves and small groups both invent detail",
-      "text": "Two cautions Smooth curves and small groups both invent detail Density curves A density plot is a smoothed histogram with a bandwidth in place of a bin width. It overlays well, and it draws mass where no value can be: below zero nights, between whole nights. For counts and scores, prefer bars. Small groups A histogram of 40 values has bumps that mean nothing. Read a group's size before its shape: Europe has 2,166 stays here, one site in one month may have a dozen. Responsible use. A point drawn for one extreme party can single out an identifiable visitor. Show far points only where a group is large, or summarise them.",
+      "text": "Two cautions Smooth curves and small groups both invent detail Density curves A smoothed histogram. It overlays well, and draws mass where no value can be: below zero nights, between whole nights. Small groups A histogram of 40 values has bumps that mean nothing. Read a group's size before its shape. Responsible use. A point drawn for one extreme party can single out an identifiable visitor. Show far points only where a group is large, or summarise them.",
       "href": "../slides/day1.html#density-and-small-groups"
     },
     {
@@ -326,8 +326,17 @@
     },
     {
       "deck": "day1",
-      "id": "log-scale",
+      "id": "iqr-flags",
       "n": 36,
+      "session": 4,
+      "title": "A far point is a flag to check, not a row to delete",
+      "text": "The quartiles again: the 1.5 × IQR rule A far point is a flag to check, not a row to delete Spend per party Riyal scale Log scale Fences below 0 and above 7,625 39 and 49,130 riyals Parties beyond them 2,880 (7.7%) 94 Upper fence: Q3 + 1.5 × IQR = 3,392.5 + 1.5 × 2,821.5 ≈ 7,625. On a long tail the raw rule flags ordinary long stays: median 8 nights.",
+      "href": "../slides/day1.html#iqr-flags"
+    },
+    {
+      "deck": "day1",
+      "id": "log-scale",
+      "n": 37,
       "session": 4,
       "title": "Variables that multiply are symmetric on a log scale",
       "text": "Lab 1.4, step 3 Variables that multiply are symmetric on a log scale Spend per party, equal steps on a log scale. Spend is nights times party size times a daily rate. On a log scale, equal distances are equal ratios. Geometric mean 1,344 riyals: near the median 1,498, half the mean 2,736.",
@@ -336,34 +345,34 @@
     {
       "deck": "day1",
       "id": "zero-heavy",
-      "n": 37,
+      "n": 38,
       "session": 4,
       "title": "A zero-heavy variable needs two numbers",
-      "text": "Lab 1.4, step 4 A zero-heavy variable needs two numbers 36% of parties did not book at all: lead time 0 14 days median lead of those who booked 6 days median of everyone, which describes neither group Two populations share one column: walk-ins and bookers. First the share at zero, then a summary of the rest. The same shape: spend on tickets among all residents, complaints per visitor, days absent.",
+      "text": "Lab 1.4, step 4 A zero-heavy variable needs two numbers 36% of parties did not book at all: lead time 0 14 days median lead of those who booked 6 days median of everyone, which describes neither group Two populations share one column: walk-ins and bookers. First the share at zero, then a summary of the rest.",
       "href": "../slides/day1.html#zero-heavy"
     },
     {
       "deck": "day1",
       "id": "scores-need-shares",
-      "n": 38,
+      "n": 39,
       "session": 4,
       "title": "A score from 1 to 5 is summarised by shares",
-      "text": "Lab 1.4, step 5 A score from 1 to 5 is summarised by shares 5 39.2% 4 38.3% 3 18.1% 2 4.1% 1 0.4% \"77% score 4 or 5\" is a sentence a board can repeat. \"Mean 4.12\" hides whether the rest are at 3 or at 1. A mean of scores assumes the step from 4 to 5 equals the step from 1 to 2. It is still used to compare groups, as Day 2 will; show the shares beside it.",
+      "text": "Lab 1.4, step 5 A score from 1 to 5 is summarised by shares 5 39.2% 4 38.3% 3 18.1% 2 4.1% 1 0.4% \"77% score 4 or 5\" is a sentence a board can repeat. \"Mean 4.12\" hides whether the rest are at 3 or at 1. A mean of scores assumes equal steps between scores; show the shares beside it.",
       "href": "../slides/day1.html#scores-need-shares"
     },
     {
       "deck": "day1",
       "id": "summary-carries-n",
-      "n": 39,
+      "n": 40,
       "session": 4,
       "title": "Every question gets a chart, a summary and two sentences",
-      "text": "The evidence for outcome 3 Every question gets a chart, a summary and two sentences Shape Centre Spread Chart Long right tail (spend) median, or geometric mean quartiles histogram on a log scale Count with humps (nights) median, with the share in each hump shares by range bars, one per value Zero-heavy (booking lead) share of zeros, median of the rest quartiles of the rest two parts Score (satisfaction) share scoring 4 or 5 all five shares bars of shares A summary always carries the number of values it rests on and what was left out: here the 2,577 stays with no stated spend, most of them day visits.",
+      "text": "The evidence for outcome 3 Every question gets a chart, a summary and two sentences Shape Centre Spread Chart Long right tail (spend) median, or geometric mean quartiles histogram on a log scale Count with humps (nights) median, with the share in each hump shares by range bars, one per value Zero-heavy (booking lead) share of zeros, median of the rest quartiles of the rest two parts Score (satisfaction) share scoring 4 or 5 all five shares bars of shares A summary carries its n and what was left out.",
       "href": "../slides/day1.html#summary-carries-n"
     },
     {
       "deck": "day1",
       "id": "check-summary",
-      "n": 40,
+      "n": 41,
       "session": 4,
       "title": "Which sentence goes into the report?",
       "text": "Checkpoint Which sentence goes into the report? A museum records minutes spent inside by each visitor. 45% of the records show 0 minutes because those visitors used only the cafe. The others stay a median of 70 minutes. Which summary is honest? Visitors spend a mean of 41 minutes in the museum 45% of visitors use only the cafe; the others stay a median of 70 minutes The median visitor spends 25 minutes in the museum Museum visitors stay a median of 70 minutes inside",
@@ -372,7 +381,7 @@
     {
       "deck": "day1",
       "id": "lab-1-4",
-      "n": 41,
+      "n": 42,
       "session": 4,
       "title": "Centre and spread for four variables",
       "text": "Lab 1.4 · 25 min Centre and spread for four variables Choose centre and spread measures for four skewed variables (spend, nights, booking lead time, satisfaction) and say what each summary leaves out. D1_4_centre_spread.ipynb Mean and median of the four variables, and the gap between them 5 min Spread: standard deviation against quartiles 5 min Spend on a log scale: the geometric mean 5 min A zero-heavy variable needs two numbers 4 min A score from 1 to 5 needs shares 3 min Choose and write the reading 3 min ✱ Stretch: Remove the top 1% of spend and see which summaries move",
@@ -381,19 +390,19 @@
     {
       "deck": "day1",
       "id": "wrap-up",
-      "n": 42,
+      "n": 43,
       "session": 4,
       "title": "Three things to keep",
-      "text": "Day 1 Three things to keep The question comes first Unit of observation, variables, comparison, and whether you are exploring or confirming. A plan that passes a checklist before any chart. Profile, then log Grain, types, missing values, ranges, categories, coverage. Each issue with its rows and a decision someone can dispute. Shape before summary Look at the distribution, then choose the centre and the spread that describe it. Always with the number of values and what was left out.",
+      "text": "Day 1 Three things to keep The question comes first Unit, variables, comparison, kind: a plan checked before any chart. Profile, then log Six checks; each issue logged with its rows and a decision. Shape before summary The distribution first, then the centre and spread that describe it, with n.",
       "href": "../slides/day1.html#wrap-up"
     },
     {
       "deck": "day1",
       "id": "next",
-      "n": 43,
+      "n": 44,
       "session": 4,
       "title": "Relationships and time",
-      "text": "Day 2 Relationships and time Two variables at once, counts against rates, three years of monthly arrivals, and a total that says the opposite of its parts. Keep your plan from lab 1.1 at hand: Day 2 answers questions 2 to 5. Every lab starts from the supplied tables. Nothing from today's notebooks is needed.",
+      "text": "Day 2 Relationships and time Two variables at once, counts against rates, three years of monthly arrivals, and a total that says the opposite of its parts. Keep your plan from lab 1.1 at hand: Day 2 answers questions 2 to 5.",
       "href": "../slides/day1.html#next"
     },
     {
@@ -438,7 +447,7 @@
       "n": 5,
       "session": 1,
       "title": "Two tables relate only at one unit of observation",
-      "text": "Before two variables can meet Two tables relate only at one unit of observation tickets 150,000 sales, summed to tickets per day + occupancy 43,840 hotel-days, rooms sold over rooms → one table 43,840 rows: a hotel, a day, its occupancy, the day's tickets Bring each table to the unit of the answer, then join. Count the rows before and after. More rows: something was repeated. Fewer: something was dropped. The day's ticket total is repeated on 40 hotels. That is intended, and it has a consequence you will see.",
+      "text": "Before two variables can meet Two tables relate only at one unit of observation tickets 150,000 sales, summed to tickets per day + occupancy 43,840 hotel-days, rooms sold over rooms → one table 43,840 rows: a hotel, a day, its occupancy, the day's tickets Bring each table to the unit of the answer, then join. Count the rows before and after. More rows: something was repeated. Fewer: something was dropped.",
       "href": "../slides/day2.html#one-unit-first"
     },
     {
@@ -447,7 +456,7 @@
       "n": 6,
       "session": 1,
       "title": "43,840 opaque points draw a block, not a relation",
-      "text": "The first attempt 43,840 opaque points draw a block, not a relation Every point is there. Nothing can be read. A scatter plot shows each unit as a point. Past a few thousand, points hide points. The block says only where data exists: 152 to 836 tickets a day, 0 to 100% of rooms. Overplotting hides density, and density is the message.",
+      "text": "The first attempt 43,840 opaque points draw a block, not a relation Every point is there. Nothing can be read. A scatter plot shows each unit as a point. Past a few thousand, points hide points. Overplotting hides density, and density is the message.",
       "href": "../slides/day2.html#overplotting"
     },
     {
@@ -456,7 +465,7 @@
       "n": 7,
       "session": 1,
       "title": "Transparency turns overlap into darkness",
-      "text": "Repair 1 · Lab 2.1, step 2 Transparency turns overlap into darkness The same points at opacity 0.04. A dark band now rises from left to right. The horizontal stripes are banding: a hotel of 8 rooms can only be 0, 1/8, 2/8 … full, nine possible values. Banding is a feature of the unit, not of tourism. Name it so that nobody explains it. alt.Chart(hd).mark_circle(size=8, opacity=0.04).encode(x=\"tickets_day:Q\", y=\"rate:Q\")",
+      "text": "Repair 1 · Lab 2.1, step 2 Transparency turns overlap into darkness The same points at opacity 0.04. A dark band now rises from left to right. The horizontal stripes are banding: a hotel of 8 rooms can only be 0, 1/8, 2/8 … full, nine possible values. alt.Chart(hd).mark_circle(size=8, opacity=0.04).encode(x=\"tickets_day:Q\", y=\"rate:Q\")",
       "href": "../slides/day2.html#transparency"
     },
     {
@@ -465,7 +474,7 @@
       "n": 8,
       "session": 1,
       "title": "Bin both axes and colour by count",
-      "text": "Repair 2 · Lab 2.1, step 3 Bin both axes and colour by count A histogram in two dimensions. Each cell counts the hotel-days that fall in it. The count goes to colour. It works for a million points as well as for forty thousand. It shows where the points are. It does not yet say how much occupancy rises.",
+      "text": "Repair 2 · Lab 2.1, step 3 Bin both axes and colour by count A histogram in two dimensions. Each cell counts the hotel-days that fall in it. The count goes to colour. It shows where the points are. It does not yet say how much occupancy rises.",
       "href": "../slides/day2.html#binned-heatmap"
     },
     {
@@ -488,17 +497,26 @@
     },
     {
       "deck": "day2",
-      "id": "what-a-relation-does-not-say",
+      "id": "correlation-is-straight",
       "n": 11,
       "session": 1,
+      "title": "A correlation near zero can hide a strong relation",
+      "text": "A parallel example: one viewpoint, 365 days A correlation near zero can hide a strong relation Synthetic data, not one of the case tables. r = −0.05, yet visitors double from cold days to mild ones and fall by more than half in the heat. The coefficient measures straight-line association only. Draw the points before quoting r.",
+      "href": "../slides/day2.html#correlation-is-straight"
+    },
+    {
+      "deck": "day2",
+      "id": "what-a-relation-does-not-say",
+      "n": 12,
+      "session": 1,
       "title": "A relation between two series is not yet a reason",
-      "text": "The second sentence of the reading A relation between two series is not yet a reason Summer raises ticket sales. Summer raises hotel bookings. Festivals do the same, in October and February. Two series that share a calendar move together whether or not one feeds the other. What the reading may say \"Weeks with more ticket sales are weeks with fuller hotels (0.70 across 156 weeks). Both rise in summer and at festivals, so the data does not show that site visits fill hotels.\"",
+      "text": "The second sentence of the reading A relation between two series is not yet a reason Summer raises ticket sales. Summer raises hotel bookings. Two series that share a calendar move together whether or not one feeds the other. What the reading may say \"Weeks with more ticket sales are weeks with fuller hotels (0.70 across 156 weeks). Both rise in summer and at festivals, so the data does not show that site visits fill hotels.\"",
       "href": "../slides/day2.html#what-a-relation-does-not-say"
     },
     {
       "deck": "day2",
       "id": "check-two-variables",
-      "n": 12,
+      "n": 13,
       "session": 1,
       "title": "Which picture, and which number?",
       "text": "Checkpoint Which picture, and which number? A transport authority has 2 million trips, each with distance and fare. An analyst wants to show how fare rises with distance. What should the first chart be? A scatter plot of every trip, so that no trip is left out A scatter plot of 200 trips picked at random from the file The correlation of fare and distance, printed as one figure A binned heatmap of the trips, then the median fare by distance band",
@@ -507,7 +525,7 @@
     {
       "deck": "day2",
       "id": "lab-2-1",
-      "n": 13,
+      "n": 14,
       "session": 1,
       "title": "Occupancy against ticket sales",
       "text": "Lab 2.1 · 25 min Occupancy against ticket sales Plot hotel occupancy against ticket sales for 43,840 hotel-days, first as a solid block, then with transparency, a binned heatmap and binned medians. D2_1_occupancy_tickets.ipynb Join hotel-days to daily ticket sales 4 min A scatter with transparency 5 min Bin both axes: a heatmap of counts 6 min Median occupancy by level of ticket sales 5 min One number at two units: hotel-days and weeks 3 min Write the reading 2 min ✱ Stretch: Colour the binned medians by weekend and weekday",
@@ -516,7 +534,7 @@
     {
       "deck": "day2",
       "id": "s2",
-      "n": 14,
+      "n": 15,
       "session": 2,
       "title": "Counts, rates and denominators",
       "text": "Session 2 Counts, rates and denominators Convert counts to rates with a denominator that fits the question Compare a ranking by count with a ranking by rate Colour a map by a rate on its exposure, not by a count Mark the cells of a table that a publication rule holds back 02",
@@ -525,34 +543,34 @@
     {
       "deck": "day2",
       "id": "counts-rank-size",
-      "n": 15,
+      "n": 16,
       "session": 2,
       "title": "A ranking by count is mostly a ranking by size",
-      "text": "Ask 3 of the brief A ranking by count is mostly a ranking by size Site Complaints Visitors Cable Car 599 100,822 Souq Walk 394 77,599 Tilal Fort 296 53,558 Wadi Trail 243 21,408 Terrace Farms 167 12,083 \"A lot of complaints about the Cable Car\": 599 of 2,418, a quarter of the log. It also receives a quarter of all visitors. The count answers \"where is the workload?\". It does not answer \"where does a visit go wrong most often?\".",
+      "text": "Ask 3 of the brief A ranking by count is mostly a ranking by size Site Complaints Visitors Cable Car 599 100,822 Souq Walk 394 77,599 Upland Fort 296 53,558 Wadi Trail 243 21,408 Terrace Farms 167 12,083 \"A lot of complaints about the Cable Car\": 599 of 2,418, a quarter of the log. It also receives a quarter of all visitors. A count answers \"where is the workload?\", not \"where does a visit go wrong?\".",
       "href": "../slides/day2.html#counts-rank-size"
     },
     {
       "deck": "day2",
       "id": "choose-a-denominator",
-      "n": 16,
+      "n": 17,
       "session": 2,
       "title": "The denominator is whoever could have produced the event",
-      "text": "The choice that decides the answer The denominator is whoever could have produced the event Question Rate Denominator Where does a visit go wrong most often? complaints per thousand visitors tickets sold at the site Which market complains most readily? complaints per thousand visitors of that origin tickets sold to that origin Is the queue the issue on busy days? queue complaints per thousand visitors, by day tickets sold that day Per thousand, so that the reader sees numbers like 5.9, not 0.0059. A rate travels with its two parts: 599 of 100,822.",
+      "text": "The choice that decides the answer The denominator is whoever could have produced the event Question Rate Denominator Where does a visit go wrong most often? complaints per thousand visitors tickets sold at the site Which market complains most readily? complaints per thousand visitors of that origin tickets sold to that origin Is the queue the issue on busy days? queue complaints per thousand visitors, by day tickets sold that day A rate travels with its two parts: 599 of 100,822.",
       "href": "../slides/day2.html#choose-a-denominator"
     },
     {
       "deck": "day2",
       "id": "aggregate-then-join",
-      "n": 17,
+      "n": 18,
       "session": 2,
       "title": "Bring each table to the unit of the answer, then join",
-      "text": "Lab 2.2, step 2 Bring each table to the unit of the answer, then join WITH c AS (SELECT site, count(*) AS complaints FROM complaints GROUP BY site), v AS (SELECT site, sum(tickets) AS visitors FROM tickets GROUP BY site) SELECT site, complaints, visitors, 1000.0 * complaints / visitors AS per_thousand FROM c JOIN v USING (site) ORDER BY per_thousand DESC Nine rows in, nine rows out. The totals still read 2,418 complaints and all tickets sold. Joining the raw tables on site pairs every complaint with every sale: millions of rows and a rate that means nothing.",
+      "text": "Lab 2.2, step 2 Bring each table to the unit of the answer, then join WITH c AS (SELECT site, count(*) AS complaints FROM complaints GROUP BY site), v AS (SELECT site, sum(tickets) AS visitors FROM tickets GROUP BY site) SELECT site, complaints, visitors, 1000.0 * complaints / visitors AS per_thousand FROM c JOIN v USING (site) ORDER BY per_thousand DESC Nine rows in, nine rows out. The totals still read 2,418 complaints and all tickets sold. Joining raw tables on site pairs every complaint with every sale.",
       "href": "../slides/day2.html#aggregate-then-join"
     },
     {
       "deck": "day2",
       "id": "two-rankings",
-      "n": 18,
+      "n": 19,
       "session": 2,
       "title": "By rate, the Cable Car is fifth and the smallest site is first",
       "text": "Lab 2.2, step 3 By rate, the Cable Car is fifth and the smallest site is first Complaints per thousand visitors, 2023 to 2025. Cable Car: first by count, fifth by rate (5.9). Terrace Farms: seventh by count, first by rate (13.8), on 167 complaints. Wadi Trail is high on both readings of \"problem\": fourth by count (243), second by rate (11.4).",
@@ -561,7 +579,7 @@
     {
       "deck": "day2",
       "id": "map-of-counts",
-      "n": 19,
+      "n": 20,
       "session": 2,
       "title": "A map coloured by count shows where the visitors are",
       "text": "The same fault on a map A map coloured by count shows where the visitors are A neighbouring region, nine districts as equal tiles. Synthetic data. A choropleth colours each area by one number. Central holds 261 of 714 call-outs (37%) and 43% of the visitor-days. Across the nine districts, call-outs and visitor-days correlate at 0.98. The left map repeats the right one.",
@@ -570,7 +588,7 @@
     {
       "deck": "day2",
       "id": "map-of-rates",
-      "n": 20,
+      "n": 21,
       "session": 2,
       "title": "Colour the rate on the exposure, not the count",
       "text": "Divide, then colour Colour the rate on the exposure, not the count Call-outs per 100,000 visitor-days, 2025. Synthetic data. The base is whoever could have needed a call-out: visitor-days, not residents or square kilometres. Central: first by count, seventh of eight by rate (32). North-West: sixth by count, first by rate: 63 calls on 45,000 visitor-days, 140. South-East: 6 calls; one more moves its rate by a sixth. Grey, with its count.",
@@ -579,25 +597,25 @@
     {
       "deck": "day2",
       "id": "small-cells",
-      "n": 21,
+      "n": 22,
       "session": 2,
       "title": "Cut finer and some of the highest rates rest on the fewest cases",
-      "text": "Lab 2.2, steps 4 and 5 Cut finer and some of the highest rates rest on the fewest cases Site × origin Complaints Visitors Published Terrace Farms × Asia 6 441 withheld Terrace Farms × Europe 4 321 withheld Cloud Lookout × Asia 6 1,769 withheld Honey Museum × Asia 8 2,075 withheld The board's rule: publish a cell only with at least 10 complaints and 1,000 visitors. Four of 45 cells are held back. Two of them, above 12 per thousand on 6 and 4 complaints, would have been among the four highest rates in the table. One more complaint moves a rate built on 4 by a quarter.",
+      "text": "Lab 2.2, steps 4 and 5 Cut finer and some of the highest rates rest on the fewest cases Site × origin Complaints Visitors Published Terrace Farms × Asia 6 441 withheld Terrace Farms × Europe 4 321 withheld Cloud Lookout × Asia 6 1,769 withheld Honey Museum × Asia 8 2,075 withheld The board's rule: publish a cell only with at least 10 complaints and 1,000 visitors. Four of 45 cells are held back; two would have been among the four highest rates.",
       "href": "../slides/day2.html#small-cells"
     },
     {
       "deck": "day2",
       "id": "withheld-is-not-hidden",
-      "n": 22,
+      "n": 23,
       "session": 2,
       "title": "A withheld cell beside a published total can be recovered",
-      "text": "The stretch of lab 2.2 A withheld cell beside a published total can be recovered By subtraction Honey Museum: 139 complaints in total, four origin cells published, one withheld. The fifth is 139 minus the four: 8. What the analyst does marks every cell that fails the rule checks each row and column for a single withheld cell hands the table to the person who owns the rule Where this continues. Second-cell suppression, differencing between releases and the classification of outputs are taught in DS-207. Here you learn to see the problem and to mark the cells.",
+      "text": "The stretch of lab 2.2 A withheld cell beside a published total can be recovered By subtraction Honey Museum: 139 complaints in total, four origin cells published, one withheld. The fifth is 139 minus the four: 8. What the analyst does marks every cell that fails the rule checks each row and column for a single withheld cell hands the table to the person who owns the rule Where this continues: second-cell suppression and output checks are DS-207.",
       "href": "../slides/day2.html#withheld-is-not-hidden"
     },
     {
       "deck": "day2",
       "id": "check-rates",
-      "n": 23,
+      "n": 24,
       "session": 2,
       "title": "Which sentence can be printed?",
       "text": "Checkpoint Which sentence can be printed? A city logs 420 pothole reports in District A (300 km of road) and 150 in District B (60 km of road). The mayor asks where the roads are worse. What do you report? District B: 2.5 reports per km of road against 1.4 in District A District A: it has almost three times as many reports as B Both: the city has 570 reports on 360 km, or 1.6 per km Neither: reports per resident are needed before any answer",
@@ -606,7 +624,7 @@
     {
       "deck": "day2",
       "id": "lab-2-2",
-      "n": 24,
+      "n": 25,
       "session": 2,
       "title": "Complaint rates and small cells",
       "text": "Lab 2.2 · 25 min Complaint rates and small cells Convert complaints to rates per thousand visitors by site and by origin, compare the two rankings and mark the cells too small to publish. D2_2_complaint_rates.ipynb Count complaints by site and rank the sites 3 min Visitors by site, and complaints per thousand visitors 6 min Set the two rankings side by side 3 min Rates by site and origin 5 min Apply the publication rule 5 min Write the reading 3 min ✱ Stretch: Show that one withheld cell can be recovered from the row total",
@@ -615,7 +633,7 @@
     {
       "deck": "day2",
       "id": "s3",
-      "n": 25,
+      "n": 26,
       "session": 3,
       "title": "Change over time",
       "text": "Session 3 Change over time Draw a time series so that season and trend can be told apart Compare a month with the same month a year earlier and with a seasonal baseline Mark the months that exceed the baseline and say by how much 03",
@@ -624,7 +642,7 @@
     {
       "deck": "day2",
       "id": "trend-season-event",
-      "n": 26,
+      "n": 27,
       "session": 3,
       "title": "A monthly line holds three things at once",
       "text": "Reading a time series A monthly line holds three things at once Arrivals per month, all origin markets. Trend: each summer peak is higher than the last. Season: the same shape every year, highest in July. Events: three spikes that are not in summer. Draw it this way. Time on x, left to right, evenly spaced; a line for a continuous series; the y axis from zero when sizes are compared.",
@@ -633,7 +651,7 @@
     {
       "deck": "day2",
       "id": "seasonal-profile",
-      "n": 27,
+      "n": 28,
       "session": 3,
       "title": "A seasonal index says how a month compares with an average month",
       "text": "Lab 2.3, step 2 A seasonal index says how a month compares with an average month 1.43 July: 43% above an average month 0.78 January: 22% below Divide each month of 2023 by the mean of its twelve months. Twelve numbers with a mean of 1. 2023 had no festival, so its shape is the season alone. What goes wrong. \"Arrivals rose 30% from May to July\" describes the calendar. It happens every year.",
@@ -642,7 +660,7 @@
     {
       "deck": "day2",
       "id": "year-on-year",
-      "n": 28,
+      "n": 29,
       "session": 3,
       "title": "The same month a year earlier removes the season, and hides what repeats",
       "text": "Lab 2.3, step 3 The same month a year earlier removes the season, and hides what repeats Month Festival Change on a year earlier October 2024 Honey Festival, first edition +37% February 2025 Heritage Nights, first edition +27% October 2025 Honey Festival, second edition +7% A typical month grew 6.9% on the year before. October 2025 looks ordinary because it is compared with October 2024, which had the same festival.",
@@ -651,7 +669,7 @@
     {
       "deck": "day2",
       "id": "seasonal-baseline",
-      "n": 29,
+      "n": 30,
       "session": 3,
       "title": "A baseline is what the month would have been: season times trend",
       "text": "Lab 2.3, step 4 A baseline is what the month would have been: season times trend Actual arrivals and the baseline, dashed. Baseline: the same month of 2023, grown by the typical yearly growth. October 2024: +29%. February 2025: +18%. October 2025: +29%. Every other month sits within 5% of the baseline.",
@@ -660,16 +678,16 @@
     {
       "deck": "day2",
       "id": "what-a-baseline-is",
-      "n": 30,
+      "n": 31,
       "session": 3,
       "title": "A baseline is a choice, and the excess inherits it",
-      "text": "What the reading must carry A baseline is a choice, and the excess inherits it It rests on one year 2023 is the only year without a festival. A wet July in 2023 would sit in every later baseline. It assumes steady growth One growth figure for every month and every market. Session 4 shows the markets grew at different speeds. It does not name a cause \"29% above the baseline in the festival month\" is what the data shows. A school holiday in the same month would look the same. In the report. State the baseline in one line under the chart, and give the excess as a percentage and as arrivals.",
+      "text": "What the reading must carry A baseline is a choice, and the excess inherits it It rests on one year 2023 is the only year without a festival. A wet July in 2023 would sit in every later baseline. It assumes steady growth One growth figure for every month and every market. Session 4 shows the markets grew at different speeds. It does not name a cause \"29% above the baseline in the festival month\" is what the data shows. A school holiday in the same month would look the same.",
       "href": "../slides/day2.html#what-a-baseline-is"
     },
     {
       "deck": "day2",
       "id": "check-time",
-      "n": 31,
+      "n": 32,
       "session": 3,
       "title": "Compared with what?",
       "text": "Checkpoint Compared with what? A library ran a reading campaign in March 2025. Loans were 9,000 in February 2025, 11,500 in March 2025 and 11,000 in March 2024. Loans grew 3% a year before the campaign. Which statement is supported? The campaign raised loans by 28%, from 9,000 to 11,500 Loans stood 4.5% above the level expected without a campaign Loans stood about 1.5% above a baseline of 11,330 for March 2025 The campaign failed, since loans rose less than in a normal year",
@@ -678,7 +696,7 @@
     {
       "deck": "day2",
       "id": "lab-2-3",
-      "n": 32,
+      "n": 33,
       "session": 3,
       "title": "Monthly arrivals, season and festivals",
       "text": "Lab 2.3 · 25 min Monthly arrivals, season and festivals Plot monthly arrivals, separate the summer season from the trend and mark the two festival effects against a seasonal baseline. D2_3_monthly_arrivals.ipynb A line chart of monthly arrivals 4 min The seasonal profile of a festival-free year 5 min Change on the same month a year earlier 5 min A baseline from season and trend; the months above it 7 min Mark the festival months and write the reading 4 min ✱ Stretch: Repeat the baseline for one origin market",
@@ -687,7 +705,7 @@
     {
       "deck": "day2",
       "id": "s4",
-      "n": 33,
+      "n": 34,
       "session": 4,
       "title": "When the total reverses",
       "text": "Session 4 When the total reverses Split a total into what each group does and how large each group is Detect a reversal between a total and its groups Report a comparison at a fixed mix 04",
@@ -696,16 +714,16 @@
     {
       "deck": "day2",
       "id": "two-true-tables",
-      "n": 34,
+      "n": 35,
       "session": 4,
       "title": "Satisfaction fell overall and rose in every market",
-      "text": "Ask 5 of the brief Satisfaction fell overall and rose in every market All respondents 2024 2025 Mean satisfaction 4.15 4.07 Origin market 2024 2025 Tilal region 4.50 4.60 Other regions 4.20 4.30 Gulf 3.70 3.80 Asia 3.41 3.49 Europe 3.30 3.41 Both tables are right. They come from the same 4,200 responses, and nobody made an arithmetic error.",
+      "text": "Ask 5 of the brief Satisfaction fell overall and rose in every market All respondents 2024 2025 Mean satisfaction 4.15 4.07 Origin market 2024 2025 This region 4.50 4.60 Other regions 4.20 4.30 Gulf 3.70 3.80 Asia 3.41 3.49 Europe 3.30 3.41 Both tables are right. They come from the same 4,200 responses, and nobody made an arithmetic error.",
       "href": "../slides/day2.html#two-true-tables"
     },
     {
       "deck": "day2",
       "id": "weighted-average",
-      "n": 35,
+      "n": 36,
       "session": 4,
       "title": "A total is a weighted average: the weights are the mix",
       "text": "The mechanism A total is a weighted average: the weights are the mix overall mean = sum over groups of ( share of the group × mean of the group ) 2024: 0.40 × 4.50 + 0.35 × 4.20 + 0.12 × 3.70 + 0.07 × 3.41 + 0.06 × 3.30 = 4.15 2025: 0.26 × 4.60 + 0.30 × 4.30 + 0.19 × 3.80 + 0.13 × 3.49 + 0.12 × 3.41 = 4.07 The total moves when the group means move, or when the shares move. Here the means all rose by about 0.1 and the shares moved against them.",
@@ -714,16 +732,16 @@
     {
       "deck": "day2",
       "id": "the-mix-changed",
-      "n": 36,
+      "n": 37,
       "session": 4,
       "title": "The markets that score lowest grew from a quarter of the responses to almost half",
-      "text": "Lab 2.4, step 3 The markets that score lowest grew from a quarter of the responses to almost half Tilal region 40% → 26% Other regions 35% → 30% Gulf 12% → 19% Asia 7% → 13% Europe 6% → 12% Bars: share of survey responses in 2025. Values: 2024 → 2025. International visitors rate lower in both years, and there are far more of them in 2025. That is the board's own strategy working: Day 3 shows international arrivals up 42% to 67% since 2023.",
+      "text": "Lab 2.4, step 3 The markets that score lowest grew from a quarter of the responses to almost half This region 40% → 26% Other regions 35% → 30% Gulf 12% → 19% Asia 7% → 13% Europe 6% → 12% Bars: share of survey responses in 2025. Values: 2024 → 2025. International visitors rate lower in both years, and there are far more of them in 2025.",
       "href": "../slides/day2.html#the-mix-changed"
     },
     {
       "deck": "day2",
       "id": "reversal-chart",
-      "n": 37,
+      "n": 38,
       "session": 4,
       "title": "One chart can hold the parts and the total",
       "text": "Lab 2.4, step 5 One chart can hold the parts and the total Mean satisfaction, 1 to 5. Each line is labelled at its end. Five lines up, one line down: the reader sees the reversal before reading a word. The total differs from the parts in colour and in line style. The axis starts at 3.0. For positions on a 1 to 5 scale that is fair; for bars it would not be.",
@@ -732,25 +750,25 @@
     {
       "deck": "day2",
       "id": "fixed-mix",
-      "n": 38,
+      "n": 39,
       "session": 4,
       "title": "Hold the mix fixed, and the comparison answers one question",
-      "text": "Lab 2.4, step 4 Hold the mix fixed, and the comparison answers one question 4.15 2024, as surveyed 4.07 2025, as surveyed 4.25 2025 means at the 2024 mix at_2024_mix = (mean_2025_by_origin * share_2024_by_origin).sum() # 4.25 With last year's mix of visitors, this year would have scored up 0.10, not down 0.08. Say which mix was used. Another reference mix gives another figure, with the same direction here.",
+      "text": "Lab 2.4, step 4 Hold the mix fixed, and the comparison answers one question 4.15 2024, as surveyed 4.07 2025, as surveyed 4.25 2025 means at the 2024 mix at_2024_mix = (mean_2025_by_origin * share_2024_by_origin).sum() # 4.25 With last year's mix of visitors, this year would have scored up 0.10, not down 0.08. Say which mix was used.",
       "href": "../slides/day2.html#fixed-mix"
     },
     {
       "deck": "day2",
       "id": "which-answer",
-      "n": 39,
+      "n": 40,
       "session": 4,
       "title": "The total and the fixed-mix figure answer different questions",
-      "text": "Neither number is \"the right one\" The total and the fixed-mix figure answer different questions Question Figure Answer How satisfied was the average respondent this year? the total 4.07, down 0.08 Did the experience of comparable visitors improve? by market, or at a fixed mix up about 0.10 in every market Why did the total fall? the change of mix more visitors from markets that rate lower When to suspect a reversal. Groups differ in level, and their shares changed between the things you compare. Check the mix before explaining any change in a total.",
+      "text": "Neither number is \"the right one\" The total and the fixed-mix figure answer different questions Question Figure Answer How satisfied was the average respondent this year? the total 4.07, down 0.08 Did the experience of comparable visitors improve? by market, or at a fixed mix up about 0.10 in every market Why did the total fall? the change of mix more visitors from markets that rate lower Suspect a reversal when groups differ in level and their shares changed.",
       "href": "../slides/day2.html#which-answer"
     },
     {
       "deck": "day2",
       "id": "check-reversal",
-      "n": 40,
+      "n": 41,
       "session": 4,
       "title": "What do you check first?",
       "text": "Checkpoint What do you check first? A centre's pass rate fell from 82% to 76%. Evening courses always pass less often than day courses, and evening enrolment doubled. What comes before writing \"teaching quality fell\"? Wait for one more year of results so that the fall is certain Compare pass rates inside day and evening courses, and the shares of each Recompute the pass rate for day courses only and report that figure Weight the pass rate by enrolment so that large courses count for more",
@@ -759,7 +777,7 @@
     {
       "deck": "day2",
       "id": "lab-2-4",
-      "n": 41,
+      "n": 42,
       "session": 4,
       "title": "The satisfaction reversal",
       "text": "Lab 2.4 · 25 min The satisfaction reversal Find the satisfaction reversal once visitor origin is taken into account: down overall from 2024 to 2025, up in every origin market. D2_4_satisfaction_reversal.ipynb Mean satisfaction by year 3 min Mean satisfaction by origin and year 5 min The mix of respondents by year 4 min 2025 at the 2024 mix 6 min One chart of the reversal 4 min Write the sentence the board may print 3 min ✱ Stretch: Find a second variable that could move the total the same way",
@@ -768,7 +786,7 @@
     {
       "deck": "day2",
       "id": "wrap-up",
-      "n": 42,
+      "n": 43,
       "session": 4,
       "title": "A number depends on what it is set against",
       "text": "Day 2 A number depends on what it is set against Its unit 0.39 by hotel-day, 0.70 by week. Say which. Its denominator First by count, fifth by rate. Print both parts. Its baseline +7% on last year, +29% on the season. State the baseline. Its mix Down overall, up in every market. Check the shares.",
@@ -777,10 +795,10 @@
     {
       "deck": "day2",
       "id": "next",
-      "n": 43,
+      "n": 44,
       "session": 4,
       "title": "Building honest charts",
-      "text": "Day 3 Building honest charts A chart as a specification, small multiples, six misleading charts to repair, and one chart in Arabic and English. Tonight, look at one chart in a report you receive at work and ask where its y axis starts. Every lab of Day 3 starts from the supplied tables.",
+      "text": "Day 3 Building honest charts A chart as a specification, small multiples, six misleading charts to repair, and one chart in Arabic and English. Tonight, look at one chart in a report you receive at work and ask where its y axis starts.",
       "href": "../slides/day2.html#next"
     },
     {
@@ -834,7 +852,7 @@
       "n": 6,
       "session": 1,
       "title": "Give the most precise channel to the comparison that matters",
-      "text": "Not all channels are read equally well Give the most precise channel to the comparison that matters Position on a common scale most precise Length Angle and slope Area Colour intensity least precise Colour hue tells categories apart; it does not order them. A small difference shows in position long before it shows in area or shade.",
+      "text": "Not all channels are read equally well Give the most precise channel to the comparison that matters Position on a common scale most precise Length Angle and slope Area Colour intensity least precise Colour hue tells categories apart; it does not order them. A small difference shows in position long before it shows in area or shade. Sort bars by value, unless the categories have an order of their own.",
       "href": "../slides/day3.html#channels-ranked"
     },
     {
@@ -1028,17 +1046,26 @@
     },
     {
       "deck": "day3",
-      "id": "before-you-publish",
+      "id": "decoration-and-3d",
       "n": 28,
       "session": 3,
+      "title": "3D and decoration distort the values they wrap",
+      "text": "Not one of the six, and just as common 3D and decoration distort the values they wrap A 3D bar is read against a back plane the eye cannot place: its height is ambiguous. In a tilted 3D pie, near slices look larger than far slices of the same value. Shadows, pictures and gradients add ink that encodes nothing. Repair Flat marks on a plain background. Every mark encodes a variable, or it goes.",
+      "href": "../slides/day3.html#decoration-and-3d"
+    },
+    {
+      "deck": "day3",
+      "id": "before-you-publish",
+      "n": 29,
+      "session": 3,
       "title": "Five questions before a chart goes out",
-      "text": "Lab 3.3, step 4 Five questions before a chart goes out Does a bar or an area start at zero? Is the whole period shown, in equal steps? Is it the right measure: rate, per period, per unit? Is there one y axis? Does the title say what the chart shows, and no more? The test of a repair Write what a reader concludes from the chart before and after. If the two sentences agree, the fault was cosmetic. In all six cases here they disagree.",
+      "text": "Lab 3.3, step 4 Five questions before a chart goes out Does a bar or an area start at zero? Is the whole period shown, in equal steps? Is it the right measure: rate, per period, per unit? Is there one y axis, and no 3D or decoration? Does the title say what the chart shows, and no more? The test of a repair Write what a reader concludes from the chart before and after. If the two sentences agree, the fault was cosmetic. In all six cases here they disagree.",
       "href": "../slides/day3.html#before-you-publish"
     },
     {
       "deck": "day3",
       "id": "check-misleading",
-      "n": 29,
+      "n": 30,
       "session": 3,
       "title": "Name the fault",
       "text": "Checkpoint Name the fault A slide shows app downloads \"since launch\" as a line that rises every month, under the title \"Growth is accelerating\". Monthly downloads have in fact been falling for half a year. Which fault is this, and which repair? Cut baseline: restart the y axis of the line at zero Picked window: add the months before the launch Two axes: move downloads to a second panel Running total: plot the downloads of each month",
@@ -1047,7 +1074,7 @@
     {
       "deck": "day3",
       "id": "lab-3-3",
-      "n": 30,
+      "n": 31,
       "session": 3,
       "title": "Repair six misleading charts",
       "text": "Lab 3.3 · 25 min Repair six misleading charts Repair six misleading charts from the board's earlier report and name each fault: a cut baseline, a picked window, counts for rates, two axes, a running total and uneven time steps. D3_3_repair_six_charts.ipynb Name the fault of each of the six charts 5 min Repair charts 1 to 3: baseline, window, rate 9 min Repair charts 4 to 6: two axes, running total, time steps 9 min Write what a reader now concludes 2 min ✱ Stretch: Find a seventh chart in your own work and name its fault",
@@ -1056,7 +1083,7 @@
     {
       "deck": "day3",
       "id": "s4",
-      "n": 31,
+      "n": 32,
       "session": 4,
       "title": "Colour, labels and Arabic text",
       "text": "Session 4 Colour, labels and Arabic text Choose a palette by the type of variable and test it for colour-vision deficiency Add a second channel so that colour is never the only carrier Produce one chart in Arabic and in English from the same code 04",
@@ -1065,7 +1092,7 @@
     {
       "deck": "day3",
       "id": "palette-by-variable",
-      "n": 32,
+      "n": 33,
       "session": 4,
       "title": "The type of the variable chooses the kind of palette",
       "text": "Colour is an encoding The type of the variable chooses the kind of palette Categorical Names with no order: origin market, site. Distinct hues of similar weight. Five to seven at most. Sequential Low to high: a count, a rate. One hue from light to dark, as in the heatmap of lab 2.1. Diverging Two directions from a midpoint: above and below a baseline. Two hues meeting in a neutral colour. What goes wrong. A rainbow for a quantity: the eye sees bands where the data has none. Or a light-to-dark ramp for names: the reader sees an order that does not exist.",
@@ -1073,8 +1100,17 @@
     },
     {
       "deck": "day3",
+      "id": "diverging-scale",
+      "n": 34,
+      "session": 4,
+      "title": "Centre a diverging scale on the value that means \"as expected\"",
+      "text": "A diverging scale at work Centre a diverging scale on the value that means \"as expected\" Excess over the baseline of lab 2.3: orange above, blue below, white at zero. Equal ends, −30 to +30, so equal gaps look equal.",
+      "href": "../slides/day3.html#diverging-scale"
+    },
+    {
+      "deck": "day3",
       "id": "colour-vision",
-      "n": 33,
+      "n": 35,
       "session": 4,
       "title": "Test the palette for colour-vision deficiency",
       "text": "Lab 3.4, step 1 Test the palette for colour-vision deficiency Under red-green deficiency the draft's red and green are 7 units apart: hard to tell. The Okabe-Ito palette keeps every pair above 18. Do not trust the look on your own screen.",
@@ -1083,7 +1119,7 @@
     {
       "deck": "day3",
       "id": "second-channel",
-      "n": 34,
+      "n": 36,
       "session": 4,
       "title": "Colour is never the only carrier",
       "text": "Lab 3.4, step 2 Colour is never the only carrier Safe palette, and a dash pattern per market. A second channel repeats the first: dash for lines, shape for points. Better still, label the lines directly at their ends and drop the legend. The test: print the chart in grey. Can each line still be named?",
@@ -1092,7 +1128,7 @@
     {
       "deck": "day3",
       "id": "labels-carry-the-finding",
-      "n": 35,
+      "n": 37,
       "session": 4,
       "title": "The title states the finding; the rest says how to read it",
       "text": "The words on a chart The title states the finding; the rest says how to read it Text Draft Finished Title Arrivals Arrivals grew fastest from the smallest markets Subtitle none Yearly arrivals by origin market, 2023 = 100 y axis index Arrivals, 2023 = 100 Legend origin Origin market A title that names the finding can be checked against the chart. \"Arrivals\" cannot be wrong, or useful. Units, the base of an index, the period and the source belong on the chart, since charts get copied without their page.",
@@ -1101,7 +1137,7 @@
     {
       "deck": "day3",
       "id": "one-function-two-languages",
-      "n": 36,
+      "n": 38,
       "session": 4,
       "title": "The words live in a file; the chart is drawn by one function",
       "text": "Lab 3.4, step 3 The words live in a file; the chart is drawn by one function L = U.js(\"labels.json\") # every text, in Arabic and English def chart(data, lang): T = L[\"text\"][lang] # title, subtitle, x, y, legend d = data.assign(origin_label=data[\"origin\"].map(L[\"origins\"]) if lang == \"ar\" else data[\"origin\"]) return alt.Chart(d).mark_line().encode( x=alt.X(\"year:O\", title=T[\"x\"]), y=alt.Y(\"index:Q\", title=T[\"y\"]), color=alt.Color(\"origin_label:N\", title=T[\"legend\"]), ).properties(title=alt.Title(T[\"title\"], subtitle=T[\"subtitle\"])) The data keeps its own column; the labels are mapped at drawing time. Two charts copied and edited by hand drift apart at the first correction.",
@@ -1110,7 +1146,7 @@
     {
       "deck": "day3",
       "id": "arabic-details",
-      "n": 37,
+      "n": 39,
       "session": 4,
       "title": "In Arabic the words move; the data does not",
       "text": "Lab 3.4, step 4 In Arabic the words move; the data does not The Arabic version, from the same function. Title anchored at the right; y axis on the right. House style of this course: Western digits, and time from left to right, in both versions. Let the text engine shape and order Arabic. Never reverse or reshape strings by hand.",
@@ -1119,7 +1155,7 @@
     {
       "deck": "day3",
       "id": "check-colour",
-      "n": 38,
+      "n": 40,
       "session": 4,
       "title": "Which change comes first?",
       "text": "Checkpoint Which change comes first? A line chart of four regions uses red, green, blue and orange lines and a legend. It will be printed in a bilingual annual report. Which single change helps the most readers? Label each line at its end, and give each its own dash pattern Make the four lines thicker so that the colours show better Use four shades of one blue, from light to dark Add the region names to the legend in both languages",
@@ -1128,7 +1164,7 @@
     {
       "deck": "day3",
       "id": "lab-3-4",
-      "n": 39,
+      "n": 41,
       "session": 4,
       "title": "One chart, two languages, safe colours",
       "text": "Lab 3.4 · 25 min One chart, two languages, safe colours Make one chart readable in Arabic and English and colour-blind safe: test the palette, add a second channel and draw both language versions from one function. D3_4_bilingual_chart.ipynb Test the supplied palette for colour-vision deficiency 4 min A safe palette and a second channel 6 min One function, two languages: titles and names from a label file 7 min Arabic details: axis side, alignment, digits 5 min Write the reading 3 min ✱ Stretch: Replace the legend with a label at the end of each line",
@@ -1137,7 +1173,7 @@
     {
       "deck": "day3",
       "id": "wrap-up",
-      "n": 40,
+      "n": 42,
       "session": 4,
       "title": "A chart is decisions you can defend",
       "text": "Day 3 A chart is decisions you can defend Four parts Data, marks, encodings, scales. Position goes to the comparison that matters. Panels Shared scales for levels, free scales for shapes, and the choice written on the chart. Six faults Baseline, window, measure, axes, running totals, steps. Test a repair by what a reader concludes. The finish A tested palette, a second channel, a title that states the finding, one function for two languages.",
@@ -1146,10 +1182,10 @@
     {
       "deck": "day3",
       "id": "next",
-      "n": 41,
+      "n": 43,
       "session": 4,
-      "title": "Check and report",
-      "text": "Day 4 Check and report Could it be chance, how to draw what is not known, why the best of many comparisons looks real, and a report that anyone can run again. Tomorrow uses the bootstrap and the permutation test of DS-201. Reread your notes on both. In lab 4.4 you choose your capstone dataset.",
+      "title": "Check and segment",
+      "text": "Day 4 Check and segment Could it be chance, how to draw what is not known, why the best of many comparisons looks real, and segments found without labels. Tomorrow uses the bootstrap and the permutation test of DS-201. Reread your notes on both. Tomorrow evening you choose your capstone dataset.",
       "href": "../slides/day3.html#next"
     },
     {
@@ -1157,8 +1193,8 @@
       "id": "title",
       "n": 1,
       "session": 0,
-      "title": "Check and report",
-      "text": "SDAIA Academy · Exploratory Analysis and Visualisation Check and report Day 4: Which patterns survive a chance check, how to draw what is not known, and a report that anyone can run again Data Science Track4 teaching days + capstone day4 sessions · 4 labsDS-203",
+      "title": "Check and segment",
+      "text": "SDAIA Academy · Exploratory Analysis and Visualisation Check and segment Day 4: Which patterns survive a chance check, how to draw what is not known, and segments found without labels Data Science Track4 teaching days + capstone day4 sessions · 4 labsDS-203",
       "href": "../slides/day4.html#title"
     },
     {
@@ -1166,8 +1202,8 @@
       "id": "agenda",
       "n": 2,
       "session": 0,
-      "title": "Check and report",
-      "text": "Today Check and report Session 1 · Could it be chance Applying the resampling of DS-201 to patterns found by exploring: which rule for which pattern, and what to do with the result Session 2 · Showing uncertainty Drawing uncertainty: interval marks, what a bar hides, and captions that say what the interval is Session 3 · The traps of exploring Why the best of many comparisons looks real, how to count the comparisons made, and what turns an exploratory finding into a confirmed one Session 4 · A report that reruns What makes a report rerun: raw data read-only, one path from raw data to the page, fixed seeds, and findings written with their limits",
+      "title": "Check and segment",
+      "text": "Today Check and segment Session 1 · Could it be chance Applying the resampling of DS-201 to patterns found by exploring: which rule for which pattern, and what to do with the result Session 2 · Showing uncertainty Drawing uncertainty: interval marks, what a bar hides, and captions that say what the interval is Session 3 · The traps of exploring Why the best of many comparisons looks real, how to count the comparisons made, and what turns an exploratory finding into a confirmed one Session 4 · Segments without labels Segmentation without labels: k-means after a log and standardising, choosing k with the elbow, the silhouette and stability, and profiling segments by behaviour",
       "href": "../slides/day4.html#agenda"
     },
     {
@@ -1203,7 +1239,7 @@
       "n": 6,
       "session": 1,
       "title": "Shuffle to test a difference; resample to put an interval on an estimate",
-      "text": "From DS-201, in one slide Shuffle to test a difference; resample to put an interval on an estimate Permutation test Bootstrap Question could this gap arise if the label meant nothing? how far could this estimate move with another sample? Procedure shuffle the labels, recompute the gap draw the units again with replacement, recompute Result a p-value an interval Here the weekend gap the weekly correlation New today. Not the procedures: applying them to patterns found by exploring, and deciding what to do with the result.",
+      "text": "From DS-201, in one slide Shuffle to test a difference; resample to put an interval on an estimate Permutation test Bootstrap Question could this gap arise if the label meant nothing? how far could this estimate move with another sample? Procedure shuffle the labels, recompute the gap draw the units again with replacement, recompute Result a p-value an interval New today: applying them to patterns found by exploring.",
       "href": "../slides/day4.html#which-rule"
     },
     {
@@ -1221,7 +1257,7 @@
       "n": 8,
       "session": 1,
       "title": "\"Drop\" means \"this data cannot tell\", not \"there is no difference\"",
-      "text": "The sentence that goes in the report \"Drop\" means \"this data cannot tell\", not \"there is no difference\" Not supported \"The day of the week makes no difference to satisfaction.\" Supported \"The survey shows no clear difference between weekend and weekday visitors (gap 0.02 point, p about 0.35).\" A p-value of 0.35 is the absence of evidence for a difference. It is not evidence of absence. To claim \"no difference worth acting on\", give the interval of the gap and say what size would matter.",
+      "text": "The sentence that goes in the report \"Drop\" means \"this data cannot tell\", not \"there is no difference\" Not supported \"The day of the week makes no difference to satisfaction.\" Supported \"The survey shows no clear difference between weekend and weekday visitors (gap 0.02 point, p about 0.35).\" p about 0.35 is absence of evidence, not evidence of absence. To claim \"no difference worth acting on\", give the interval of the gap and say what size would matter.",
       "href": "../slides/day4.html#drop-is-not-no-effect"
     },
     {
@@ -1230,7 +1266,7 @@
       "n": 9,
       "session": 1,
       "title": "Resample the unit that was sampled: here, the week",
-      "text": "Lab 4.1, steps 4 and 5 Resample the unit that was sampled: here, the week 43,840 hotel-days Forty hotels share one day's weather and one day's ticket total. Days in a week resemble each other. Resampling them as if independent gives an interval far too narrow. 156 weeks One row per week for the whole region. Draw 156 weeks with replacement, recompute the correlation, repeat 5,000 times. k = gen.integers(0, len(x), len(x)) # 156 weeks, drawn with replacement r[i] = np.corrcoef(x[k], y[k])[0, 1] What goes wrong. Counting rows as evidence. The number that matters is how many independent units there are.",
+      "text": "Lab 4.1, steps 4 and 5 Resample the unit that was sampled: here, the week 43,840 hotel-days Forty hotels share one day's weather and ticket total; resampled as independent, they give an interval far too narrow. 156 weeks One row per week. Draw 156 weeks with replacement, recompute the correlation, repeat 5,000 times. k = gen.integers(0, len(x), len(x)) # 156 weeks, drawn with replacement r[i] = np.corrcoef(x[k], y[k])[0, 1] What goes wrong: counting rows as evidence instead of independent units.",
       "href": "../slides/day4.html#resample-the-unit"
     },
     {
@@ -1239,7 +1275,7 @@
       "n": 10,
       "session": 1,
       "title": "The correlation is not chance, and still needs a qualifier",
-      "text": "Lab 4.1, steps 5 and 6 The correlation is not chance, and still needs a qualifier 0.70 weekly tickets and hotel occupancy 0.60 to 0.78 95% bootstrap interval, 156 weeks 0.44 with each calendar month's mean removed The interval stays far from zero: weeks with busy sites do have fuller hotels. Part of the 0.70 is the shared season. What remains is smaller and still positive. Decision: qualify. The check answers \"is it chance\", never \"is it cause\".",
+      "text": "Lab 4.1, steps 5 and 6 The correlation is not chance, and still needs a qualifier 0.70 weekly tickets and hotel occupancy 0.60 to 0.78 95% bootstrap interval, 156 weeks 0.44 with each calendar month's mean removed The interval stays far from zero: weeks with busy sites do have fuller hotels. Part of the 0.70 is the shared season. Decision: qualify. The check answers \"is it chance\", never \"is it cause\".",
       "href": "../slides/day4.html#correlation-interval"
     },
     {
@@ -1248,7 +1284,7 @@
       "n": 11,
       "session": 1,
       "title": "A chance check answers one question out of four",
-      "text": "Before deciding A chance check answers one question out of four Question Answered by Session Could it be chance? a permutation test or a bootstrap interval this one Is it large enough to matter? the size of the effect, in the units of the decision this one Was it found by searching? counting the comparisons that were made 4.3 Is it the mix, the season or the measure? the checks of Day 2 2.2 to 2.4 The decision carries its reason. \"Drop: p about 0.35 and a gap of 0.02.\" \"Qualify: interval 0.60 to 0.78; season raises both.\"",
+      "text": "Before deciding A chance check answers one question out of four Question Answered by Could it be chance? a permutation test or a bootstrap interval Is it large enough to matter? the size of the effect, in the units of the decision Was it found by searching? counting the comparisons that were made (session 3) Is it the mix, the season or the measure? the checks of Day 2",
       "href": "../slides/day4.html#what-a-chance-check-settles"
     },
     {
@@ -1293,7 +1329,7 @@
       "n": 16,
       "session": 2,
       "title": "Every estimate on a chart gets an interval",
-      "text": "Lab 4.2, steps 1 and 2 Every estimate on a chart gets an interval Site Responses Mean 95% interval Terrace Farms 59 4.24 4.02 to 4.44 Souq Walk 442 4.22 4.13 to 4.30 Honey Museum 167 4.10 3.97 to 4.24 Cable Car 510 3.93 3.84 to 4.00 Wadi Trail 132 3.91 3.76 to 4.05 The fewer the responses, the wider the interval: roughly with one over the square root of n. The site at the top has the widest interval of all.",
+      "text": "Lab 4.2, steps 1 and 2 Every estimate on a chart gets an interval Site Responses Mean 95% interval Terrace Farms 59 4.24 4.02 to 4.44 Souq Walk 442 4.22 4.13 to 4.30 Cable Car 510 3.93 3.84 to 4.00 Wadi Trail 132 3.91 3.76 to 4.05 Fewer responses, wider interval: width grows like one over the square root of n. The site at the top has the widest interval of all.",
       "href": "../slides/day4.html#interval-per-site"
     },
     {
@@ -1311,7 +1347,7 @@
       "n": 18,
       "session": 2,
       "title": "Overlap does not prove equality: compute the interval of the difference",
-      "text": "Lab 4.2, step 4 Overlap does not prove equality: compute the interval of the difference Two intervals that do not overlap: the groups differ. Two intervals that overlap: this sample cannot order them. They may still differ. For a claim about two groups, resample both and take the difference each time. Guided against unguided visits, 2025 Difference in mean satisfaction: +0.39 point, interval +0.31 to +0.47, from 680 guided and 1,520 unguided responses. The whole interval is far above zero: report. What goes wrong. Reading \"overlapping\" as \"the same\" and announcing that all sites perform equally.",
+      "text": "Lab 4.2, step 4 Overlap does not prove equality: compute the interval of the difference Two intervals that do not overlap: the groups differ. Two intervals that overlap: this sample cannot order them. They may still differ. For a claim about two groups, resample both and take the difference each time. Guided against unguided visits, 2025 Difference in mean satisfaction: +0.39 point, interval +0.31 to +0.47, from 680 guided and 1,520 unguided responses. The whole interval is far above zero: report.",
       "href": "../slides/day4.html#reading-intervals"
     },
     {
@@ -1320,7 +1356,7 @@
       "n": 19,
       "session": 2,
       "title": "Uncertainty has its own marks",
-      "text": "Which mark for which chart Uncertainty has its own marks Point and interval For a few estimates by group. The default of this course. Band around a line For an estimate over time: a shaded band from the lower to the upper end at each date. The data itself With small groups, draw every value as a faint point behind the estimate. Twelve points say \"twelve\" better than any interval. Avoid a bar with a whisker on top: the bar still says \"this much from zero\", and readers judge by the bar. And never draw an interval without saying what it is.",
+      "text": "Which mark for which chart Uncertainty has its own marks Point and interval For a few estimates by group. The default of this course. Band around a line For an estimate over time: a shaded band from the lower to the upper end at each date. The data itself With small groups, draw every value as a faint point behind the estimate. Twelve points say \"twelve\" better than any interval. Avoid a bar with a whisker: readers judge by the bar. Label every interval.",
       "href": "../slides/day4.html#marks-for-uncertainty"
     },
     {
@@ -1329,7 +1365,7 @@
       "n": 20,
       "session": 2,
       "title": "The caption names the interval, the sample and the limit",
-      "text": "Lab 4.2, step 5 The caption names the interval, the sample and the limit As publishedTerrace Farms is our best-rated site. RewrittenMean satisfaction in 2025 by site with 95% bootstrap intervals. The Souq Walk (4.22, n = 442) rates above the Cable Car (3.93, n = 510); Terrace Farms' 4.24 rests on 59 responses and cannot be ranked first. The intervals show how far each mean could move with another sample of respondents; they do not correct for who chose to answer or for the mix of visitors at each site. An interval covers sampling variation only. Who answers a survey, how the question is put and the mix of visitors are outside it.",
+      "text": "Lab 4.2, step 5 The caption names the interval, the sample and the limit As publishedTerrace Farms is our best-rated site. RewrittenMean satisfaction in 2025 by site with 95% bootstrap intervals. The Souq Walk (4.22, n = 442) rates above the Cable Car (3.93, n = 510); Terrace Farms' 4.24 rests on 59 responses and cannot be ranked first. The intervals show how far each mean could move with another sample of respondents; they do not correct for who chose to answer or for the mix of visitors at each site.",
       "href": "../slides/day4.html#caption-for-uncertainty"
     },
     {
@@ -1365,7 +1401,7 @@
       "n": 24,
       "session": 3,
       "title": "\"At the Honey Museum, weekend visitors were far more satisfied in 2025\"",
-      "text": "A week after the weekend claim was dropped \"At the Honey Museum, weekend visitors were far more satisfied in 2025\" +0.30 weekend minus weekday, on a 1 to 5 scale 0.03 p-value by permutation, taken alone 167 responses: 68 weekend, 99 weekday Fourteen times the gap that was dropped this morning. It passes a chance check. It is large enough to matter. One question is left: how was it found?",
+      "text": "A week after the weekend claim was dropped \"At the Honey Museum, weekend visitors were far more satisfied in 2025\" +0.30 weekend minus weekday, on a 1 to 5 scale 0.03 p-value by permutation, taken alone 167 responses: 68 weekend, 99 weekday It passes a chance check. It is large enough to matter. One question is left: how was it found?",
       "href": "../slides/day4.html#the-headline"
     },
     {
@@ -1383,7 +1419,7 @@
       "n": 26,
       "session": 3,
       "title": "With 27 comparisons of nothing, a \"finding\" is the likely outcome",
-      "text": "Lab 4.3, step 3 With 27 comparisons of nothing, a \"finding\" is the likely outcome 1 comparison 1 - 0.95^1 = 5% 5 comparisons 1 - 0.95^5 = 23% 27 comparisons 1 - 0.95^27 = 75% 135 comparisons 1 - 0.95^135 = 99.9% A p-value of 0.05 means: one time in twenty, nothing looks like something. Look twenty-seven times and it is three chances in four. 135 is what the search becomes if it also splits by origin market.",
+      "text": "Lab 4.3, step 3 With 27 comparisons of nothing, a \"finding\" is the likely outcome 1 comparison 1 - 0.95^1 = 5% 5 comparisons 1 - 0.95^5 = 23% 27 comparisons 1 - 0.95^27 = 75% 135 comparisons 1 - 0.95^135 = 99.9% A p-value of 0.05 means: one time in twenty, nothing looks like something. Look twenty-seven times and it is three chances in four.",
       "href": "../slides/day4.html#at-least-one"
     },
     {
@@ -1401,7 +1437,7 @@
       "n": 28,
       "session": 3,
       "title": "Every choice made after looking is a comparison",
-      "text": "Beyond 27 Every choice made after looking is a comparison Which groups: weekend, or Friday alone, or school holidays? Which measure: the mean, or the share of 5s? Which rows: all responses, or \"excluding\" a bad month? Which period: 2025, or the last six months? In the board's past report \"Visitors who arrive on a Tuesday spend the most\": spend tabulated by every day of the week, every origin and every purpose, and the largest cell reported. No bad faith is needed. An honest analyst who looks until something stands out has run many tests and remembers one.",
+      "text": "Beyond 27 Every choice made after looking is a comparison Which groups: weekend, or Friday alone, or school holidays? Which measure: the mean, or the share of 5s? Which rows: all responses, or \"excluding\" a bad month? Which period: 2025, or the last six months? In the board's past report \"Visitors who arrive on a Tuesday spend the most\": spend tabulated by every day of the week, every origin and every purpose, and the largest cell reported. No bad faith is needed: looking until something stands out is many tests, remembered as one.",
       "href": "../slides/day4.html#forking-paths"
     },
     {
@@ -1424,8 +1460,17 @@
     },
     {
       "deck": "day4",
-      "id": "check-exploring",
+      "id": "findings-table",
       "n": 31,
+      "session": 3,
+      "title": "Every finding carries its status, its check and its limit",
+      "text": "In every exploratory report, and in your capstone README Every finding carries its status, its check and its limit Finding Status Check Limit Weeks with more ticket sales have fuller hotels (0.70) exploratory bootstrap of 156 weeks: 0.60 to 0.78 season raises both Weekend gap at the Honey Museum (0.30) exploratory most striking of 27 to be tested on the 2026 survey No row goes without a limit: a busy reader reads only this table.",
+      "href": "../slides/day4.html#findings-table"
+    },
+    {
+      "deck": "day4",
+      "id": "check-exploring",
+      "n": 32,
       "session": 3,
       "title": "What is this finding worth?",
       "text": "Checkpoint What is this finding worth? An analyst compares churn between customers who did and did not use each of 40 app features. One feature shows a difference with p = 0.02. The team wants to announce \"Feature X reduces churn\". What should the analyst say? It is exploratory: expected among 40 looks; test it once on new customers It is confirmed, because the p-value is well below 0.05 It will be confirmed once the test is rerun with more shuffles It should be discarded and left out of the report entirely",
@@ -1434,7 +1479,7 @@
     {
       "deck": "day4",
       "id": "lab-4-3",
-      "n": 32,
+      "n": 33,
       "session": 3,
       "title": "Count the comparisons",
       "text": "Lab 4.3 · 25 min Count the comparisons Count the comparisons behind a headline pattern, simulate the most striking of 27 chance gaps, mark five past findings exploratory or confirmed and rewrite the finding. D4_3_count_comparisons.ipynb The headline gap and its p-value, taken alone 4 min All 27 site-year gaps 5 min The chance of at least one small p-value among 27 2 min Simulate the most striking of 27 gaps under no effect 6 min Mark five past findings exploratory or confirmed 5 min Rewrite the finding 3 min ✱ Stretch: Count again with origin added to site and year",
@@ -1443,88 +1488,106 @@
     {
       "deck": "day4",
       "id": "s4",
-      "n": 33,
+      "n": 34,
       "session": 4,
-      "title": "A report that reruns",
-      "text": "Session 4 A report that reruns Render a report from raw data with one command and prove that two runs agree Find what makes a report change between runs Write findings with their check, their limit and an open question 04",
+      "title": "Segments without labels",
+      "text": "Session 4 Segments without labels Bring variables to one scale before k-means, and say why the raw columns fail Choose the number of segments from the elbow, the silhouette and stability across starts Profile and name segments by behaviour, and report them as exploratory 04",
       "href": "../slides/day4.html#s4"
     },
     {
       "deck": "day4",
-      "id": "what-reruns-means",
-      "n": 34,
-      "session": 4,
-      "title": "A report that reruns has one path from the raw data to the page",
-      "text": "The promise A report that reruns has one path from the raw data to the page Raw data read-only, never edited by hand → One source text and code together, parameters at the top → One command runs everything in a fresh process → The page every number computed by that run No number is typed; no chart is pasted. A correction to the data reaches every figure at the next render. Somebody else can run it and get the same page.",
-      "href": "../slides/day4.html#what-reruns-means"
-    },
-    {
-      "deck": "day4",
-      "id": "two-renders-differ",
+      "id": "who-is-coming",
       "n": 35,
       "session": 4,
-      "title": "Render twice and compare: the first test of any report",
-      "text": "Lab 4.4, steps 1 and 2 Render twice and compare: the first test of any report first render : out/draft_a.html, digest 27942ef6cebc second render: out/draft_b.html, digest 319a4f665407 correlation_high: 0.783 then 0.78 correlation_low: 0.602 then 0.6 Nothing was changed between the two runs. The bootstrap drew different resamples. A fixed seed, passed as a parameter, makes two runs agree. A third decimal is enough for two people to hold two versions of \"the\" report.",
-      "href": "../slides/day4.html#two-renders-differ"
+      "title": "No column says what kind of visitor a holder is",
+      "text": "Lab 4.4 · 4,000 holders of the visitor pass No column says what kind of visitor a holder is Six columns per holder: trips, nights, spend, weekend share, booking lead, sites. Segmentation looks for groups that behave alike, with no label to learn from. k-means in four steps Place k centres. Give each unit to its nearest centre. Move each centre to the mean of its units. Repeat until nothing moves.",
+      "href": "../slides/day4.html#who-is-coming"
     },
     {
       "deck": "day4",
-      "id": "stale-cache",
+      "id": "distance-is-units",
       "n": 36,
       "session": 4,
-      "title": "A cached number is a number with no code behind it",
-      "text": "Lab 4.4, step 3 A cached number is a number with no code behind it In the report From the cache From the raw data Stays 40,600 40,000 Stays from the Gulf 5,553 6,063 Mean length of stay, nights 11.27 3.30 The summary was saved once, before lab 1.2 found the duplicate rows, the 999 nights and the three spellings of \"Gulf\". It was right on the day it was saved. Later decisions about the data never reached it.",
-      "href": "../slides/day4.html#stale-cache"
+      "title": "On the raw columns, distance is riyals",
+      "text": "Lab 4.4, steps 1 and 2 On the raw columns, distance is riyals Column Standard deviation Share of the variance Spend per trip, SAR 3,773 99.99% Booking lead, days 30 0.01% Weekend share 0.26 0.00% Raw k-means cuts the long holidays in two by spend alone.",
+      "href": "../slides/day4.html#distance-is-units"
     },
     {
       "deck": "day4",
-      "id": "findings-table",
+      "id": "scale-first",
       "n": 37,
       "session": 4,
-      "title": "Every finding carries its status, its check and its limit",
-      "text": "Lab 4.4, step 4 Every finding carries its status, its check and its limit Finding Status Check Limit Weeks with more ticket sales are weeks with fuller hotels (0.70) exploratory bootstrap of 156 weeks: 0.60 to 0.78 season raises both; no causal claim Guided visits were rated 0.4 point higher in 2025 confirmed question written before the 2024 survey was opened visitors choose a guided visit Weekend gap at the Honey Museum (0.30) exploratory most striking of 27; as striking in half of shuffles to be tested on the 2026 survey The table is the report's spine. A reader with two minutes reads it and nothing else, so no finding may sit in it without a limit.",
-      "href": "../slides/day4.html#findings-table"
+      "title": "Log the money, then put every column on one scale",
+      "text": "Lab 4.4, step 3 Log the money, then put every column on one scale X[\"spend_per_trip_sar\"] = np.log10(X[\"spend_per_trip_sar\"]) Z = StandardScaler().fit_transform(X) # (x - mean) / sd labels = KMeans(n_clusters=4, n_init=10).fit(Z).labels_ One standard deviation now weighs the same on every column. Four segments of 1,598, 1,201, 720 and 481 holders.",
+      "href": "../slides/day4.html#scale-first"
     },
     {
       "deck": "day4",
-      "id": "writing-for-the-director",
+      "id": "choose-k",
       "n": 38,
       "session": 4,
-      "title": "An exploratory report says what was seen, how sure, and what is still open",
-      "text": "The reader is not an analyst An exploratory report says what was seen, how sure, and what is still open Findings first , each one sentence with its number, in the reader's words. One chart per finding , titled with the finding, drawn with its uncertainty. Open questions : what the data suggested and has not tested. Limits : what the data cannot show, and who is missing from it. Words to keep out \"Proves\", \"causes\", \"significant\" with no number, \"the data says\". An exploratory report writes \"we saw\", \"in this data\", \"to be tested\".",
-      "href": "../slides/day4.html#writing-for-the-director"
+      "title": "The elbow, the silhouette and the use agree on four",
+      "text": "Lab 4.4, step 4 The elbow, the silhouette and the use agree on four The sum of squares always falls: by 2,791 from 3 to 4, then by 707. Silhouette 0.57 at k = 4, the highest from 2 to 8. Four groups the board can act on.",
+      "href": "../slides/day4.html#choose-k"
     },
     {
       "deck": "day4",
-      "id": "capstone-briefing",
+      "id": "stable-segments",
       "n": 39,
       "session": 4,
-      "title": "An exploratory report on a dataset you have not seen",
-      "text": "Capstone day An exploratory report on a dataset you have not seen Ruwaq Museums Network One row per visit: museum, visitor type, minutes inside, exit rating. For the head of programmes. Awan Parks Department One row per maintenance request: park, category, days to close, resident rating. For the head of operations. Miqdam Driving Schools One row per driving test: branch, attempt, waiting days, result. For the director of training. Submit a public repository: a notebook that reruns with a fixed seed, the rendered report, a README with the findings table. Defend it live in 8 minutes, and redraw one chart with a different encoding when asked.",
-      "href": "../slides/day4.html#capstone-briefing"
+      "title": "Segments that are really there come back from another start",
+      "text": "Lab 4.4, step 4 Segments that are really there come back from another start k = 4 seeds 0, 1, 3, 4: 481 720 1,201 1,598 seed 2: 719 760 840 1,681 k = 6 seed 0: 412 481 544 644 720 1,199 seed 1: 200 481 520 686 914 1,199 Keep the best of many starts, then rerun with other seeds.",
+      "href": "../slides/day4.html#stable-segments"
     },
     {
       "deck": "day4",
-      "id": "check-report",
+      "id": "profile-segments",
       "n": 40,
       "session": 4,
-      "title": "Will this report rerun?",
-      "text": "Checkpoint Will this report rerun? A colleague sends a notebook and a PDF report. In the notebook, one cell loads cleaned_final_v3.csv from their desktop, and the bootstrap has no seed. Which request comes first? Set a seed, so that the intervals stop changing Send the cleaned file along with the notebook List the library versions that were used Start from the raw data, with the cleaning steps as code",
-      "href": "../slides/day4.html#check-report"
+      "title": "A segment is named by what its members share",
+      "text": "Lab 4.4, step 5 A segment is named by what its members share Size first: 40%, 30%, 18%, 12%. Then medians in the original units: 12 trips and no nights; one trip of 9 nights booked 62 days ahead.",
+      "href": "../slides/day4.html#profile-segments"
+    },
+    {
+      "deck": "day4",
+      "id": "kmeans-always-answers",
+      "n": 41,
+      "session": 4,
+      "title": "k-means returns k groups even where there are none",
+      "text": "Lab 4.4, stretch k-means returns k groups even where there are none The stay register Silhouette 0.26 to 0.28 for every k from 2 to 6: no k stands out, and each k still gives k tidy segments. A segment is an exploratory finding: one year, one table. Check it on new data before services are planned around it.",
+      "href": "../slides/day4.html#kmeans-always-answers"
+    },
+    {
+      "deck": "day4",
+      "id": "check-segments",
+      "n": 42,
+      "session": 4,
+      "title": "What comes first?",
+      "text": "Checkpoint What comes first? An analyst runs k-means on 12,000 members using age in years, yearly spend in riyals and visits per year. The segments differ mainly in spend. What should the analyst do first? Raise k until age and visits start to differ between the segments Log the spend, standardise all three columns, then segment again Keep the k with the highest silhouette, as the method intends Drop the spend column, since it dominates every segment",
+      "href": "../slides/day4.html#check-segments"
     },
     {
       "deck": "day4",
       "id": "lab-4-4",
-      "n": 41,
+      "n": 43,
       "session": 4,
-      "title": "A report that reruns",
-      "text": "Lab 4.4 · 25 min A report that reruns Render a notebook to a report from raw data, find why two runs disagree and why the cached numbers are stale, then choose the capstone dataset. D4_4_report_reruns.ipynb Render the draft twice and compare 5 min Fix the seed 4 min Read raw data, not the cache 5 min Check the findings table: status, check and limit 4 min Choose the capstone dataset and write two questions 7 min ✱ Stretch: Write the one line of a change log that says which numbers differ between two renders",
+      "title": "Segments of the pass holders",
+      "text": "Lab 4.4 · 25 min Segments of the pass holders Run k-means on 4,000 visitor-pass holders, see spend in riyals decide the raw segments, log and standardise the columns, choose k and profile four segments for the director. D4_4_visitor_segments.ipynb Profile the six columns and their scales 4 min k-means on the columns as they are 4 min Log the money, standardise, segment again 5 min Choose k: elbow, silhouette and stability 6 min Profile and name the segments for the director 6 min ✱ Stretch: Run the same steps on the stay register, where no segments were planted, and read the silhouette",
       "href": "../slides/day4.html#lab-4-4"
     },
     {
       "deck": "day4",
+      "id": "capstone-briefing",
+      "n": 44,
+      "session": 4,
+      "title": "An exploratory report on a dataset you have not seen",
+      "text": "Capstone day An exploratory report on a dataset you have not seen A museums network One row per visit. For the head of programmes. A municipal parks department One row per maintenance request. For the head of operations. A group of driving schools One row per driving test. For the director of training. A public repository: a notebook that reruns from the raw data with a fixed seed, the rendered report, a README with the findings table. An 8-minute defence; one chart redrawn on request.",
+      "href": "../slides/day4.html#capstone-briefing"
+    },
+    {
+      "deck": "day4",
       "id": "wrap-up",
-      "n": 42,
+      "n": 45,
       "session": 4,
       "title": "Four habits to take home",
       "text": "Day 4, and the course Four habits to take home Ask first A question with a unit and a comparison, written before the chart. Set it against something A unit, a denominator, a baseline, a mix. Draw it honestly Position for what matters, scales that fit the mark, uncertainty on the chart. Say how you know Chance checked, comparisons counted, status and limit stated, and it reruns.",
@@ -1533,10 +1596,10 @@
     {
       "deck": "day4",
       "id": "next",
-      "n": 43,
+      "n": 46,
       "session": 4,
       "title": "Your report, your defence",
-      "text": "Capstone Your report, your defence Tonight: read the data dictionary of your dataset and turn your two questions into a one-page plan. Do not open the data before the plan is written. Bring the repository with a first render that reruns, however short.",
+      "text": "Capstone Your report, your defence Tonight: choose your dataset, read its dictionary and write a one-page plan with two questions. Do not open the data before the plan is written. Bring the repository with a first render that reruns, however short.",
       "href": "../slides/day4.html#next"
     },
     {

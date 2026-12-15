@@ -3,9 +3,9 @@
   "__chart__": {
    "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
    "datasets": {
-    "data-4eb5a5fb5164bd1ba3bf6a01a42b4c7e": [
+    "data-e128a9be464c42d6bd684f6a956626b4": [
      {
-      "group": "Tilal region",
+      "group": "This region",
       "kind": "origin market",
       "mean": 4.5979020979020975,
       "year": "2025"
@@ -41,15 +41,15 @@
       "year": "2025"
      }
     ],
-    "data-870be10ddd5dfa23c7411d3cc466df61": [
+    "data-f838e59a98f882596bfe19b3e3cca2cf": [
      {
-      "group": "Tilal region",
+      "group": "This region",
       "kind": "origin market",
       "mean": 4.5,
       "year": "2024"
      },
      {
-      "group": "Tilal region",
+      "group": "This region",
       "kind": "origin market",
       "mean": 4.5979020979020975,
       "year": "2025"
@@ -120,7 +120,7 @@
    "layer": [
     {
      "data": {
-      "name": "data-870be10ddd5dfa23c7411d3cc466df61"
+      "name": "data-f838e59a98f882596bfe19b3e3cca2cf"
      },
      "encoding": {
       "color": {
@@ -174,7 +174,7 @@
     },
     {
      "data": {
-      "name": "data-4eb5a5fb5164bd1ba3bf6a01a42b4c7e"
+      "name": "data-e128a9be464c42d6bd684f6a956626b4"
      },
      "encoding": {
       "text": {
@@ -232,7 +232,7 @@
     ]
    ],
    "index": [
-    "Tilal region",
+    "This region",
     "Other regions",
     "Gulf",
     "Asia",
@@ -275,7 +275,7 @@
     ]
    ],
    "index": [
-    "Tilal region",
+    "This region",
     "Other regions",
     "Gulf",
     "Asia",

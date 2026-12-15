@@ -4,10 +4,10 @@
   "__chart__": {
    "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
    "data": {
-    "name": "data-2555a9a67e83fb16504eb49e9feac836"
+    "name": "data-c242e3b7894e6b593aea53471d092cb0"
    },
    "datasets": {
-    "data-2555a9a67e83fb16504eb49e9feac836": [
+    "data-c242e3b7894e6b593aea53471d092cb0": [
      {
       "hi": 4.440677966101695,
       "label": "Terrace Farms (n = 59)",
@@ -28,11 +28,11 @@
      },
      {
       "hi": 4.240118243243243,
-      "label": "Tilal Fort (n = 296)",
+      "label": "Upland Fort (n = 296)",
       "lo": 4.047212837837838,
       "mean": 4.148648648648648,
       "n": 296,
-      "site": "Tilal Fort",
+      "site": "Upland Fort",
       "width": 0.1929054054054049
      },
      {
@@ -113,7 +113,7 @@
        "sort": [
         "Terrace Farms (n = 59)",
         "Souq Walk (n = 442)",
-        "Tilal Fort (n = 296)",
+        "Upland Fort (n = 296)",
         "Juniper Park (n = 249)",
         "Honey Museum (n = 167)",
         "Stone Village (n = 199)",
@@ -141,7 +141,7 @@
        "sort": [
         "Terrace Farms (n = 59)",
         "Souq Walk (n = 442)",
-        "Tilal Fort (n = 296)",
+        "Upland Fort (n = 296)",
         "Juniper Park (n = 249)",
         "Honey Museum (n = 167)",
         "Stone Village (n = 199)",
@@ -188,7 +188,7 @@
      4.2964366516
     ],
     [
-     "Tilal Fort",
+     "Upland Fort",
      296,
      4.1486486486,
      4.0472128378,
@@ -257,7 +257,7 @@
  ],
  "inside": [
   [
-   "Tilal region",
+   "This region",
    101,
    4.544554455445544,
    4.4304455445544555,
@@ -311,7 +311,7 @@
      4.2171945701
     ],
     [
-     "Tilal Fort",
+     "Upland Fort",
      296,
      4.1486486486
     ],

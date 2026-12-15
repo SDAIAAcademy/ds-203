@@ -8,9 +8,9 @@ Choose one of the three in `data/`. Each is synthetic, was generated for this co
 
 | File | One row is | The reader |
 |---|---|---|
-| `data/ruwaq_museums.csv` | one visit to one of eight museums of the Ruwaq Museums Network | the network's head of programmes |
-| `data/awan_parks.csv` | one maintenance request in one of eight parks of the Awan Parks Department | the head of park operations |
-| `data/miqdam_driving.csv` | one driving test at one of eight branches of Miqdam Driving Schools | the schools' director of training |
+| `data/museums.csv` | one visit to one of eight museums of a museums network | the network's head of programmes |
+| `data/parks.csv` | one maintenance request in one of eight parks of a municipal parks department | the head of park operations |
+| `data/driving_schools.csv` | one driving test at one of eight branches of a group of driving schools | the schools' director of training |
 
 You may use an approved public dataset in place of these, for example one from the national Open Data Platform, if the trainer agrees before the capstone day. It must hold no personal data, and its licence must allow publication of your charts.
 
@@ -38,7 +38,7 @@ report.html          the rendered report
 data/                the raw file, unchanged
 ```
 
-`labs/report/board_note.py` and `U.render_report` of lab 4.4 show one way to do this; any tool that gives one path from the raw data to the page is accepted.
+One way, as in FN-102: keep the analysis in one notebook with the seed set in its first cell and render it from a clean kernel with `jupyter nbconvert --to html --execute report.ipynb`. Any tool that gives one path from the raw data to the page is accepted.
 
 ## The defence · 8 minutes
 
