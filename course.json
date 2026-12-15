@@ -1095,6 +1095,18 @@
     "time series",
     "trend",
     "seasonality|season|seasonal",
-    "Simpson's paradox"
+    "Simpson's paradox",
+    "mark",
+    "encoding",
+    "visual channel|channel",
+    "grammar of graphics",
+    "small multiples",
+    "shared scale",
+    "free scale",
+    "dual-axis chart",
+    "categorical",
+    "sequential",
+    "diverging",
+    "colour-vision deficiency"
   ]
 }
