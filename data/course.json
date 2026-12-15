@@ -1,10 +1,10 @@
 {
   "v": 1,
-  "engine": "1.0.5",
+  "engine": "1.1.1",
   "build": {
-    "at": "2026-12-15T11:40:43Z",
-    "version": "2027.4.0",
-    "commit": "e5d54a8"
+    "at": "2026-12-15T23:48:31Z",
+    "version": "2027.5.0",
+    "commit": "58567eb"
   },
   "lang": "en",
   "dir": "ltr",
@@ -15,7 +15,7 @@
   "course": {
     "id": "ds-203",
     "code": "DS-203",
-    "version": "2027.4.0",
+    "version": "2027.5.0",
     "title": "Exploratory Analysis and Visualisation",
     "tagline": "Answer a director's questions from her own data: written questions first, charts that do not mislead, patterns checked against chance, and segments found without labels",
     "description": "Participants answer a fictional regional tourism board's questions by exploring its data, starting every analysis from written questions. They profile tables, examine distributions, relationships and change over time, build charts with a grammar of graphics and scales that do not mislead, test by resampling whether a pattern could be chance, and find segments without labels with k-means on scaled data. They repair misleading charts and write findings that state what is and is not shown, in a notebook that reruns from raw data.",
@@ -719,7 +719,7 @@
             "n": 1,
             "label": "Session 1",
             "title": "Could it be chance",
-            "summary": "Applying the resampling of DS-201 to patterns found by exploring: which rule for which pattern, and what to do with the result",
+            "summary": "Two chance checks, recapped and applied to patterns found by exploring: which check for which pattern, and what to do with the result",
             "outcomes": [
               "Choose shuffling for a gap between groups and resampling for an interval",
               "Resample the unit that was sampled, here the week",

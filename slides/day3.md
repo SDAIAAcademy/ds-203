@@ -1,7 +1,7 @@
 ---
 course: "Exploratory Analysis and Visualisation"
 code: "DS-203"
-version: "2027.4.0"
+version: "2027.5.0"
 deck: "day3"
 day: 3
 language: "en"
@@ -40,7 +40,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 
 - A. The average number of late deliveries per branch
 - B. The number of late deliveries in the quarter before
-- C. A p-value for the difference between the branches
+- C. A test of whether the gap between branches is chance
 - D. The deliveries Branch C made, so 310 becomes a rate
 
 ### Session 1: Marks, encodings and scales
@@ -53,22 +53,24 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - Rank position, length, area and colour by how precisely they are read
 - Build a layered chart from a written specification
 
+Course map: Day 3 of 4, session 1 of 4
+
 #### [day3#chart-as-specification] Every chart is four decisions
 
-*The grammar of graphics*
+*Describing any chart*
 
 | Part | The decision | In lab 3.1 |
 | --- | --- | --- |
 | **Data** | what one row is | one site: complaints, visitors, rate |
 | **Marks** | the shape drawn for each row | a circle, a rule, a text |
-| **Encodings** | which column drives which visual channel | rate → x, site → y, visitors → size |
+| **Encodings** | which column drives which visual channel: position, length, size, colour | rate → x, site → y, visitors → size |
 | **Scales** | how values become positions, sizes and colours | x from zero; sites sorted by rate |
 
-> **Why think this way.** "Bar chart" and "scatter plot" are names for a few common combinations. The four parts describe all of them, and tell you what to change.
+> **The grammar of graphics** describes every chart by these four parts. "Bar chart" names one common combination.
 
 #### [day3#channels-ranked] Give the most precise channel to the comparison that matters
 
-*Not all channels are read equally well*
+*Reading precision*
 
 | Item | Value |
 | --- | --- |
@@ -78,13 +80,13 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 | Area |  |
 | Colour intensity | least precise |
 
-- Colour hue tells categories apart; it does not order them.
 - A small difference shows in position long before it shows in area or shade.
-- Sort bars by value, unless the categories have an order of their own.
+- Colour hue tells groups apart; it does not order them.
+- Sort bars by value, unless the groups have an order of their own.
 
 #### [day3#specification-to-code] The written specification and the code have the same four parts
 
-*Lab 3.1, steps 2 and 3*
+*The four parts in code*
 
 ```python
 alt.Chart(rates).mark_circle().encode(                       # data, mark
@@ -100,7 +102,7 @@ alt.Chart(rates).mark_circle().encode(                       # data, mark
 
 #### [day3#layers] Layers share the data and the scales, and add one mark each
 
-*Lab 3.1, step 4*
+*Adding marks*
 
 Figure: Rule, circle and text: three layers.
 
@@ -114,12 +116,12 @@ alt.layer(rule, dot, label)
 
 #### [day3#change-one-mark] Change one part and you can say what was gained and lost
 
-*Lab 3.1, step 5*
+*Points or bars*
 
 Figure: The same data, x and y, as bars.
 
-- A bar's length already carries the rate, so size is taken: **the visitors drop off the chart**.
 - Bars are familiar and read fast.
+- A bar's length already carries the rate, so size is taken: **the visitors drop off the chart**.
 - A bar is measured from its base. A point is read by its place.
 
 > **The rule that follows.** Bars and areas need an axis from zero. Points and lines may use an axis that starts elsewhere, if the chart says so.
@@ -161,39 +163,42 @@ Rebuild one chart from a written specification: complaint rates by site as marks
 - Choose shared scales to compare levels and free scales to compare shapes
 - State the scale choice on the chart
 
-#### [day3#crowded-chart] Five lines on one panel answer one question and hide four
+Course map: Day 3 of 4, session 2 of 4
 
-*Lab 3.2, step 1*
+#### [day3#crowded-chart] When does each market peak?
+
+*Five markets on one panel*
 
 Figure: Monthly arrivals by origin market.
 
-- You can read which market is largest.
-- When does Europe peak? Does Asia have a season? The bottom tenth of the chart holds three lines.
-- The legend has to be decoded for every line.
+- When does Europe peak? Does Asia have a season?
+- The bottom tenth of the chart holds three lines; the legend is decoded for every line.
+- One panel answers one question, which market is largest, and hides four.
 
 #### [day3#shared-scales] Small multiples: the same chart, one panel per group
 
-*Lab 3.2, step 2*
+*One panel per group*
 
 Figure: One y scale for all panels.
 
 - No legend: each panel is labelled. Once one panel is understood, all are.
-- A **shared scale** compares levels across panels: who is big.
+- A shared scale, one y scale for every panel, compares levels across panels: who is big.
 - Asia and Europe are still flat lines.
 
-#### [day3#free-scales] A scale per panel shows each group's shape
+#### [day3#free-scales] Give each panel its own scale, and the shapes appear
 
-*Lab 3.2, step 3*
+*A scale per panel*
 
 Figure: Each panel has its own scale from zero.
 
+- A free scale fits each panel to its own group, still from zero.
 - Europe peaks in **December**, in every other market's low season.
 - Asia has almost no season and the steepest growth.
 - Heights can no longer be compared across panels, and the chart says so.
 
 #### [day3#which-scale-for-which-question] The question chooses the scale
 
-*Lab 3.2, steps 4 and 5*
+*Choosing the scale*
 
 | The reader should compare | Scales | Because |
 | --- | --- | --- |
@@ -250,6 +255,8 @@ Facet arrivals by origin market, draw the panels with shared and with free scale
 - Repair a chart by changing its scale, window, measure or encoding
 - Say what a reader concludes before and after the repair
 
+Course map: Day 3 of 4, session 3 of 4
+
 #### [day3#six-faults] Six charts, every number correct, every impression wrong
 
 *The board's earlier report*
@@ -272,7 +279,7 @@ Figure: As published: the axis runs from 4.0 to 4.2.
 Figure: Repaired: bars from zero.
 
 - A bar says "this much". Cut the base and the 2025 bar is half the 2024 bar for a fall of 2%.
-- If 0.08 matters, use points on a stated axis, with intervals.
+- If 0.08 matters, use points on a stated axis, with the uncertainty shown (Day 4).
 
 #### [day3#fault-picked-window] "Arrivals up 37% in a year"
 
@@ -304,7 +311,7 @@ Figure: As published: two y axes, each fitted to its line.
 
 Figure: Repaired: one variable against the other.
 
-- With two free axes, any two series can be made to overlap. Where they cross means nothing.
+- A dual-axis chart gives each series its own y axis. With two free axes, any two series can be made to overlap.
 - The scatter shows the relation at its true strength: 0.70, loosely.
 
 #### [day3#fault-running-total] "Local visits keep climbing"
@@ -341,7 +348,7 @@ Figure: Repaired: three periods of equal length.
 
 #### [day3#before-you-publish] Five questions before a chart goes out
 
-*Lab 3.3, step 4*
+*A checklist*
 
 - Does a bar or an area start at zero?
 - Is the whole period shown, in equal steps?
@@ -386,6 +393,8 @@ Repair six misleading charts from the board's earlier report and name each fault
 - Add a second channel so that colour is never the only carrier
 - Produce one chart in Arabic and in English from the same code
 
+Course map: Day 3 of 4, session 4 of 4
+
 #### [day3#palette-by-variable] The type of the variable chooses the kind of palette
 
 *Colour is an encoding*
@@ -405,19 +414,19 @@ Figure: Heatmap of 24 months, 2024 and 2025 in two rows and January to December 
 - Excess over the baseline of lab 2.3: orange above, blue below, white at zero.
 - Equal ends, −30 to +30, so equal gaps look equal.
 
-#### [day3#colour-vision] Test the palette for colour-vision deficiency
+#### [day3#colour-vision] Can every reader tell these lines apart?
 
-*Lab 3.4, step 1*
+*Accessible colour*
 
 Figure: The draft chart: five lines of yearly arrivals indexed to 100 in 2023, in red, green, orange, brown and blue, with axis titles year and index and the title Arrivals
 
+- Some readers have a colour-vision deficiency: colours that differ for you look alike to them.
 - Under red-green deficiency the draft's red and green are **7 units** apart: hard to tell.
-- The Okabe-Ito palette keeps every pair above **18**.
-- Do not trust the look on your own screen.
+- The Okabe-Ito palette keeps every pair above **18**. Test it; do not trust your own screen.
 
 #### [day3#second-channel] Colour is never the only carrier
 
-*Lab 3.4, step 2*
+*Redundant encoding*
 
 Figure: Safe palette, and a dash pattern per market.
 
@@ -441,7 +450,7 @@ Figure: Safe palette, and a dash pattern per market.
 
 #### [day3#one-function-two-languages] The words live in a file; the chart is drawn by one function
 
-*Lab 3.4, step 3*
+*Two languages*
 
 ```python
 L = U.js("labels.json")                       # every text, in Arabic and English
@@ -460,7 +469,7 @@ def chart(data, lang):
 
 #### [day3#arabic-details] In Arabic the words move; the data does not
 
-*Lab 3.4, step 4*
+*The Arabic chart*
 
 Figure: The Arabic version, from the same function.
 
@@ -507,7 +516,7 @@ Make one chart readable in Arabic and English and colour-blind safe: test the pa
 
 *Day 4*
 
-Could it be chance, how to draw what is not known, why the best of many comparisons looks real, and segments found without labels.
+Could it be chance, how to draw what is not known, why the best of many comparisons looks real, and groups found in data without labels.
 
-- Tomorrow uses the bootstrap and the permutation test of DS-201. Reread your notes on both.
+- Tonight, pick one finding of this week that you would announce, and ask: could it be chance?
 - Tomorrow evening you choose your capstone dataset.

@@ -1,7 +1,7 @@
 ---
 course: "Exploratory Analysis and Visualisation"
 code: "DS-203"
-version: "2027.4.0"
+version: "2027.5.0"
 deck: "day2"
 day: 2
 language: "en"
@@ -53,9 +53,13 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - Reveal a relation in an overplotted scatter with transparency and binning
 - Explain why a correlation changes with the unit it is computed on
 
+Course map: Day 2 of 4, session 1 of 4
+
 #### [day2#one-unit-first] Two tables relate only at one unit of observation
 
 *Before two variables can meet*
+
+> **Recap.** A join combines two tables, matching their rows on a shared column such as the date.
 
 1. **tickets** 150,000 sales, summed to tickets per day
 2. **occupancy** 43,840 hotel-days, rooms sold over rooms
@@ -64,18 +68,18 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - Bring each table to the unit of the answer, then join.
 - **Count the rows before and after.** More rows: something was repeated. Fewer: something was dropped.
 
-#### [day2#overplotting] 43,840 opaque points draw a block, not a relation
+#### [day2#overplotting] Does occupancy rise with ticket sales?
 
 *The first attempt*
 
 Figure: Every point is there. Nothing can be read.
 
-- A scatter plot shows each unit as a point. Past a few thousand, points hide points.
-- **Overplotting** hides density, and density is the message.
+- A scatter plot shows each unit as a point: here, 43,840 hotel-days.
+- Past a few thousand, points hide points. This overplotting hides where most of them are, and that is the message.
 
 #### [day2#transparency] Transparency turns overlap into darkness
 
-*Repair 1 · Lab 2.1, step 2*
+*Repair 1*
 
 Figure: The same points at opacity 0.04.
 
@@ -88,16 +92,16 @@ alt.Chart(hd).mark_circle(size=8, opacity=0.04).encode(x="tickets_day:Q", y="rat
 
 #### [day2#binned-heatmap] Bin both axes and colour by count
 
-*Repair 2 · Lab 2.1, step 3*
+*Repair 2*
 
 Figure: A histogram in two dimensions.
 
-- Each cell counts the hotel-days that fall in it. The count goes to colour.
+- Each cell counts the hotel-days in it, and its colour shows the count: a heatmap.
 - It shows **where** the points are. It does not yet say **how much** occupancy rises.
 
 #### [day2#binned-medians] To read "how much", summarise y inside bins of x
 
-*Repair 3 · Lab 2.1, step 4*
+*Repair 3*
 
 Figure: Eight groups of days, equal in size, by tickets sold.
 
@@ -105,16 +109,17 @@ Figure: Eight groups of days, equal in size, by tickets sold.
 - Quietest eighth: **40%** of rooms sold. Busiest eighth: **77%**.
 - The y axis runs from 0 to 100%, so the rise is drawn at its true size.
 
-#### [day2#correlation-and-unit] One relation, two units, two correlations
+#### [day2#correlation-and-unit] One relation, two units, two numbers
 
-*Lab 2.1, step 5*
+*The same relation, by week*
+
+> **Recap.** The correlation coefficient r runs from −1 to 1: how closely the points follow a straight line.
 
 - **0.39** across 43,840 hotel-days
 - **0.70** across 156 weeks, all hotels together
 
 - Adding up 40 hotels and 7 days averages away what is particular to one hotel on one night.
-- Weeks answer: does the region's occupancy move with the sites?
-- Hotel-days answer: can one hotel's night be told from the day's ticket sales?
+- Weeks answer: does the region's occupancy move with the sites? Hotel-days answer: can one hotel's night be told from the day's ticket sales?
 
 > **There is no "the correlation".** Report the coefficient with its unit and its number of units.
 
@@ -175,7 +180,9 @@ Plot hotel occupancy against ticket sales for 43,840 hotel-days, first as a soli
 - Colour a map by a rate on its exposure, not by a count
 - Mark the cells of a table that a publication rule holds back
 
-#### [day2#counts-rank-size] A ranking by count is mostly a ranking by size
+Course map: Day 2 of 4, session 2 of 4
+
+#### [day2#counts-rank-size] Is the Cable Car our problem site?
 
 *Ask 3 of the brief*
 
@@ -189,7 +196,7 @@ Plot hotel occupancy against ticket sales for 43,840 hotel-days, first as a soli
 
 - "A lot of complaints about the Cable Car": 599 of 2,418, a quarter of the log.
 - It also receives a quarter of all visitors.
-- A count answers "where is the workload?", not "where does a visit go wrong?".
+- A count ranks by size: it answers "where is the workload?", not "where does a visit go wrong?".
 
 #### [day2#choose-a-denominator] The denominator is whoever could have produced the event
 
@@ -205,7 +212,7 @@ Plot hotel occupancy against ticket sales for 43,840 hotel-days, first as a soli
 
 #### [day2#aggregate-then-join] Bring each table to the unit of the answer, then join
 
-*Lab 2.2, step 2*
+*Rates in SQL*
 
 ```sql
 -- file: DuckDB
@@ -220,9 +227,9 @@ ORDER BY per_thousand DESC
 - Nine rows in, nine rows out. The totals still read 2,418 complaints and all tickets sold.
 - Joining raw tables on `site` pairs every complaint with every sale.
 
-#### [day2#two-rankings] By rate, the Cable Car is fifth and the smallest site is first
+#### [day2#two-rankings] The same sites, ranked by rate
 
-*Lab 2.2, step 3*
+*Count against rate*
 
 Figure: Complaints per thousand visitors, 2023 to 2025.
 
@@ -230,30 +237,30 @@ Figure: Complaints per thousand visitors, 2023 to 2025.
 - Terrace Farms: seventh by count, **first** by rate (13.8), on 167 complaints.
 - Wadi Trail is high on both readings of "problem": fourth by count (243), second by rate (11.4).
 
-#### [day2#map-of-counts] A map coloured by count shows where the visitors are
+#### [day2#map-of-counts] First-aid call-outs to visitors, by district
 
-*The same fault on a map*
+*A neighbouring region*
 
 Figure: A neighbouring region, nine districts as equal tiles. Synthetic data.
 
-- A **choropleth** colours each area by one number.
+- A choropleth colours each area by one number.
 - Central holds 261 of 714 call-outs (37%) and 43% of the visitor-days.
-- Across the nine districts, call-outs and visitor-days correlate at **0.98**. The left map repeats the right one.
+- Across the nine districts, call-outs and visitor-days correlate at **0.98**. The left map repeats the right one: it shows where the visitors are.
 
-#### [day2#map-of-rates] Colour the rate on the exposure, not the count
+#### [day2#map-of-rates] Colour the rate, not the count
 
 *Divide, then colour*
 
 Figure: Call-outs per 100,000 visitor-days, 2025. Synthetic data.
 
-- The base is whoever could have needed a call-out: visitor-days, not residents or square kilometres.
+- The base, or exposure, is whoever could have needed a call-out: visitor-days, not residents or square kilometres.
 - Central: first by count, **seventh of eight** by rate (32).
 - North-West: sixth by count, **first** by rate: 63 calls on 45,000 visitor-days, 140.
 - South-East: 6 calls; one more moves its rate by a sixth. Grey, with its count.
 
 #### [day2#small-cells] Cut finer and some of the highest rates rest on the fewest cases
 
-*Lab 2.2, steps 4 and 5*
+*Site by origin*
 
 | Site × origin | Complaints | Visitors | Published |
 | --- | --- | --- | --- |
@@ -267,15 +274,13 @@ Figure: Call-outs per 100,000 visitor-days, 2025. Synthetic data.
 
 #### [day2#withheld-is-not-hidden] A withheld cell beside a published total can be recovered
 
-*The stretch of lab 2.2*
+*Recovering a withheld cell*
 
 - **By subtraction.** Honey Museum: 139 complaints in total, four origin cells published, one withheld. The fifth is 139 minus the four: 8.
 - **What the analyst does.**
-  - marks every cell that fails the rule
+  - flags every cell that fails the rule
   - checks each row and column for a single withheld cell
   - hands the table to the person who owns the rule
-
-> **Where this continues:** second-cell suppression and output checks are DS-207.
 
 #### [day2#check-rates] Which sentence can be printed?
 
@@ -314,11 +319,13 @@ Convert complaints to rates per thousand visitors by site and by origin, compare
 - Compare a month with the same month a year earlier and with a seasonal baseline
 - Mark the months that exceed the baseline and say by how much
 
+Course map: Day 2 of 4, session 3 of 4
+
 #### [day2#trend-season-event] A monthly line holds three things at once
 
-*Reading a time series*
+*Arrivals, month by month*
 
-Figure: Arrivals per month, all origin markets.
+Figure: Arrivals per month, all origin markets: one number per month, in order, a time series.
 
 - **Trend:** each summer peak is higher than the last.
 - **Season:** the same shape every year, highest in July.
@@ -328,20 +335,20 @@ Figure: Arrivals per month, all origin markets.
 
 #### [day2#seasonal-profile] A seasonal index says how a month compares with an average month
 
-*Lab 2.3, step 2*
-
-- **1.43** July: 43% above an average month
-- **0.78** January: 22% below
+*The season in numbers*
 
 - Divide each month of 2023 by the mean of its twelve months.
 - Twelve numbers with a mean of 1.
 - 2023 had no festival, so its shape is the season alone.
 
+- **1.43** July: 43% above an average month
+- **0.78** January: 22% below
+
 > **What goes wrong.** "Arrivals rose 30% from May to July" describes the calendar. It happens every year.
 
-#### [day2#year-on-year] The same month a year earlier removes the season, and hides what repeats
+#### [day2#year-on-year] Each festival month against the same month a year earlier
 
-*Lab 2.3, step 3*
+*A common comparison*
 
 | Month | Festival | Change on a year earlier |
 | --- | --- | --- |
@@ -349,12 +356,12 @@ Figure: Arrivals per month, all origin markets.
 | February 2025 | Heritage Nights, first edition | +27% |
 | October 2025 | Honey Festival, second edition | +7% |
 
-- A typical month grew **6.9%** on the year before.
+- Year on year, the same month cancels the season; a typical month grew **6.9%**.
 - October 2025 looks ordinary because it is compared with October 2024, which had the same festival.
 
 #### [day2#seasonal-baseline] A baseline is what the month would have been: season times trend
 
-*Lab 2.3, step 4*
+*Festival months, measured*
 
 Figure: Actual arrivals and the baseline, dashed.
 
@@ -406,6 +413,8 @@ Plot monthly arrivals, separate the summer season from the trend and mark the tw
 - Detect a reversal between a total and its groups
 - Report a comparison at a fixed mix
 
+Course map: Day 2 of 4, session 4 of 4
+
 #### [day2#two-true-tables] Satisfaction fell overall and rose in every market
 
 *Ask 5 of the brief*
@@ -438,10 +447,11 @@ overall mean  =  sum over groups of ( share of the group  ×  mean of the group 
 
 - The total moves when the group means move, **or** when the shares move.
 - Here the means all rose by about 0.1 and the shares moved against them.
+- A total that reverses the direction of its parts this way is Simpson's paradox.
 
 #### [day2#the-mix-changed] The markets that score lowest grew from a quarter of the responses to almost half
 
-*Lab 2.4, step 3*
+*Who answered*
 
 | Item | Value |
 | --- | --- |
@@ -457,7 +467,7 @@ Bars: share of survey responses in 2025. Values: 2024 → 2025.
 
 #### [day2#reversal-chart] One chart can hold the parts and the total
 
-*Lab 2.4, step 5*
+*For the report*
 
 Figure: Mean satisfaction, 1 to 5. Each line is labelled at its end.
 
@@ -467,7 +477,7 @@ Figure: Mean satisfaction, 1 to 5. Each line is labelled at its end.
 
 #### [day2#fixed-mix] Hold the mix fixed, and the comparison answers one question
 
-*Lab 2.4, step 4*
+*A what-if figure*
 
 - **4.15** 2024, as surveyed
 - **4.07** 2025, as surveyed
@@ -532,6 +542,6 @@ Find the satisfaction reversal once visitor origin is taken into account: down o
 
 *Day 3*
 
-A chart as a specification, small multiples, six misleading charts to repair, and one chart in Arabic and English.
+A chart as a specification, one panel per group, six misleading charts to repair, and one chart in Arabic and English.
 
 - Tonight, look at one chart in a report you receive at work and ask where its y axis starts.

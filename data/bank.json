@@ -6,7 +6,7 @@
     "code": "DS-203",
     "title": "Exploratory Analysis and Visualisation",
     "lang": "en",
-    "version": "2027.4.0"
+    "version": "2027.5.0"
   },
   "questions": [
     {
@@ -75,7 +75,7 @@
       "prompt": "The sites and ticketing manager asks whether visitors from other regions come for one kind of trip or several. You have their 17,367 stays with the nights of each. What do you draw first?",
       "options": [
         "A box plot of nights for that market",
-        "A bar with the mean number of nights and an error bar",
+        "A bar with the mean number of nights",
         "A histogram of nights with bins seven nights wide",
         "A histogram of nights with one bin for each night"
       ],
@@ -285,7 +285,7 @@
       "options": [
         "The average number of late deliveries per branch",
         "The number of late deliveries in the quarter before",
-        "A p-value for the difference between the branches",
+        "A test of whether the gap between branches is chance",
         "The deliveries Branch C made, so 310 becomes a rate"
       ],
       "correct": [

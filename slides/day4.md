@@ -1,7 +1,7 @@
 ---
 course: "Exploratory Analysis and Visualisation"
 code: "DS-203"
-version: "2027.4.0"
+version: "2027.5.0"
 deck: "day4"
 day: 4
 language: "en"
@@ -27,7 +27,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 
 *Today*
 
-- **Session 1 · Could it be chance**: Applying the resampling of DS-201 to patterns found by exploring: which rule for which pattern, and what to do with the result
+- **Session 1 · Could it be chance**: Two chance checks, recapped and applied to patterns found by exploring: which check for which pattern, and what to do with the result
 - **Session 2 · Showing uncertainty**: Drawing uncertainty: interval marks, what a bar hides, and captions that say what the interval is
 - **Session 3 · The traps of exploring**: Why the best of many comparisons looks real, how to count the comparisons made, and what turns an exploratory finding into a confirmed one
 - **Session 4 · Segments without labels**: Segmentation without labels: k-means after a log and standardising, choosing k with the elbow, the silhouette and stability, and profiling segments by behaviour
@@ -53,6 +53,8 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - Resample the unit that was sampled, here the week
 - Decide to report, qualify or drop a pattern and give the reason
 
+Course map: Day 4 of 4, session 1 of 4
+
 #### [day4#three-patterns] Three patterns, and three decisions open for each
 
 *What the board wants to announce*
@@ -67,26 +69,28 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 | **Qualify** | it stands, with a stated limit |
 | **Drop** | the data does not support announcing it |
 
-#### [day4#which-rule] Shuffle to test a difference; resample to put an interval on an estimate
+#### [day4#which-rule] Which check answers which question?
 
-*From DS-201, in one slide*
+*Two chance checks*
 
-|  | Permutation test | Bootstrap |
-| --- | --- | --- |
-| **Question** | could this gap arise if the label meant nothing? | how far could this estimate move with another sample? |
-| **Procedure** | shuffle the labels, recompute the gap | draw the units again with replacement, recompute |
-| **Result** | a p-value | an interval |
+> **Recap.** A permutation test shuffles the group labels and recomputes the gap, many times. Its p-value is the share of shuffled gaps at least as far from zero as the observed one.
+
+It asks: could this gap arise if the label meant nothing?
+
+> **Recap.** The bootstrap resamples: it draws the units again with replacement and recomputes the estimate, many times. The middle 95% of the results is a 95% interval.
+
+It asks: how far could this estimate move with another sample?
 
 > **New today:** applying them to patterns found by exploring.
 
-#### [day4#weekend-gap] Shuffled labels give this gap one time in three
+#### [day4#weekend-gap] Could the weekend gap be chance?
 
-*Lab 4.1, steps 1 to 3*
+*The weekend claim*
 
 Figure: Gaps under shuffled labels; the lines mark the observed gap.
 
 - Weekend 4.13, weekday 4.11: a gap of **+0.02**.
-- p-value about **0.35**.
+- Shuffled labels give a gap this large about one time in three: p-value about **0.35**.
 - Decision: **drop** the claim.
 
 #### [day4#drop-is-not-no-effect] "Drop" means "this data cannot tell", not "there is no difference"
@@ -101,7 +105,7 @@ Figure: Gaps under shuffled labels; the lines mark the observed gap.
 
 #### [day4#resample-the-unit] Resample the unit that was sampled: here, the week
 
-*Lab 4.1, steps 4 and 5*
+*Sites and hotels*
 
 - **43,840 hotel-days.** Forty hotels share one day's weather and ticket total; resampled as independent, they give an interval far too narrow.
 - **156 weeks.** One row per week. Draw 156 weeks with replacement, recompute the correlation, repeat 5,000 times.
@@ -113,9 +117,9 @@ r[i] = np.corrcoef(x[k], y[k])[0, 1]
 
 > **What goes wrong:** counting rows as evidence instead of independent units.
 
-#### [day4#correlation-interval] The correlation is not chance, and still needs a qualifier
+#### [day4#correlation-interval] The weekly correlation, with its interval
 
-*Lab 4.1, steps 5 and 6*
+*The second pattern*
 
 - **0.70** weekly tickets and hotel occupancy
 - **0.60 to 0.78** 95% bootstrap interval, 156 weeks
@@ -173,6 +177,8 @@ Permutation-test the claimed weekend effect on satisfaction and bootstrap the co
 - Read overlapping and separate intervals without overclaiming
 - Write a caption that names the interval, the sample size and the limit
 
+Course map: Day 4 of 4, session 2 of 4
+
 #### [day4#what-a-bar-hides] "Terrace Farms is our best-rated site"
 
 *The earlier report*
@@ -185,7 +191,7 @@ Figure: As published: mean satisfaction in 2025.
 
 #### [day4#interval-per-site] Every estimate on a chart gets an interval
 
-*Lab 4.2, steps 1 and 2*
+*How sure, site by site*
 
 | Site | Responses | Mean | 95% interval |
 | --- | --- | --- | --- |
@@ -199,7 +205,7 @@ Figure: As published: mean satisfaction in 2025.
 
 #### [day4#points-with-intervals] A point, a line for the interval, and n beside the name
 
-*Lab 4.2, step 3*
+*Drawing uncertainty*
 
 Figure: Mean satisfaction in 2025 with 95% bootstrap intervals.
 
@@ -208,7 +214,7 @@ Figure: Mean satisfaction in 2025 with 95% bootstrap intervals.
 
 #### [day4#reading-intervals] Overlap does not prove equality: compute the interval of the difference
 
-*Lab 4.2, step 4*
+*Overlap*
 
 - Two intervals that do not overlap: the groups differ.
 - Two intervals that overlap: this sample cannot order them. They may still differ.
@@ -220,7 +226,7 @@ Figure: Mean satisfaction in 2025 with 95% bootstrap intervals.
 
 *Which mark for which chart*
 
-- **Point and interval.** For a few estimates by group. The default of this course.
+- **Point and interval.** For a few estimates by group.
 - **Band around a line.** For an estimate over time: a shaded band from the lower to the upper end at each date.
 - **The data itself.** With small groups, draw every value as a faint point behind the estimate. Twelve points say "twelve" better than any interval.
 
@@ -228,7 +234,7 @@ Figure: Mean satisfaction in 2025 with 95% bootstrap intervals.
 
 #### [day4#caption-for-uncertainty] The caption names the interval, the sample and the limit
 
-*Lab 4.2, step 5*
+*Words for uncertainty*
 
 **As published:** Terrace Farms is our best-rated site.
 
@@ -270,6 +276,8 @@ Add intervals to the satisfaction bar chart of the earlier report, find which si
 - Simulate the most striking gap that chance alone produces among that many comparisons
 - Mark a finding exploratory or confirmed and name the check it needs
 
+Course map: Day 4 of 4, session 3 of 4
+
 #### [day4#the-headline] "At the Honey Museum, weekend visitors were far more satisfied in 2025"
 
 *A week after the weekend claim was dropped*
@@ -281,18 +289,20 @@ Add intervals to the satisfaction bar chart of the earlier report, find which si
 - It passes a chance check. It is large enough to matter.
 - One question is left: **how was it found?**
 
-#### [day4#count-the-comparisons] It was the most striking of 27 comparisons
+#### [day4#count-the-comparisons] How many gaps were looked at?
 
-*Lab 4.3, step 2*
+*How it was found*
 
 Figure: Twenty-seven points, one per site and year, showing the weekend minus weekday gap in satisfaction in standard errors, sorted: they scatter from about minus 1.5 to plus 2.2 around zero, with the Honey Museum 2025 highlighted at the top as the only one beyond 2
 
-- Nine sites, three years: 27 gaps were looked at. One was kept.
+> **Recap.** The standard error is how far an estimate typically moves from sample to sample.
+
+- Nine sites, three years: 27 gaps, in standard errors. One was kept, the most striking.
 - 16 are above zero, 11 below.
 
 #### [day4#at-least-one] With 27 comparisons of nothing, a "finding" is the likely outcome
 
-*Lab 4.3, step 3*
+*The arithmetic of many looks*
 
 ```text
 # file: the chance of at least one p-value below 0.05
@@ -307,7 +317,7 @@ Figure: Twenty-seven points, one per site and year, showing the weekend minus we
 
 #### [day4#simulate-the-search] Check the method that was used, search included
 
-*Lab 4.3, step 4*
+*Simulating the search*
 
 Figure: The most striking of 27 gaps when the labels mean nothing.
 
@@ -324,23 +334,23 @@ Figure: The most striking of 27 gaps when the labels mean nothing.
 - Which rows: all responses, or "excluding" a bad month?
 - Which period: 2025, or the last six months?
 
-- **In the board's past report.** "Visitors who arrive on a Tuesday spend the most": spend tabulated by every day of the week, every origin and every purpose, and the largest cell reported.
+- **In the board's past report.** "Visitors who arrive on a Tuesday spend the most": spend tabulated by day, origin and purpose, and the largest cell reported.
 
 > **No bad faith is needed:** looking until something stands out is many tests, remembered as one.
 
 #### [day4#exploratory-or-confirmed] What makes a finding confirmed is the order of events
 
-*Lab 4.3, step 5*
+*Two kinds of finding*
 
 - **Confirmed.** The question was written down **before** the data that answers it was looked at. "Guided visits are rated higher": noticed in the 2023 survey, written down, then tested once on the 2024 survey.
 - **Exploratory.** The data suggested the question. "Hotels in the Ridge zone fill up before the Honey Festival": seen in a chart of 2024 while looking for something else.
 
-- Exploratory is a label, not an insult: it is where questions come from.
+- Exploratory is a label, not an insult.
 - The same data cannot both suggest a pattern and confirm it.
 
 #### [day4#from-exploratory-to-confirmed] An exploratory finding is reported with its count and its next test
 
-*Lab 4.3, step 6*
+*What becomes of the headline*
 
 1. **1 · Label** "Exploratory", in the sentence itself
 2. **2 · Count** how many comparisons it was chosen from
@@ -351,7 +361,7 @@ Figure: The most striking of 27 gaps when the labels mean nothing.
 
 #### [day4#findings-table] Every finding carries its status, its check and its limit
 
-*In every exploratory report, and in your capstone README*
+*In every exploratory report*
 
 | Finding | Status | Check | Limit |
 | --- | --- | --- | --- |
@@ -360,7 +370,7 @@ Figure: The most striking of 27 gaps when the labels mean nothing.
 
 > **No row goes without a limit:** a busy reader reads only this table.
 
-#### [day4#check-exploring] What is this finding worth?
+#### [day4#check-exploring] How much is this finding worth?
 
 *Checkpoint*
 
@@ -397,20 +407,22 @@ Count the comparisons behind a headline pattern, simulate the most striking of 2
 - Choose the number of segments from the elbow, the silhouette and stability across starts
 - Profile and name segments by behaviour, and report them as exploratory
 
+Course map: Day 4 of 4, session 4 of 4
+
 #### [day4#who-is-coming] No column says what kind of visitor a holder is
 
-*Lab 4.4 · 4,000 holders of the visitor pass*
+*4,000 holders of the visitor pass*
 
 - Six columns per holder: trips, nights, spend, weekend share, booking lead, sites.
-- **Segmentation** looks for groups that behave alike, with no label to learn from.
+- Segmentation, or clustering, looks for groups that behave alike, with no label to learn from.
 
 - **k-means in four steps.** Place k centres. Give each unit to its nearest centre. Move each centre to the mean of its units. Repeat until nothing moves.
 
 #### [day4#distance-is-units] On the raw columns, distance is riyals
 
-*Lab 4.4, steps 1 and 2*
+*Raw columns*
 
-| Column | Standard deviation | Share of the variance |
+| Column | Standard deviation | Share of the squared distance |
 | --- | --- | --- |
 | Spend per trip, SAR | 3,773 | 99.99% |
 | Booking lead, days | 30 | 0.01% |
@@ -420,7 +432,7 @@ Count the comparisons behind a headline pattern, simulate the most striking of 2
 
 #### [day4#scale-first] Log the money, then put every column on one scale
 
-*Lab 4.4, step 3*
+*One scale for every column*
 
 ```python
 # file: python
@@ -429,22 +441,22 @@ Z = StandardScaler().fit_transform(X)   # (x - mean) / sd
 labels = KMeans(n_clusters=4, n_init=10).fit(Z).labels_
 ```
 
-- One standard deviation now weighs the same on every column.
+- Standardising subtracts each column's mean and divides by its standard deviation (SD): each column now weighs the same.
 - Four segments of 1,598, 1,201, 720 and 481 holders.
 
-#### [day4#choose-k] The elbow, the silhouette and the use agree on four
+#### [day4#choose-k] Three readings choose the number of segments
 
-*Lab 4.4, step 4*
+*How many segments*
 
 Figure: Two line charts against k from 2 to 8. The within-segment sum of squares falls steeply to k equals 4 and slowly after it. The mean silhouette is 0.56 at 2, 0.48 at 3, highest at 0.57 at 4, then falls to about 0.40 by 7 and 8
 
-- The sum of squares always falls: by 2,791 from 3 to 4, then by 707.
-- Silhouette 0.57 at k = 4, the highest from 2 to 8.
-- Four groups the board can act on.
+- The sum of squared distances to the segment centres always falls as k grows. Where the fall slows is the elbow: 2,791 from 3 to 4, then 707.
+- The silhouette scores how well units sit in their segments, up to 1: highest at k = 4, 0.57.
+- Use: four groups the board can act on.
 
 #### [day4#stable-segments] Segments that are really there come back from another start
 
-*Lab 4.4, step 4*
+*Stability*
 
 ```text
 # file: segment sizes, one random start per seed
@@ -458,7 +470,7 @@ k = 6   seed 0:            412  481  544  644  720  1,199
 
 #### [day4#profile-segments] A segment is named by what its members share
 
-*Lab 4.4, step 5*
+*Naming segments*
 
 Figure: Heatmap of four segments by six columns, each cell the median of the standardised column on a diverging blue to orange scale: frequent day trips high on trips and low on nights, spend and lead; long holidays high on nights, spend, lead and sites; weekday business trips low on weekend share; weekend breaks high on weekend share
 
@@ -467,7 +479,7 @@ Figure: Heatmap of four segments by six columns, each cell the median of the sta
 
 #### [day4#kmeans-always-answers] k-means returns k groups even where there are none
 
-*Lab 4.4, stretch*
+*A warning*
 
 - **The stay register.** Silhouette 0.26 to 0.28 for every k from 2 to 6: no k stands out, and each k still gives k tidy segments.
 
