@@ -688,7 +688,7 @@
             ],
             "stretch": "Remove the season from both series and bootstrap again"
           },
-          "summary": "Two resampling checks, recapped and applied to patterns found by exploring: which check for which pattern, and what to do with the result"
+          "summary": "Two chance checks, recapped and applied to patterns found by exploring: which check for which pattern, and what to do with the result"
         },
         {
           "title": "Showing uncertainty",
@@ -1117,6 +1117,7 @@
     "k-means",
     "standardising|standardise|standardised",
     "elbow",
-    "silhouette"
+    "silhouette",
+    "resample|resampling|resampled|resamples"
   ]
 }

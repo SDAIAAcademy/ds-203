@@ -3,7 +3,7 @@
 </section>
 
 <section class="slide" id="agenda" data-auto="agenda">
-  <aside class="notes"><p>Sessions 1 and 2 open with a one-slide recap of two resampling checks and apply them; depth is in DS-201. Session 3 is the centre of the course's first outcome: why a pattern found by exploring needs a fresh test. Session 4 ends with each participant choosing a capstone dataset, so protect its last ten minutes.</p></aside>
+  <aside class="notes"><p>Session 1 opens with a one-slide recap of two chance checks, and sessions 1 and 2 apply them; depth is in DS-201. Session 3 is the centre of the course's first outcome: why a pattern found by exploring needs a fresh test. Session 4 ends with each participant choosing a capstone dataset, so protect its last ten minutes.</p></aside>
 </section>
 
 <section class="slide" id="review-day-3" data-lo="LO4" data-label="Review of Day 3">
@@ -43,7 +43,7 @@
 </section>
 
 <section class="slide" id="which-rule" data-lo="LO5" data-label="Which rule for which pattern">
-  <div class="kicker">Two resampling checks</div>
+  <div class="kicker">Two chance checks</div>
   <h2>Which check answers which question?</h2>
   <div class="cols cols-2">
     <div>
@@ -51,12 +51,12 @@
       <p class="small frag">It asks: could this gap arise if the label meant nothing?</p>
     </div>
     <div class="frag">
-      <div class="callout recap"><b>Recap.</b> The <dfn>bootstrap</dfn> draws the units again with replacement and recomputes the estimate, many times. The middle 95% of the results is a 95% <dfn>interval</dfn>.</div>
+      <div class="callout recap"><b>Recap.</b> The <dfn>bootstrap</dfn> <dfn data-term="resample|resampling|resampled|resamples">resamples</dfn>: it draws the units again with replacement and recomputes the estimate, many times. The middle 95% of the results is a 95% <dfn>interval</dfn>.</div>
       <p class="small">It asks: how far could this estimate move with another sample?</p>
     </div>
   </div>
   <div class="callout note mt frag"><b>New today:</b> applying them to patterns found by exploring.</div>
-  <aside class="notes"><p>A recap, two minutes; depth is in DS-201, including resampling the unit that was sampled, the misreadings of p-values and corrections for several planned tests. The permutation test is on screen. Press: its question. Press: the bootstrap and its question. Last press: what is new. If the room is unsure, run the first cells of lab 4.1 live. New here is what happens when the pattern was found by looking, which is this course's situation all the time.</p></aside>
+  <aside class="notes"><p>A recap, two minutes; depth is in DS-201, including resampling the unit that was sampled, the misreadings of p-values and corrections for several planned tests. The permutation test is on screen. Press: its question. Press: the bootstrap and its question. Last press: what is new. With replacement means each unit can be drawn more than once. If the room is unsure, run the first cells of lab 4.1 live. New here is what happens when the pattern was found by looking, which is this course's situation all the time.</p></aside>
 </section>
 
 <section class="slide" id="weekend-gap" data-lo="LO5" data-label="The weekend gap">
@@ -104,8 +104,8 @@ r[i] = np.corrcoef(x[k], y[k])[0, 1]</code></pre>
 </section>
 
 <section class="slide" id="correlation-interval" data-lo="LO5" data-label="The correlation's interval">
-  <div class="kicker">The season inside it</div>
-  <h2>The correlation is not chance, and still needs a qualifier</h2>
+  <div class="kicker">The second pattern</div>
+  <h2>The weekly correlation, with its interval</h2>
   <div class="cols cols-3">
     <div class="stat"><div class="big">0.70</div><div class="lbl">weekly tickets and hotel occupancy</div></div>
     <div class="stat frag"><div class="big">0.60 to 0.78</div><div class="lbl">95% bootstrap interval, 156 weeks</div></div>
@@ -456,7 +456,7 @@ labels = KMeans(n_clusters=4, n_init=10).fit(Z).labels_</code></pre>
       <img src="../assets/figs/d4_4_choose_k.svg" alt="Two line charts against k from 2 to 8. The within-segment sum of squares falls steeply to k equals 4 and slowly after it. The mean silhouette is 0.56 at 2, 0.48 at 3, highest at 0.57 at 4, then falls to about 0.40 by 7 and 8">
     </figure>
     <ul class="bullets">
-      <li>The sum of squares within segments always falls as k grows. Where the fall slows is the <dfn>elbow</dfn>: 2,791 from 3 to 4, then 707.</li>
+      <li>The sum of squared distances to the segment centres always falls as k grows. Where the fall slows is the <dfn>elbow</dfn>: 2,791 from 3 to 4, then 707.</li>
       <li class="frag" data-frag="sil">The <dfn>silhouette</dfn> scores how well units sit in their segments, up to 1: highest at k = 4, 0.57.</li>
       <li class="frag">Use: four groups the board can act on.</li>
     </ul>

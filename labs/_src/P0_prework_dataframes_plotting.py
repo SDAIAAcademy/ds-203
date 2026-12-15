@@ -202,6 +202,6 @@ for name, d in U.dictionary().items():
 # ## Self-check
 #
 # 1. Could you write steps 1 to 4 without looking anything up?
-#    <details><summary>If not</summary>Revise grouping and joins before Day 1; depth is in FN-104. The labs give you 25 minutes each and assume these.</details>
+#    <details><summary>If not</summary>Do steps 2 and 4 again with the solutions notebook, and read the pandas user guide on group by and on merging; depth is in FN-104. The labs give you 25 minutes each and assume these.</details>
 # 2. Can you say in one sentence what a bootstrap interval is and what a permutation test tests?
 #    <details><summary>If not</summary>Day 4 opens with a short recap of both. For more, read the resampling chapters of ModernDive, on the course reading list; depth is in DS-201.</details>
