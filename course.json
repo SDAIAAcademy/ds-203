@@ -3,7 +3,7 @@
   "engine": "1",
   "id": "ds-203",
   "code": "DS-203",
-  "version": "2027.4.0",
+  "version": "2027.5.0",
   "lang": "en",
   "title": {
     "en": "Exploratory Analysis and Visualisation",
@@ -1067,5 +1067,23 @@
     "css": [
       "assets/course.css"
     ]
-  }
+  },
+  "terms": [
+    "median",
+    "quartile",
+    "standard deviation",
+    "histogram",
+    "unit of observation|grain",
+    "exploratory",
+    "confirmatory",
+    "profiling|profile",
+    "distribution",
+    "box plot",
+    "bimodal",
+    "density curve",
+    "log scale",
+    "geometric mean",
+    "interquartile range|IQR",
+    "outlier"
+  ]
 }
