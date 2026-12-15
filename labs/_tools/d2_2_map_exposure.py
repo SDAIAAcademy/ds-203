@@ -18,7 +18,7 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-import tilal as U  # noqa: E402
+import tourism as U  # noqa: E402
 
 SEED = 2032
 MIN_CALLS = 10  # fewer events than this: the area is greyed out, its count shown, its rate not coloured

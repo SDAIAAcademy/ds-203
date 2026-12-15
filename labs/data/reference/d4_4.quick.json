@@ -79,7 +79,7 @@
      0.74,
      1.0,
      1.4,
-     "Tilal region",
+     "This region",
      0.8491864831,
      "frequent day trips"
     ],
@@ -4135,7 +4135,7 @@
    0
   ]
  },
- "reading": "Pass holders fall into four segments: frequent day trips from the Tilal region (1,598 holders, 40%, about 12 trips and no nights), weekend breaks (1,201, 2 nights, booked about 12 days ahead), long holidays (720, one trip of about 9 nights, booked two months ahead) and weekday business trips (481, few weekend days). The segments were found by exploring one year of pass data, so they describe behaviour, not people or causes, and should be checked on the 2026 pass data before services are planned around them.",
+ "reading": "Pass holders fall into four segments: frequent day trips from this region (1,598 holders, 40%, about 12 trips and no nights), weekend breaks (1,201, 2 nights, booked about 12 days ahead), long holidays (720, one trip of about 9 nights, booked two months ahead) and weekday business trips (481, few weekend days). The segments were found by exploring one year of pass data, so they describe behaviour, not people or causes, and should be checked on the 2026 pass data before services are planned around them.",
  "spreads": {
   "__frame__": {
    "columns": [

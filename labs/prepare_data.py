@@ -1,4 +1,4 @@
-"""Write the synthetic data of Tilal Regional Tourism Board into labs/data/ and labs/capstone/data/.
+"""Write the synthetic data of a regional tourism board (the case organisation) into labs/data/ and labs/capstone/data/.
 
     uv run python prepare_data.py
 
@@ -24,33 +24,33 @@ CAP = LABS / "capstone" / "data"
 
 DAYS = pd.date_range("2023-01-01", "2025-12-31", freq="D")
 MONTHS = pd.period_range("2023-01", "2025-12", freq="M")
-ORIGINS = ["Tilal region", "Other regions", "Gulf", "Asia", "Europe"]
+ORIGINS = ["This region", "Other regions", "Gulf", "Asia", "Europe"]
 # site id, name, share of sales, ticket price in riyals, complaint-rate multiplier
-SITES = [("S1", "Cable Car", 0.26, 40, 1.00), ("S2", "Souq Walk", 0.18, 10, 0.80), ("S3", "Tilal Fort", 0.14, 25, 0.90),
+SITES = [("S1", "Cable Car", 0.26, 40, 1.00), ("S2", "Souq Walk", 0.18, 10, 0.80), ("S3", "Upland Fort", 0.14, 25, 0.90),
          ("S4", "Juniper Park", 0.12, 15, 0.70), ("S5", "Stone Village", 0.09, 30, 1.10), ("S6", "Honey Museum", 0.07, 20, 0.75),
          ("S7", "Cloud Lookout", 0.06, 15, 1.20), ("S8", "Wadi Trail", 0.05, 35, 1.80), ("S9", "Terrace Farms", 0.03, 20, 2.60)]
 SITE_NAMES = [s[1] for s in SITES]
 # how much more (or less) each origin market goes to each site than the average visitor
-AFFINITY = {"Tilal region": {"Souq Walk": 1.5, "Cable Car": 0.8, "Terrace Farms": 1.4},
+AFFINITY = {"This region": {"Souq Walk": 1.5, "Cable Car": 0.8, "Terrace Farms": 1.4},
             "Other regions": {},
             "Gulf": {"Cable Car": 1.3, "Honey Museum": 1.3},
             "Asia": {"Cable Car": 1.3, "Terrace Farms": 0.5},
             "Europe": {"Wadi Trail": 3.0, "Stone Village": 2.0, "Terrace Farms": 0.5, "Cable Car": 0.7}}
 
-LEVEL = {"Tilal region": 22000, "Other regions": 30000, "Gulf": 9000, "Asia": 4000, "Europe": 3000}
-GROWTH = {"Tilal region": -0.05, "Other regions": 0.06, "Gulf": 0.18, "Asia": 0.30, "Europe": 0.25}
-SEASON = {"Tilal region": [0.90, 0.90, 0.95, 1.00, 1.00, 1.10, 1.20, 1.20, 1.00, 0.95, 0.90, 0.90],
+LEVEL = {"This region": 22000, "Other regions": 30000, "Gulf": 9000, "Asia": 4000, "Europe": 3000}
+GROWTH = {"This region": -0.05, "Other regions": 0.06, "Gulf": 0.18, "Asia": 0.30, "Europe": 0.25}
+SEASON = {"This region": [0.90, 0.90, 0.95, 1.00, 1.00, 1.10, 1.20, 1.20, 1.00, 0.95, 0.90, 0.90],
           "Other regions": [0.75, 0.78, 0.90, 0.95, 0.95, 1.25, 1.50, 1.45, 0.95, 0.90, 0.80, 0.82],
           "Gulf": [0.50, 0.55, 0.70, 0.80, 0.90, 1.50, 1.90, 1.80, 0.90, 0.75, 0.60, 0.60],
           "Asia": [0.95, 0.95, 1.00, 1.05, 1.00, 1.00, 1.10, 1.10, 1.00, 1.00, 0.95, 0.90],
           "Europe": [1.40, 1.40, 1.30, 1.00, 0.70, 0.60, 0.60, 0.60, 0.80, 1.10, 1.20, 1.30]}
 # the two planted festivals: month -> multiplier by origin (lab 2.3)
-FESTIVALS = {"2024-10": ("Honey Festival", {"Tilal region": 1.30, "Other regions": 1.40, "Gulf": 1.15}),
-             "2025-10": ("Honey Festival", {"Tilal region": 1.30, "Other regions": 1.40, "Gulf": 1.15}),
-             "2025-02": ("Heritage Nights", {"Tilal region": 1.20, "Other regions": 1.30, "Gulf": 1.10, "Europe": 1.10})}
+FESTIVALS = {"2024-10": ("Honey Festival", {"This region": 1.30, "Other regions": 1.40, "Gulf": 1.15}),
+             "2025-10": ("Honey Festival", {"This region": 1.30, "Other regions": 1.40, "Gulf": 1.15}),
+             "2025-02": ("Heritage Nights", {"This region": 1.20, "Other regions": 1.30, "Gulf": 1.10, "Europe": 1.10})}
 
 # satisfaction, 1 to 5: mean by origin in 2024, the gain in 2025, and the mix of responses by year (lab 2.4)
-SAT_2024 = {"Tilal region": 4.50, "Other regions": 4.20, "Gulf": 3.70, "Asia": 3.40, "Europe": 3.30}
+SAT_2024 = {"This region": 4.50, "Other regions": 4.20, "Gulf": 3.70, "Asia": 3.40, "Europe": 3.30}
 SAT_SHIFT = {2023: -0.03, 2024: 0.0, 2025: 0.10}
 SURVEY_N = {2023: 1800, 2024: 2000, 2025: 2200}
 SURVEY_MIX = {2023: [0.42, 0.35, 0.11, 0.06, 0.06], 2024: [0.40, 0.35, 0.12, 0.07, 0.06], 2025: [0.26, 0.30, 0.19, 0.13, 0.12]}
@@ -137,7 +137,7 @@ def draw_sites(rng, origins: np.ndarray) -> np.ndarray:
 def make_tickets(rng, weights) -> pd.DataFrame:
     dates, origins = draw_day_origin(rng, weights, 150_000)
     sites = draw_sites(rng, origins)
-    qty = np.clip(1 + rng.poisson(np.where(origins == "Tilal region", 1.3, 1.8)), 1, 8)
+    qty = np.clip(1 + rng.poisson(np.where(origins == "This region", 1.3, 1.8)), 1, 8)
     price = pd.Series(sites).map({s[1]: s[3] for s in SITES}).to_numpy()
     discount = rng.choice([1.0, 0.85, 0.7], size=len(qty), p=[0.7, 0.2, 0.1])
     df = pd.DataFrame({"sale_date": dates, "site": sites, "origin": origins, "tickets": qty,
@@ -188,7 +188,7 @@ def make_stays(rng, weights):
     for o in ORIGINS:
         idx = np.where(origins == o)[0]
         k = len(idx)
-        if o == "Tilal region":
+        if o == "This region":
             v = np.where(rng.random(k) < 0.80, 0, 1 + rng.poisson(0.6, k))
         elif o == "Other regions":  # two kinds of trip: a weekend and a week
             v = np.where(rng.random(k) < 0.62, 1 + rng.binomial(2, 0.5, k), 5 + rng.poisson(2.2, k))
@@ -204,7 +204,7 @@ def make_stays(rng, weights):
     lead = np.where(rng.random(n) < np.where(nights == 0, 0.75, 0.25), 0,
                     np.clip(np.round(np.exp(rng.normal(np.log(14), 1.1, n))), 1, 365)).astype(int)
     purpose = np.empty(n, dtype=object)
-    for o, p in {"Tilal region": [0.70, 0.22, 0.03, 0.05], "Other regions": [0.60, 0.25, 0.07, 0.08], "Gulf": [0.72, 0.15, 0.05, 0.08],
+    for o, p in {"This region": [0.70, 0.22, 0.03, 0.05], "Other regions": [0.60, 0.25, 0.07, 0.08], "Gulf": [0.72, 0.15, 0.05, 0.08],
                  "Asia": [0.55, 0.05, 0.30, 0.10], "Europe": [0.75, 0.03, 0.12, 0.10]}.items():
         idx = np.where(origins == o)[0]
         purpose[idx] = rng.choice(["leisure", "family visit", "business", "event"], size=len(idx), p=p)
@@ -271,8 +271,8 @@ COMMENTS = {
            2: ["ازدحام شديد ودورات المياه غير نظيفة.", "السعر مرتفع مقارنة بما يقدمه الموقع.", "لم نجد المدخل بسهولة."],
            1: ["انتظرنا أكثر من ساعة ثم غادرنا.", "الموقع مغلق دون إشعار. مخيّب للآمال.", "المكان غير نظيف وسيئ الصيانة."]},
 }
-P_ARABIC = {"Tilal region": 0.97, "Other regions": 0.95, "Gulf": 0.93, "Asia": 0.05, "Europe": 0.04}
-P_GUIDED = {"Cable Car": 0.10, "Souq Walk": 0.55, "Tilal Fort": 0.45, "Juniper Park": 0.15, "Stone Village": 0.40,
+P_ARABIC = {"This region": 0.97, "Other regions": 0.95, "Gulf": 0.93, "Asia": 0.05, "Europe": 0.04}
+P_GUIDED = {"Cable Car": 0.10, "Souq Walk": 0.55, "Upland Fort": 0.45, "Juniper Park": 0.15, "Stone Village": 0.40,
             "Honey Museum": 0.50, "Cloud Lookout": 0.05, "Wadi Trail": 0.35, "Terrace Farms": 0.40}
 
 
@@ -290,10 +290,10 @@ def perm_p(x: np.ndarray, flag: np.ndarray, rng, b: int = 2000) -> float:
 
 # Four kinds of pass holder, planted for the segmentation lab. The file carries no segment column: the lab finds them.
 PASS_SEGMENTS = {
-    "frequent day trips": {"n": 1600, "origin": {"Tilal region": 0.85, "Other regions": 0.15}},
-    "weekend breaks": {"n": 1200, "origin": {"Other regions": 0.60, "Gulf": 0.30, "Tilal region": 0.05, "Asia": 0.05}},
+    "frequent day trips": {"n": 1600, "origin": {"This region": 0.85, "Other regions": 0.15}},
+    "weekend breaks": {"n": 1200, "origin": {"Other regions": 0.60, "Gulf": 0.30, "This region": 0.05, "Asia": 0.05}},
     "long holidays": {"n": 720, "origin": {"Europe": 0.40, "Asia": 0.25, "Other regions": 0.25, "Gulf": 0.10}},
-    "weekday business trips": {"n": 480, "origin": {"Other regions": 0.45, "Asia": 0.25, "Gulf": 0.15, "Tilal region": 0.10, "Europe": 0.05}},
+    "weekday business trips": {"n": 480, "origin": {"Other regions": 0.45, "Asia": 0.25, "Gulf": 0.15, "This region": 0.10, "Europe": 0.05}},
 }
 
 
@@ -412,7 +412,7 @@ def make_survey(rng, weights):
 BRIEF = """# Brief from the director
 
 To: Junior analyst
-From: Director, Tilal Regional Tourism Board
+From: Director, regional tourism board
 Subject: What the last three years tell us, before the board meets
 
 The board meets in two weeks and I want to walk in knowing where we stand. I do not need a
@@ -475,14 +475,14 @@ PAST_KEY = {"F1": {"status": "confirmed", "check": "none: the comparison was pla
             "F5": {"status": "exploratory", "check": "count the comparisons tried, then test rain months at the Wadi Trail on new responses"}}
 
 LABELS = {
-    "sites": {"Cable Car": "العربات المعلّقة", "Souq Walk": "جولة السوق", "Tilal Fort": "قلعة تِلال", "Juniper Park": "منتزه العرعر",
+    "sites": {"Cable Car": "العربات المعلّقة", "Souq Walk": "جولة السوق", "Upland Fort": "قلعة المرتفعات", "Juniper Park": "منتزه العرعر",
               "Stone Village": "القرية الحجرية", "Honey Museum": "متحف العسل", "Cloud Lookout": "مطلّ السحاب", "Wadi Trail": "درب الوادي",
               "Terrace Farms": "المدرّجات الزراعية"},
-    "origins": {"Tilal region": "منطقة تِلال", "Other regions": "مناطق المملكة الأخرى", "Gulf": "دول الخليج", "Asia": "آسيا", "Europe": "أوروبا"},
+    "origins": {"This region": "هذه المنطقة", "Other regions": "مناطق المملكة الأخرى", "Gulf": "دول الخليج", "Asia": "آسيا", "Europe": "أوروبا"},
     "text": {"en": {"title": "Arrivals grew fastest from the smallest markets", "subtitle": "Yearly arrivals by origin market, 2023 = 100",
-                    "x": "Year", "y": "Arrivals, 2023 = 100", "legend": "Origin market", "source": "Source: Tilal Regional Tourism Board, arrivals estimates (synthetic data)"},
+                    "x": "Year", "y": "Arrivals, 2023 = 100", "legend": "Origin market", "source": "Source: regional tourism board, arrivals estimates (synthetic data)"},
              "ar": {"title": "أسرع نموّ في أعداد القادمين جاء من أصغر الأسواق", "subtitle": "أعداد القادمين سنويًا بحسب سوق المصدر، سنة 2023 = 100",
-                    "x": "السنة", "y": "القادمون، 2023 = 100", "legend": "سوق المصدر", "source": "المصدر: مجلس تِلال الإقليمي للسياحة، تقديرات أعداد القادمين (بيانات اصطناعية)"}},
+                    "x": "السنة", "y": "القادمون، 2023 = 100", "legend": "سوق المصدر", "source": "المصدر: مجلس السياحة الإقليمي، تقديرات أعداد القادمين (بيانات اصطناعية)"}},
 }
 
 
@@ -517,24 +517,24 @@ def capstone_set(seed: int, units: list[str], groups: list[str], cols: dict, eve
 
 
 CAPSTONE = {
-    "ruwaq_museums": {
-        "organisation": "Ruwaq Museums Network", "audience": "the network's head of programmes, who is not an analyst",
+    "museums": {
+        "organisation": "A museums network", "audience": "the network's head of programmes, who is not an analyst",
         "units": ["Main Gallery", "Science Hall", "Craft House", "Coin Room", "Maritime Wing", "Children's Museum", "Manuscript Hall", "Garden Pavilion"],
         "groups": ["school group", "family", "adult", "tourist"], "event_month": "2025-03",
         "cols": {"id": "visit_id", "prefix": "V", "date": "visit_date", "unit": "museum", "group": "visitor_type", "count": "party_size",
                  "skew": "minutes_inside", "skew_median": 55, "rating": "rating", "flag": "member"},
         "meaning": {"visit_id": "pseudonymised key of one visit", "visit_date": "date of the visit", "museum": "one of eight museums", "visitor_type": "school group, family, adult or tourist",
                     "party_size": "people in the party", "minutes_inside": "minutes between entry and exit scans", "rating": "exit rating, 1 to 5", "member": "1 when the party holds a membership"}},
-    "awan_parks": {
-        "organisation": "Awan Parks Department", "audience": "the head of park operations, who is not an analyst",
+    "parks": {
+        "organisation": "A municipal parks department", "audience": "the head of park operations, who is not an analyst",
         "units": ["Central Park", "Lake Park", "North Gardens", "Hill Park", "Palm Walk", "East Playground", "Riverside", "Old Orchard"],
         "groups": ["lighting", "cleaning", "play equipment", "irrigation"], "event_month": "2024-11",
         "cols": {"id": "request_id", "prefix": "Q", "date": "opened_date", "unit": "park", "group": "category", "count": "visits_needed",
                  "skew": "days_to_close", "skew_median": 3, "skew_digits": 1, "rating": "resident_rating", "flag": "reopened"},
         "meaning": {"request_id": "pseudonymised key of one maintenance request", "opened_date": "date the request was opened", "park": "one of eight parks", "category": "lighting, cleaning, play equipment or irrigation",
                     "visits_needed": "crew visits before the request was closed", "days_to_close": "days from opening to closing", "resident_rating": "rating by the resident who reported, 1 to 5", "reopened": "1 when the request was opened again"}},
-    "miqdam_driving": {
-        "organisation": "Miqdam Driving Schools", "audience": "the schools' director of training, who is not an analyst",
+    "driving_schools": {
+        "organisation": "A group of driving schools", "audience": "the schools' director of training, who is not an analyst",
         "units": ["Airport Road", "University", "North Gate", "Corniche", "Industrial", "Old Town", "Hillside", "East Ring"],
         "groups": ["18-21", "22-29", "30-44", "45+"], "event_month": "2025-06",
         "cols": {"id": "test_id", "prefix": "D", "date": "test_date", "unit": "branch", "group": "age_band", "count": "attempt",

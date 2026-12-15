@@ -2,7 +2,7 @@
  "sites": {
   "Cable Car": "العربات المعلّقة",
   "Souq Walk": "جولة السوق",
-  "Tilal Fort": "قلعة تِلال",
+  "Upland Fort": "قلعة المرتفعات",
   "Juniper Park": "منتزه العرعر",
   "Stone Village": "القرية الحجرية",
   "Honey Museum": "متحف العسل",
@@ -11,7 +11,7 @@
   "Terrace Farms": "المدرّجات الزراعية"
  },
  "origins": {
-  "Tilal region": "منطقة تِلال",
+  "This region": "هذه المنطقة",
   "Other regions": "مناطق المملكة الأخرى",
   "Gulf": "دول الخليج",
   "Asia": "آسيا",
@@ -24,7 +24,7 @@
    "x": "Year",
    "y": "Arrivals, 2023 = 100",
    "legend": "Origin market",
-   "source": "Source: Tilal Regional Tourism Board, arrivals estimates (synthetic data)"
+   "source": "Source: regional tourism board, arrivals estimates (synthetic data)"
   },
   "ar": {
    "title": "أسرع نموّ في أعداد القادمين جاء من أصغر الأسواق",
@@ -32,7 +32,7 @@
    "x": "السنة",
    "y": "القادمون، 2023 = 100",
    "legend": "سوق المصدر",
-   "source": "المصدر: مجلس تِلال الإقليمي للسياحة، تقديرات أعداد القادمين (بيانات اصطناعية)"
+   "source": "المصدر: مجلس السياحة الإقليمي، تقديرات أعداد القادمين (بيانات اصطناعية)"
   }
  }
 }

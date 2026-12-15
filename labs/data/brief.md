@@ -1,7 +1,7 @@
 # Brief from the director
 
 To: Junior analyst
-From: Director, Tilal Regional Tourism Board
+From: Director, regional tourism board
 Subject: What the last three years tell us, before the board meets
 
 The board meets in two weeks and I want to walk in knowing where we stand. I do not need a

@@ -29,13 +29,13 @@ if IN_COLAB:
     os.chdir("/content/ds-203/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("tilal.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("tourism.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import numpy as np
 import pandas as pd
-import tilal as U
+import tourism as U
 alt = U.alt()
 pd.set_option("display.width", 160)
 print("mode:", U.MODE)

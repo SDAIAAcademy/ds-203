@@ -7,7 +7,7 @@
 #
 # **AI policy.** The tutor may hint at plotting syntax. Naming the faults and the reading are your own first draft, assistant off.
 #
-# **Reference state.** `U.misleading(k)` for k from 1 to 6 returns the chart as published, the data a repair needs and the chart's headline. The code of each original is in `tilal.py`; start your repair from it. Nothing from another lab is needed.
+# **Reference state.** `U.misleading(k)` for k from 1 to 6 returns the chart as published, the data a repair needs and the chart's headline. The code of each original is in `tourism.py`; start your repair from it. Nothing from another lab is needed.
 #
 # **Tasks**
 # - [ ] 1 · Name the fault of each of the six charts (5 min)
@@ -28,13 +28,13 @@ if IN_COLAB:
     os.chdir("/content/ds-203/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("tilal.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("tourism.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import numpy as np
 import pandas as pd
-import tilal as U
+import tourism as U
 alt = U.alt()
 pd.set_option("display.width", 160)
 print("mode:", U.MODE)
@@ -145,7 +145,7 @@ U.check("per_thousand" in (U.field(FIX[3], "x"), U.field(FIX[3], "y")), "chart 3
 #
 # ✏️ **Exercise** · Write the three repairs.
 # - `repair4(w)`: one axis for each variable: a scatter of weekly occupancy against weekly tickets.
-# - `repair5(r)`: arrivals per month from the Tilal region, not the running total, from zero.
+# - `repair5(r)`: arrivals per month from this region, not the running total, from zero.
 # - `repair6(m)`: periods of equal length: the three yearly totals as bars, or all 36 months as a line.
 
 # %%
@@ -161,7 +161,7 @@ def repair4(w):
 def repair5(r):
     # BEGIN SOLUTION
     return alt.Chart(r).mark_line().encode(
-        x=alt.X("month:T", title=None), y=alt.Y("arrivals:Q", title="Arrivals per month from the Tilal region", scale=alt.Scale(zero=True)),
+        x=alt.X("month:T", title=None), y=alt.Y("arrivals:Q", title="Arrivals per month from this region", scale=alt.Scale(zero=True)),
     ).properties(title="Local arrivals are drifting down", width=600)
     # END SOLUTION
 

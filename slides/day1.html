@@ -8,7 +8,7 @@
 
 <section class="slide" id="the-board" data-label="The case">
   <div class="kicker">The case study</div>
-  <h2>Tilal Regional Tourism Board: three years, six tables</h2>
+  <h2>A regional tourism board: three years, six tables</h2>
   <div class="cols cols-4">
     <div class="stat"><div class="big">9</div><div class="lbl">visitor sites in a highland region</div></div>
     <div class="stat"><div class="big">150,000</div><div class="lbl">ticket sales, 2023 to 2025</div></div>
@@ -37,7 +37,7 @@
     <tr><td>Plotting and dataframe syntax in the labs</td><td>A tutor that hints one step at a time</td></tr>
     <tr><td>The capstone</td><td>Free, marked and defended live</td></tr>
   </table>
-  <aside class="notes"><p>This slide is the contract. Steps 1 to 3 are Days 1 to 3, step 4 is Day 4. The tutor instruction is the file tutor_instruction.md in the labs folder (its name in this course is Bawsala); participants paste it into an assistant the Academy has approved. No lab calls a model. The reading is written without an assistant because reading a chart is the skill being assessed; syntax is not.</p></aside>
+  <aside class="notes"><p>This slide is the contract. Steps 1 to 3 are Days 1 to 3, step 4 is Day 4. The tutor instruction is the file tutor_instruction.md in the labs folder; participants paste it into an assistant the Academy has approved. No lab calls a model. The reading is written without an assistant because reading a chart is the skill being assessed; syntax is not.</p></aside>
 </section>
 
 <section class="slide" id="setup-and-data-rules" data-label="Setup and data handling">
@@ -150,7 +150,7 @@ uv run jupyter lab</code></pre></div>
       <div class="opt" data-why="Keeps a word nobody can measure: 'successful' has no unit and no comparison">Were the festivals successful for the region?</div>
       <div class="opt" data-why="Names a variable and no comparison: a count of arrivals in October says nothing about what October would have been">How many arrivals were recorded in the festival months?</div>
       <div class="opt" data-ok>By how much did arrivals in each festival month exceed the baseline for that month of the year?</div>
-      <div class="opt" data-why="Promises a cause from data in which nothing was varied on purpose">Did the festivals cause visitors to choose Tilal over other regions?</div>
+      <div class="opt" data-why="Promises a cause from data in which nothing was varied on purpose">Did the festivals cause visitors to choose this region over other regions?</div>
     </div>
     <div class="callout tip why"><b>Why.</b> It names a unit (a month), a variable (arrivals) and a comparison (an expected baseline).</div>
   </div>
@@ -315,11 +315,11 @@ uv run jupyter lab</code></pre></div>
   <h2>To compare groups of unequal size, compare shares</h2>
   <div class="cols cols-2">
     <figure class="figure">
-      <img src="../assets/figs/d1_3_hist_by_origin.svg" alt="Five histograms of nights, one per origin market, as shares on a common scale: Tilal region 80% at zero nights; Other regions with a hump at 2 nights and another at 6 to 7; Gulf and Asia with one hump at 3 to 4; Europe spread from 2 to more than 20 nights">
+      <img src="../assets/figs/d1_3_hist_by_origin.svg" alt="Five histograms of nights, one per origin market, as shares on a common scale: This region 80% at zero nights; Other regions with a hump at 2 nights and another at 6 to 7; Gulf and Asia with one hump at 3 to 4; Europe spread from 2 to more than 20 nights">
     </figure>
     <ul class="bullets">
       <li>Counts would show the size of each market, not its shape.</li>
-      <li>80% of parties from the Tilal region are day visits; none from Europe.</li>
+      <li>80% of parties from this region are day visits; none from Europe.</li>
       <li>"Other regions" has two humps with nothing at 4 nights.</li>
     </ul>
   </div>
@@ -331,7 +331,7 @@ uv run jupyter lab</code></pre></div>
   <h2>A box plot draws five numbers and takes one line per group</h2>
   <div class="cols cols-32">
     <figure class="figure">
-      <img src="../assets/figs/d1_3_box.svg" alt="Box plots of nights for five origin markets: Tilal region collapsed at zero, Other regions with a box from 2 to 6 and median 3, Gulf 3 to 7 with median 4, Asia 2 to 5 with median 4, Europe 5 to 9 with median 7 and points out to 31">
+      <img src="../assets/figs/d1_3_box.svg" alt="Box plots of nights for five origin markets: This region collapsed at zero, Other regions with a box from 2 to 6 and median 3, Gulf 3 to 7 with median 4, Asia 2 to 5 with median 4, Europe 5 to 9 with median 7 and points out to 31">
       <figcaption>The same stays as the five histograms.</figcaption>
     </figure>
     <ul class="bullets">

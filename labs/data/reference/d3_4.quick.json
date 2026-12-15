@@ -3,10 +3,10 @@
   "__chart__": {
    "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
    "data": {
-    "name": "data-c9b2f2c1d6dbc382bb2d6514e461e82f"
+    "name": "data-bcc0a99ba4fadd2a44c56effcb6feca3"
    },
    "datasets": {
-    "data-c9b2f2c1d6dbc382bb2d6514e461e82f": [
+    "data-bcc0a99ba4fadd2a44c56effcb6feca3": [
      {
       "arrivals": 54878,
       "index": 100.0,
@@ -94,22 +94,22 @@
      {
       "arrivals": 258197,
       "index": 100.0,
-      "origin": "Tilal region",
-      "origin_label": "منطقة تِلال",
+      "origin": "This region",
+      "origin_label": "هذه المنطقة",
       "year": 2023
      },
      {
       "arrivals": 252114,
       "index": 97.64404698737785,
-      "origin": "Tilal region",
-      "origin_label": "منطقة تِلال",
+      "origin": "This region",
+      "origin_label": "هذه المنطقة",
       "year": 2024
      },
      {
       "arrivals": 241911,
       "index": 93.69241315739532,
-      "origin": "Tilal region",
-      "origin_label": "منطقة تِلال",
+      "origin": "This region",
+      "origin_label": "هذه المنطقة",
       "year": 2025
      }
     ]
@@ -124,7 +124,7 @@
      },
      "scale": {
       "domain": [
-       "منطقة تِلال",
+       "هذه المنطقة",
        "مناطق المملكة الأخرى",
        "دول الخليج",
        "آسيا",
@@ -150,7 +150,7 @@
      },
      "scale": {
       "domain": [
-       "منطقة تِلال",
+       "هذه المنطقة",
        "مناطق المملكة الأخرى",
        "دول الخليج",
        "آسيا",
@@ -197,10 +197,10 @@
   "__chart__": {
    "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
    "data": {
-    "name": "data-2357043494c6d9d9446c0f3c13d2b434"
+    "name": "data-4d2a0a49d8f0f670dc2b25df58e02402"
    },
    "datasets": {
-    "data-2357043494c6d9d9446c0f3c13d2b434": [
+    "data-4d2a0a49d8f0f670dc2b25df58e02402": [
      {
       "arrivals": 54878,
       "index": 100.0,
@@ -288,22 +288,22 @@
      {
       "arrivals": 258197,
       "index": 100.0,
-      "origin": "Tilal region",
-      "origin_label": "Tilal region",
+      "origin": "This region",
+      "origin_label": "This region",
       "year": 2023
      },
      {
       "arrivals": 252114,
       "index": 97.64404698737785,
-      "origin": "Tilal region",
-      "origin_label": "Tilal region",
+      "origin": "This region",
+      "origin_label": "This region",
       "year": 2024
      },
      {
       "arrivals": 241911,
       "index": 93.69241315739532,
-      "origin": "Tilal region",
-      "origin_label": "Tilal region",
+      "origin": "This region",
+      "origin_label": "This region",
       "year": 2025
      }
     ]
@@ -318,7 +318,7 @@
      },
      "scale": {
       "domain": [
-       "Tilal region",
+       "This region",
        "Other regions",
        "Gulf",
        "Asia",
@@ -344,7 +344,7 @@
      },
      "scale": {
       "domain": [
-       "Tilal region",
+       "This region",
        "Other regions",
        "Gulf",
        "Asia",
@@ -391,15 +391,15 @@
   4.84775091037497,
   18.08533729640426
  ],
- "reading": "From 2023 to 2025 arrivals from Asia rose by 67%, from Europe by 57% and from the Gulf by 42%, against 17% from other regions of the Kingdom, while arrivals from the Tilal region fell by 6%. An index shows growth, not size: the chart does not show that the two markets inside the Kingdom still bring about two visitors in three.",
+ "reading": "From 2023 to 2025 arrivals from Asia rose by 67%, from Europe by 57% and from the Gulf by 42%, against 17% from other regions of the Kingdom, while arrivals from this region fell by 6%. An index shows growth, not size: the chart does not show that the two markets inside the Kingdom still bring about two visitors in three.",
  "safe": {
   "__chart__": {
    "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
    "data": {
-    "name": "data-0ca1e98fb2be263b1c43aa73dac7f4d6"
+    "name": "data-09b769a03c9710f5cd27445081bd41c1"
    },
    "datasets": {
-    "data-0ca1e98fb2be263b1c43aa73dac7f4d6": [
+    "data-09b769a03c9710f5cd27445081bd41c1": [
      {
       "arrivals": 54878,
       "index": 100.0,
@@ -475,19 +475,19 @@
      {
       "arrivals": 258197,
       "index": 100.0,
-      "origin": "Tilal region",
+      "origin": "This region",
       "year": 2023
      },
      {
       "arrivals": 252114,
       "index": 97.64404698737785,
-      "origin": "Tilal region",
+      "origin": "This region",
       "year": 2024
      },
      {
       "arrivals": 241911,
       "index": 93.69241315739532,
-      "origin": "Tilal region",
+      "origin": "This region",
       "year": 2025
      }
     ]
@@ -497,7 +497,7 @@
      "field": "origin",
      "scale": {
       "domain": [
-       "Tilal region",
+       "This region",
        "Other regions",
        "Gulf",
        "Asia",
@@ -518,7 +518,7 @@
      "field": "origin",
      "scale": {
       "domain": [
-       "Tilal region",
+       "This region",
        "Other regions",
        "Gulf",
        "Asia",

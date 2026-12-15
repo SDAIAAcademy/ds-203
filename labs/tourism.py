@@ -1,6 +1,6 @@
-"""Helpers for the DS-203 labs: the data of Tilal Regional Tourism Board, chart checks and safety nets.
+"""Helpers for the DS-203 labs: the data of a regional tourism board (the case organisation), chart checks and safety nets.
 
-    import tilal as U
+    import tourism as U
 
 pandas, NumPy, Vega-Altair, scikit-learn (lab 4.4 only) and the standard library. Nothing calls a model.
 
@@ -41,8 +41,8 @@ FIGS = os.environ.get("DS203_FIGS", "")
 MODE = "quick" if QUICK else "full"
 SEED = 203
 
-ORIGINS = ["Tilal region", "Other regions", "Gulf", "Asia", "Europe"]
-SITES = ["Cable Car", "Souq Walk", "Tilal Fort", "Juniper Park", "Stone Village", "Honey Museum", "Cloud Lookout", "Wadi Trail", "Terrace Farms"]
+ORIGINS = ["This region", "Other regions", "Gulf", "Asia", "Europe"]
+SITES = ["Cable Car", "Souq Walk", "Upland Fort", "Juniper Park", "Stone Village", "Honey Museum", "Cloud Lookout", "Wadi Trail", "Terrace Farms"]
 # Okabe and Ito's palette, chosen to stay apart for the common colour-vision deficiencies
 OKABE_ITO = ["#0072B2", "#E69F00", "#009E73", "#CC79A7", "#D55E00", "#56B4E9", "#F0E442", "#000000"]
 
@@ -239,7 +239,7 @@ def alt():
 
         altair.data_transformers.disable_max_rows()
 
-        @altair.theme.register("tilal", enable=True)
+        @altair.theme.register("ds203", enable=True)
         def _theme():
             return altair.theme.ThemeConfig({"config": {
                 "view": {"continuousWidth": 520, "continuousHeight": 300, "stroke": None},
@@ -506,7 +506,7 @@ def misleading(k: int):
         return c.properties(title="Hotels follow the sites exactly"), w, "Hotels follow the sites exactly"
     if k == 5:  # a running total cannot go down
         a = arrivals()
-        r = a[a["origin"] == "Tilal region"].sort_values("month").assign(running=lambda d: d["arrivals"].cumsum())
+        r = a[a["origin"] == "This region"].sort_values("month").assign(running=lambda d: d["arrivals"].cumsum())
         c = A.Chart(r).mark_line().encode(x=A.X("month:T", title=None), y=A.Y("running:Q", title="Arrivals since January 2023"))
         return c.properties(title="Local visits keep climbing"), r, "Local visits keep climbing"
     if k == 6:  # uneven steps of time drawn as even steps

@@ -30,13 +30,13 @@ if IN_COLAB:
     os.chdir("/content/ds-203/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("tilal.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("tourism.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import numpy as np
 import pandas as pd
-import tilal as U
+import tourism as U
 alt = U.alt()
 pd.set_option("display.width", 160)
 print("mode:", U.MODE)
@@ -116,8 +116,8 @@ except NotImplementedError:
 MIX.columns = [int(c) for c in MIX.columns]
 U.keep("d2_4", "mix", MIX)
 print((MIX * 100).round(0).astype(int).to_string())
-U.check(np.allclose(MIX.sum(), 1) and abs(MIX.loc["Tilal region", 2024] - 0.40) < 0.005 and abs(MIX.loc["Tilal region", 2025] - 0.26) < 0.005,
-        "respondents from the Tilal region fell from 40% to 26% of the survey; Gulf, Asia and Europe together rose from 25% to 44%")
+U.check(np.allclose(MIX.sum(), 1) and abs(MIX.loc["This region", 2024] - 0.40) < 0.005 and abs(MIX.loc["This region", 2025] - 0.26) < 0.005,
+        "respondents from this region fell from 40% to 26% of the survey; Gulf, Asia and Europe together rose from 25% to 44%")
 print("check the total as a weighted average:", round(float((PARTS[2024] * MIX[2024]).sum()), 3), round(float((PARTS[2025] * MIX[2025]).sum()), 3))
 
 # %% [markdown]

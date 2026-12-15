@@ -39,7 +39,7 @@
     ],
     [
      "Cable Car",
-     "Tilal region",
+     "This region",
      105,
      18817,
      5.5800605835
@@ -74,7 +74,7 @@
     ],
     [
      "Cloud Lookout",
-     "Tilal region",
+     "This region",
      30,
      5347,
      5.6106227791
@@ -109,7 +109,7 @@
     ],
     [
      "Honey Museum",
-     "Tilal region",
+     "This region",
      34,
      6367,
      5.3400345532
@@ -144,7 +144,7 @@
     ],
     [
      "Juniper Park",
-     "Tilal region",
+     "This region",
      57,
      10892,
      5.2331986779
@@ -179,7 +179,7 @@
     ],
     [
      "Souq Walk",
-     "Tilal region",
+     "This region",
      107,
      23859,
      4.4846808332
@@ -214,7 +214,7 @@
     ],
     [
      "Stone Village",
-     "Tilal region",
+     "This region",
      38,
      8196,
      4.6364080039
@@ -249,42 +249,42 @@
     ],
     [
      "Terrace Farms",
-     "Tilal region",
+     "This region",
      45,
      3891,
      11.565150347
     ],
     [
-     "Tilal Fort",
+     "Upland Fort",
      "Asia",
      24,
      4547,
      5.2782054102
     ],
     [
-     "Tilal Fort",
+     "Upland Fort",
      "Europe",
      14,
      2876,
      4.8678720445
     ],
     [
-     "Tilal Fort",
+     "Upland Fort",
      "Gulf",
      42,
      8186,
      5.1307109699
     ],
     [
-     "Tilal Fort",
+     "Upland Fort",
      "Other regions",
      150,
      25516,
      5.8786643675
     ],
     [
-     "Tilal Fort",
-     "Tilal region",
+     "Upland Fort",
+     "This region",
      66,
      12433,
      5.3084533097
@@ -319,7 +319,7 @@
     ],
     [
      "Wadi Trail",
-     "Tilal region",
+     "This region",
      49,
      4524,
      10.8311229001
@@ -390,7 +390,7 @@
    "index": [
     "Cable Car",
     "Souq Walk",
-    "Tilal Fort",
+    "Upland Fort",
     "Wadi Trail",
     "Stone Village",
     "Juniper Park",
@@ -451,7 +451,7 @@
     ],
     [
      "Cable Car",
-     "Tilal region",
+     "This region",
      105,
      18817,
      5.5800605835,
@@ -496,7 +496,7 @@
     ],
     [
      "Cloud Lookout",
-     "Tilal region",
+     "This region",
      30,
      5347,
      5.6106227791,
@@ -541,7 +541,7 @@
     ],
     [
      "Honey Museum",
-     "Tilal region",
+     "This region",
      34,
      6367,
      5.3400345532,
@@ -586,7 +586,7 @@
     ],
     [
      "Juniper Park",
-     "Tilal region",
+     "This region",
      57,
      10892,
      5.2331986779,
@@ -631,7 +631,7 @@
     ],
     [
      "Souq Walk",
-     "Tilal region",
+     "This region",
      107,
      23859,
      4.4846808332,
@@ -676,7 +676,7 @@
     ],
     [
      "Stone Village",
-     "Tilal region",
+     "This region",
      38,
      8196,
      4.6364080039,
@@ -721,7 +721,7 @@
     ],
     [
      "Terrace Farms",
-     "Tilal region",
+     "This region",
      45,
      3891,
      11.565150347,
@@ -729,7 +729,7 @@
      "11.6"
     ],
     [
-     "Tilal Fort",
+     "Upland Fort",
      "Asia",
      24,
      4547,
@@ -738,7 +738,7 @@
      "5.3"
     ],
     [
-     "Tilal Fort",
+     "Upland Fort",
      "Europe",
      14,
      2876,
@@ -747,7 +747,7 @@
      "4.9"
     ],
     [
-     "Tilal Fort",
+     "Upland Fort",
      "Gulf",
      42,
      8186,
@@ -756,7 +756,7 @@
      "5.1"
     ],
     [
-     "Tilal Fort",
+     "Upland Fort",
      "Other regions",
      150,
      25516,
@@ -765,8 +765,8 @@
      "5.9"
     ],
     [
-     "Tilal Fort",
-     "Tilal region",
+     "Upland Fort",
+     "This region",
      66,
      12433,
      5.3084533097,
@@ -811,7 +811,7 @@
     ],
     [
      "Wadi Trail",
-     "Tilal region",
+     "This region",
      49,
      4524,
      10.8311229001,
@@ -896,7 +896,7 @@
      7
     ],
     [
-     "Tilal Fort",
+     "Upland Fort",
      296,
      53558.0,
      5.5267186975,
@@ -1005,7 +1005,7 @@
      5.9411636349
     ],
     [
-     "Tilal Fort",
+     "Upland Fort",
      296,
      53558.0,
      5.5267186975

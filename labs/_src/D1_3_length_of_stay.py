@@ -29,13 +29,13 @@ if IN_COLAB:
     os.chdir("/content/ds-203/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("tilal.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("tourism.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import numpy as np
 import pandas as pd
-import tilal as U
+import tourism as U
 alt = U.alt()
 pd.set_option("display.width", 160)
 print("mode:", U.MODE)
@@ -112,7 +112,7 @@ U.keep("d1_3", "shares", shares)
 sums = shares.groupby("origin")["share"].sum()
 day = shares[shares["nights"] == 0].set_index("origin")["share"]
 print("share of day visits:", {o: round(float(day.get(o, 0)), 3) for o in U.ORIGINS})
-U.check(np.allclose(sums, 1) and abs(day["Tilal region"] - 0.80) < 0.02 and "Europe" not in day.index,
+U.check(np.allclose(sums, 1) and abs(day["This region"] - 0.80) < 0.02 and "Europe" not in day.index,
         "shares add up to 1 inside each origin; 80% of local parties are day visits and no European party is")
 try:
     c2 = hist_by_origin(shares)
@@ -197,7 +197,7 @@ print(f"'Other regions': {short:.0%} of stays last 1 to 3 nights, {1 - short:.0%
 # %%
 def reading():
     # BEGIN SOLUTION
-    return ("Visitors do not all pop in and leave: 80% of parties from the Tilal region are day visits, while parties from Europe stay a median of 7 nights and parties from other regions come either for a weekend of 1 to 3 nights (63%) or for about a week. "
+    return ("Visitors do not all pop in and leave: 80% of parties from this region are day visits, while parties from Europe stay a median of 7 nights and parties from other regions come either for a weekend of 1 to 3 nights (63%) or for about a week. "
             "The chart shows how long parties stay, not how many people or how much money each kind of trip brings, and 320 stays with no recorded length are left out.")
     # END SOLUTION
 

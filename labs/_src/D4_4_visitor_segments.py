@@ -29,13 +29,13 @@ if IN_COLAB:
     os.chdir("/content/ds-203/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("tilal.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("tourism.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import numpy as np
 import pandas as pd
-import tilal as U
+import tourism as U
 alt = U.alt()
 pd.set_option("display.width", 160)
 print("mode:", U.MODE)
@@ -264,7 +264,7 @@ U.show(c_p, "d4_4_profiles")
 # %%
 def reading():
     # BEGIN SOLUTION
-    return ("Pass holders fall into four segments: frequent day trips from the Tilal region (1,598 holders, 40%, about 12 trips and no nights), weekend breaks (1,201, 2 nights, booked about 12 days ahead), long holidays (720, one trip of about 9 nights, booked two months ahead) and weekday business trips (481, few weekend days). "
+    return ("Pass holders fall into four segments: frequent day trips from this region (1,598 holders, 40%, about 12 trips and no nights), weekend breaks (1,201, 2 nights, booked about 12 days ahead), long holidays (720, one trip of about 9 nights, booked two months ahead) and weekday business trips (481, few weekend days). "
             "The segments were found by exploring one year of pass data, so they describe behaviour, not people or causes, and should be checked on the 2026 pass data before services are planned around them.")
     # END SOLUTION
 

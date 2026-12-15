@@ -29,13 +29,13 @@ if IN_COLAB:
     os.chdir("/content/ds-203/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("tilal.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("tourism.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import numpy as np
 import pandas as pd
-import tilal as U
+import tourism as U
 alt = U.alt()
 pd.set_option("display.width", 160)
 print("mode:", U.MODE)
@@ -185,7 +185,7 @@ U.check(U.channels(ar)["x"].get("sort") is None and U.channels(ar)["x"].get("sca
 # %%
 def reading():
     # BEGIN SOLUTION
-    return ("From 2023 to 2025 arrivals from Asia rose by 67%, from Europe by 57% and from the Gulf by 42%, against 17% from other regions of the Kingdom, while arrivals from the Tilal region fell by 6%. "
+    return ("From 2023 to 2025 arrivals from Asia rose by 67%, from Europe by 57% and from the Gulf by 42%, against 17% from other regions of the Kingdom, while arrivals from this region fell by 6%. "
             "An index shows growth, not size: the chart does not show that the two markets inside the Kingdom still bring about two visitors in three.")
     # END SOLUTION
 
@@ -199,7 +199,7 @@ U.keep("d3_4", "reading", READING)
 U.say("Reading", READING)
 U.reading_check(READING, ["67%", ["fell", "down", "declin"], ["not", "does not"]])
 tot = yearly[yearly["year"] == 2025].set_index("origin")["arrivals"]
-print(f"share of 2025 arrivals from inside the Kingdom: {(tot['Tilal region'] + tot['Other regions']) / tot.sum():.0%}")
+print(f"share of 2025 arrivals from inside the Kingdom: {(tot['This region'] + tot['Other regions']) / tot.sum():.0%}")
 
 # %% [markdown]
 # ## ✱ Stretch · Direct labels

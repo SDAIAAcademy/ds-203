@@ -35,7 +35,7 @@
   "cells_below_0.05": 1
  },
  "satisfaction_2024": {
-  "Tilal region": 4.5,
+  "This region": 4.5,
   "Other regions": 4.2,
   "Gulf": 3.7,
   "Asia": 3.4,
@@ -72,7 +72,7 @@
  "complaint_rate_multiplier": {
   "Cable Car": 1.0,
   "Souq Walk": 0.8,
-  "Tilal Fort": 0.9,
+  "Upland Fort": 0.9,
   "Juniper Park": 0.7,
   "Stone Village": 1.1,
   "Honey Museum": 0.75,
@@ -88,7 +88,7 @@
   "Souq Walk": 77599,
   "Stone Village": 36575,
   "Terrace Farms": 12083,
-  "Tilal Fort": 53558,
+  "Upland Fort": 53558,
   "Wadi Trail": 21408
  },
  "complaints": 2418,

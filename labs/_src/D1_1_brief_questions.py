@@ -3,7 +3,7 @@
 #
 # Day 1 · Session 1 (Write the questions first) · 25 min.
 #
-# The director of Tilal Regional Tourism Board sent a brief with five asks. None of them can be answered as written. You turn each into a question that names a table, a unit of observation, the variables and the comparison that answers it. The plan passes a checklist before any chart is drawn. Every later lab answers one line of this plan.
+# The director of a regional tourism board (the case organisation) sent a brief with five asks. None of them can be answered as written. You turn each into a question that names a table, a unit of observation, the variables and the comparison that answers it. The plan passes a checklist before any chart is drawn. Every later lab answers one line of this plan.
 #
 # **AI policy.** Assistant off: the plan is your own first draft. Nothing here needs plotting syntax.
 #
@@ -28,13 +28,13 @@ if IN_COLAB:
     os.chdir("/content/ds-203/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("tilal.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("tourism.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import numpy as np
 import pandas as pd
-import tilal as U
+import tourism as U
 alt = U.alt()
 pd.set_option("display.width", 160)
 print("mode:", U.MODE)

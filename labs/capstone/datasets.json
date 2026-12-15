@@ -1,8 +1,8 @@
 {
- "ruwaq_museums": {
-  "organisation": "Ruwaq Museums Network",
+ "museums": {
+  "organisation": "A museums network",
   "audience": "the network's head of programmes, who is not an analyst",
-  "file": "data/ruwaq_museums.csv",
+  "file": "data/museums.csv",
   "unit": "one visit",
   "columns": {
    "visit_id": "pseudonymised key of one visit",
@@ -15,10 +15,10 @@
    "member": "1 when the party holds a membership"
   }
  },
- "awan_parks": {
-  "organisation": "Awan Parks Department",
+ "parks": {
+  "organisation": "A municipal parks department",
   "audience": "the head of park operations, who is not an analyst",
-  "file": "data/awan_parks.csv",
+  "file": "data/parks.csv",
   "unit": "one maintenance request",
   "columns": {
    "request_id": "pseudonymised key of one maintenance request",
@@ -31,10 +31,10 @@
    "reopened": "1 when the request was opened again"
   }
  },
- "miqdam_driving": {
-  "organisation": "Miqdam Driving Schools",
+ "driving_schools": {
+  "organisation": "A group of driving schools",
   "audience": "the schools' director of training, who is not an analyst",
-  "file": "data/miqdam_driving.csv",
+  "file": "data/driving_schools.csv",
   "unit": "one driving test",
   "columns": {
    "test_id": "pseudonymised key of one driving test",
