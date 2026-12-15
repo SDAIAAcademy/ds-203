@@ -688,7 +688,7 @@
             ],
             "stretch": "Remove the season from both series and bootstrap again"
           },
-          "summary": "Applying the resampling of DS-201 to patterns found by exploring: which rule for which pattern, and what to do with the result"
+          "summary": "Two resampling checks, recapped and applied to patterns found by exploring: which check for which pattern, and what to do with the result"
         },
         {
           "title": "Showing uncertainty",
@@ -1107,6 +1107,16 @@
     "categorical",
     "sequential",
     "diverging",
-    "colour-vision deficiency"
+    "colour-vision deficiency",
+    "permutation test",
+    "p-value",
+    "bootstrap",
+    "interval",
+    "standard error",
+    "segmentation|clustering",
+    "k-means",
+    "standardising|standardise|standardised",
+    "elbow",
+    "silhouette"
   ]
 }
