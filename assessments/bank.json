@@ -1678,6 +1678,37 @@
       "timer": 90
     },
     {
+      "id": "q-log-01",
+      "type": "single",
+      "prompt": "A museums network studies gift-shop spend per visiting group. The analyst's summary of 9,000 groups:\nMean: SAR 367; standard deviation: SAR 692.\nMedian: SAR 157; middle half: SAR 64 to SAR 383.\nLargest group: SAR 15,430, a school trip.\nHistogram with SAR 2,000 bins: 97% of groups fall in the first bar.\nSpend is group size times spend per person, so it grows by multiplying. Which chart and typical value should the report use?",
+      "options": [
+        "Keep the riyal histogram as it is, and give a typical spend of SAR 367 ± 692, the mean and standard deviation",
+        "Delete the groups above SAR 2,000 as errors, then draw the histogram again with SAR 100 bins",
+        "Use SAR 100 bins on the riyal scale, and give the mean, SAR 367, because it uses every group",
+        "Draw the histogram on a log scale, named in the axis title, and give a typical spend of SAR 157"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Spend grows by multiplying, so it has a long right tail: the mean is 367 / 157 = 2.3 times the median. On a log scale equal distances are equal ratios, so the shape becomes readable, and the axis title must say \"log scale\". The median, SAR 157, is the typical spend. Mean ± standard deviation reaches 367 - 692 = -325 riyals, which no group spent.",
+      "misconceptions": [
+        "Describes a long tail with the mean and standard deviation: the lower end, 367 - 692 = -325 riyals, describes nobody",
+        "Deletes real groups to make the chart look tidy: the largest is a school trip, and a rule or a bin width does not show an error",
+        "Narrower bins on the riyal scale leave most bins empty, and the mean sits above about three groups in four",
+        ""
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": "day1",
+      "session": 4,
+      "slide": "log-scale",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90
+    },
+    {
       "id": "q-two-04",
       "type": "single",
       "prompt": "An energy analyst has two years of daily electricity demand and midday temperature for one region:\nCorrelation of demand and temperature over 730 days: 0.08;\nMedian demand on days below 15 °C: 410 megawatts;\nMedian demand on days from 20 to 25 °C: 280 megawatts;\nMedian demand on days above 35 °C: 520 megawatts.\nA manager concludes that temperature does not affect demand. Which reply is best supported?",

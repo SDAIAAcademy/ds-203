@@ -1,5 +1,10 @@
 # Changes
 
+## 2027.4.0 (2026-12-15)
+
+- Day 1, session 4: `mean-follows-tail` now recalls DS-201 on the slide, the course that teaches the mean and the median in full; the slide keeps its reading of four shapes.
+- Bank: `q-log-01`, an exam-style practice question on a log scale and a typical value for a long-tailed variable that grows by multiplying (day 1, session 4, `log-scale`).
+
 ## 2027.3.0 (2026-12-15)
 
 - Case names (rule: no invented proper names for case organisations): the case organisation is now "a regional tourism board" (Arabic «مجلس إقليمي للسياحة»), the origin market of the board's own region is "This region" («هذه المنطقة») and its fort site "Upland Fort" («قلعة المرتفعات»); the three capstone organisations are "a museums network", "a municipal parks department" and "a group of driving schools", with the files `museums.csv`, `parks.csv` and `driving_schools.csv`; the tutor instruction no longer gives the tutor a name. The helper module is now `tourism.py`. The data was regenerated from the same seed: every value is unchanged, only the labels.
