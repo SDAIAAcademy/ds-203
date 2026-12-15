@@ -9,6 +9,7 @@
 - Bank: retired `q-report-01`, `q-report-02`, `q-report-04` and `q-report-05` (removed session); `q-report-03` now belongs to session 3. Added twenty exam-style practice questions, one per session and four more, two of them with two right answers.
 - Sources: scikit-learn (k-means, StandardScaler, silhouette), Rousseeuw (1987), Anscombe (1973), Wilke on 3D charts and the NIST/SEMATECH handbook on box-plot fences.
 - Review fixes: the mean silhouette at k = 4 is 0.57 (0.5747), not 0.58, on `choose-k` (text and figure description) and in the lab 4.4 checkpoint.
+- Review fixes: in six practice items (`q-colour-02`, `q-chance-02`, `q-report-03`, `q-trap-03`, `q-uncert-02`, `q-uncert-03`) one wrong option now carries more detail, so the right answer is no longer the longest option; every key is unchanged.
 
 ## 2027.2.0 (2026-11-24)
 

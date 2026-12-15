@@ -1123,7 +1123,7 @@
       "type": "single",
       "prompt": "A line chart with five coloured lines will be printed in a black-and-white bulletin. Which change keeps every line identifiable?",
       "options": [
-        "Use five darker colours with higher contrast",
+        "Use five darker colours with higher contrast between them",
         "Move the legend from the right to the bottom",
         "Label each line at its end and vary the dash pattern",
         "Make all five lines the same thickness"
@@ -1219,7 +1219,7 @@
         "This data shows no clear effect of the training",
         "The training has a 40% chance of working",
         "The training has a 60% chance of working",
-        "The training has no effect on sales"
+        "The training has no effect on sales, since p is above 0.05"
       ],
       "correct": [
         0
@@ -1310,7 +1310,7 @@
       "prompt": "Two teams have mean resolution times with 95% intervals of 30 to 38 hours and 35 to 45 hours. An analyst must say whether the teams differ. What is the right next step?",
       "options": [
         "Compute an interval for the difference between the two means",
-        "State that they are equal, since the intervals overlap",
+        "State that they are equal, since the two intervals overlap by 3 hours",
         "State that they differ, since the means are different",
         "Widen both intervals to 99% and compare them again"
       ],
@@ -1342,7 +1342,7 @@
       "options": [
         "The intervals show that the survey is free of any bias",
         "The intervals cover sampling variation, not who chose to answer",
-        "The intervals prove which channel customers really prefer",
+        "The intervals prove which service channel customers really prefer",
         "The intervals contain 95% of all the customers' ratings"
       ],
       "correct": [
@@ -1433,7 +1433,7 @@
       "type": "single",
       "prompt": "While exploring, an analyst notices that customers who call on Mondays cancel more often. The pattern was one of many she looked at. What should her report say?",
       "options": [
-        "\"Monday callers cancel more often (p = 0.03)\", as a finding",
+        "\"Monday callers cancel more often (p = 0.03)\", reported as a confirmed finding",
         "\"Exploratory: one of many cuts; to be tested on next quarter's calls\"",
         "Nothing: exploratory patterns do not belong in a report",
         "\"Monday calls cause cancellations; move staff to Mondays\""
@@ -1495,7 +1495,7 @@
       "type": "single",
       "prompt": "A findings table has the columns finding, status, check and limit. Which row is complete and honest?",
       "options": [
-        "\"Discounts cause loyalty\" · confirmed · correlation 0.6 · none needed",
+        "\"Discounts cause loyalty\" · confirmed · correlation of 0.6 across stores · none needed",
         "\"Weekend orders are larger\" · exploratory · best of 14 cuts · test next quarter",
         "\"Sales rose in the north\" · confirmed · looked at the chart · none",
         "\"Returns fell\" · exploratory · no check was run · the data may be wrong"
