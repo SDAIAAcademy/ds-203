@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "engine": "1.0.4",
+  "engine": "1.0.5",
   "build": {
     "at": "2026-12-15T11:40:43Z",
     "version": "2027.4.0",
@@ -132,7 +132,7 @@
       "n": 14,
       "session": 1,
       "title": "Five questions from the brief",
-      "text": "Lab 1.1 · 25 min Five questions from the brief Turn the director's brief into five questions, each with its table, unit of observation, variables and comparison, and pass the plan checklist before any chart is drawn. D1_1_brief_questions.ipynb Read the brief; name the table and the unit behind each ask 5 min Write five questions with variables and comparison 12 min Run the plan checklist and fix what fails 5 min Write what the plan leaves out 3 min ✱ Stretch: Add the question the brief did not ask and should have",
+      "text": "Lab 1.1 · 25 min Five questions from the brief Turn the director's brief into five questions, each with its table, unit of observation, variables and comparison, and pass the plan checklist before any chart is drawn. Open in Colab Read the brief; name the table and the unit behind each ask 5 min Write five questions with variables and comparison 12 min Run the plan checklist and fix what fails 5 min Write what the plan leaves out 3 min ✱ Stretch: Add the question the brief did not ask and should have",
       "href": "../slides/day1.html#lab-1-1"
     },
     {
@@ -213,7 +213,7 @@
       "n": 23,
       "session": 2,
       "title": "Profile the stay register",
-      "text": "Lab 1.2 · 25 min Profile the stay register Profile the visitor table, find rows entered twice, a code that poses as a number, one market under three spellings and spend that is missing for day visitors, and log three issues with evidence and a decision. D1_2_profile_stays.ipynb Shape, grain and key: is one row one stay? 5 min Types and missing values: where spend is missing 6 min Ranges and categories: values that cannot be true 6 min Log three issues with evidence and a decision 6 min Write the reading 2 min ✱ Stretch: Find the fifth issue, in the dates",
+      "text": "Lab 1.2 · 25 min Profile the stay register Profile the visitor table, find rows entered twice, a code that poses as a number, one market under three spellings and spend that is missing for day visitors, and log three issues with evidence and a decision. Open in Colab Shape, grain and key: is one row one stay? 5 min Types and missing values: where spend is missing 6 min Ranges and categories: values that cannot be true 6 min Log three issues with evidence and a decision 6 min Write the reading 2 min ✱ Stretch: Find the fifth issue, in the dates",
       "href": "../slides/day1.html#lab-1-2"
     },
     {
@@ -294,7 +294,7 @@
       "n": 32,
       "session": 3,
       "title": "Length of stay by origin",
-      "text": "Lab 1.3 · 25 min Length of stay by origin Compare length of stay by visitor origin with histograms and box plots, and find the market whose box plot hides two kinds of trip. D1_3_length_of_stay.ipynb One histogram of nights for all parties 5 min Shares by origin, one panel each 7 min Box plots by origin 5 min Find the market with two kinds of trip 5 min Write the reading 3 min ✱ Stretch: Change the bin width to 7 nights and say what disappears",
+      "text": "Lab 1.3 · 25 min Length of stay by origin Compare length of stay by visitor origin with histograms and box plots, and find the market whose box plot hides two kinds of trip. Open in Colab One histogram of nights for all parties 5 min Shares by origin, one panel each 7 min Box plots by origin 5 min Find the market with two kinds of trip 5 min Write the reading 3 min ✱ Stretch: Change the bin width to 7 nights and say what disappears",
       "href": "../slides/day1.html#lab-1-3"
     },
     {
@@ -384,7 +384,7 @@
       "n": 42,
       "session": 4,
       "title": "Centre and spread for four variables",
-      "text": "Lab 1.4 · 25 min Centre and spread for four variables Choose centre and spread measures for four skewed variables (spend, nights, booking lead time, satisfaction) and say what each summary leaves out. D1_4_centre_spread.ipynb Mean and median of the four variables, and the gap between them 5 min Spread: standard deviation against quartiles 5 min Spend on a log scale: the geometric mean 5 min A zero-heavy variable needs two numbers 4 min A score from 1 to 5 needs shares 3 min Choose and write the reading 3 min ✱ Stretch: Remove the top 1% of spend and see which summaries move",
+      "text": "Lab 1.4 · 25 min Centre and spread for four variables Choose centre and spread measures for four skewed variables (spend, nights, booking lead time, satisfaction) and say what each summary leaves out. Open in Colab Mean and median of the four variables, and the gap between them 5 min Spread: standard deviation against quartiles 5 min Spend on a log scale: the geometric mean 5 min A zero-heavy variable needs two numbers 4 min A score from 1 to 5 needs shares 3 min Choose and write the reading 3 min ✱ Stretch: Remove the top 1% of spend and see which summaries move",
       "href": "../slides/day1.html#lab-1-4"
     },
     {
@@ -528,7 +528,7 @@
       "n": 14,
       "session": 1,
       "title": "Occupancy against ticket sales",
-      "text": "Lab 2.1 · 25 min Occupancy against ticket sales Plot hotel occupancy against ticket sales for 43,840 hotel-days, first as a solid block, then with transparency, a binned heatmap and binned medians. D2_1_occupancy_tickets.ipynb Join hotel-days to daily ticket sales 4 min A scatter with transparency 5 min Bin both axes: a heatmap of counts 6 min Median occupancy by level of ticket sales 5 min One number at two units: hotel-days and weeks 3 min Write the reading 2 min ✱ Stretch: Colour the binned medians by weekend and weekday",
+      "text": "Lab 2.1 · 25 min Occupancy against ticket sales Plot hotel occupancy against ticket sales for 43,840 hotel-days, first as a solid block, then with transparency, a binned heatmap and binned medians. Open in Colab Join hotel-days to daily ticket sales 4 min A scatter with transparency 5 min Bin both axes: a heatmap of counts 6 min Median occupancy by level of ticket sales 5 min One number at two units: hotel-days and weeks 3 min Write the reading 2 min ✱ Stretch: Colour the binned medians by weekend and weekday",
       "href": "../slides/day2.html#lab-2-1"
     },
     {
@@ -627,7 +627,7 @@
       "n": 25,
       "session": 2,
       "title": "Complaint rates and small cells",
-      "text": "Lab 2.2 · 25 min Complaint rates and small cells Convert complaints to rates per thousand visitors by site and by origin, compare the two rankings and mark the cells too small to publish. D2_2_complaint_rates.ipynb Count complaints by site and rank the sites 3 min Visitors by site, and complaints per thousand visitors 6 min Set the two rankings side by side 3 min Rates by site and origin 5 min Apply the publication rule 5 min Write the reading 3 min ✱ Stretch: Show that one withheld cell can be recovered from the row total",
+      "text": "Lab 2.2 · 25 min Complaint rates and small cells Convert complaints to rates per thousand visitors by site and by origin, compare the two rankings and mark the cells too small to publish. Open in Colab Count complaints by site and rank the sites 3 min Visitors by site, and complaints per thousand visitors 6 min Set the two rankings side by side 3 min Rates by site and origin 5 min Apply the publication rule 5 min Write the reading 3 min ✱ Stretch: Show that one withheld cell can be recovered from the row total",
       "href": "../slides/day2.html#lab-2-2"
     },
     {
@@ -699,7 +699,7 @@
       "n": 33,
       "session": 3,
       "title": "Monthly arrivals, season and festivals",
-      "text": "Lab 2.3 · 25 min Monthly arrivals, season and festivals Plot monthly arrivals, separate the summer season from the trend and mark the two festival effects against a seasonal baseline. D2_3_monthly_arrivals.ipynb A line chart of monthly arrivals 4 min The seasonal profile of a festival-free year 5 min Change on the same month a year earlier 5 min A baseline from season and trend; the months above it 7 min Mark the festival months and write the reading 4 min ✱ Stretch: Repeat the baseline for one origin market",
+      "text": "Lab 2.3 · 25 min Monthly arrivals, season and festivals Plot monthly arrivals, separate the summer season from the trend and mark the two festival effects against a seasonal baseline. Open in Colab A line chart of monthly arrivals 4 min The seasonal profile of a festival-free year 5 min Change on the same month a year earlier 5 min A baseline from season and trend; the months above it 7 min Mark the festival months and write the reading 4 min ✱ Stretch: Repeat the baseline for one origin market",
       "href": "../slides/day2.html#lab-2-3"
     },
     {
@@ -780,7 +780,7 @@
       "n": 42,
       "session": 4,
       "title": "The satisfaction reversal",
-      "text": "Lab 2.4 · 25 min The satisfaction reversal Find the satisfaction reversal once visitor origin is taken into account: down overall from 2024 to 2025, up in every origin market. D2_4_satisfaction_reversal.ipynb Mean satisfaction by year 3 min Mean satisfaction by origin and year 5 min The mix of respondents by year 4 min 2025 at the 2024 mix 6 min One chart of the reversal 4 min Write the sentence the board may print 3 min ✱ Stretch: Find a second variable that could move the total the same way",
+      "text": "Lab 2.4 · 25 min The satisfaction reversal Find the satisfaction reversal once visitor origin is taken into account: down overall from 2024 to 2025, up in every origin market. Open in Colab Mean satisfaction by year 3 min Mean satisfaction by origin and year 5 min The mix of respondents by year 4 min 2025 at the 2024 mix 6 min One chart of the reversal 4 min Write the sentence the board may print 3 min ✱ Stretch: Find a second variable that could move the total the same way",
       "href": "../slides/day2.html#lab-2-4"
     },
     {
@@ -897,7 +897,7 @@
       "n": 11,
       "session": 1,
       "title": "A chart from a written specification",
-      "text": "Lab 3.1 · 25 min A chart from a written specification Rebuild one chart from a written specification: complaint rates by site as marks, encodings, scales and a text layer. D3_1_chart_from_spec.ipynb Read the specification: data, marks, encodings 3 min The base chart: position for the rate 6 min Sort, start the scale at zero, write the titles 5 min A second encoding and a text layer 6 min Change one mark and say what the reader loses 3 min Write the reading 2 min ✱ Stretch: Write the specification of a chart from lab 1.3 in the same form",
+      "text": "Lab 3.1 · 25 min A chart from a written specification Rebuild one chart from a written specification: complaint rates by site as marks, encodings, scales and a text layer. Open in Colab Read the specification: data, marks, encodings 3 min The base chart: position for the rate 6 min Sort, start the scale at zero, write the titles 5 min A second encoding and a text layer 6 min Change one mark and say what the reader loses 3 min Write the reading 2 min ✱ Stretch: Write the specification of a chart from lab 1.3 in the same form",
       "href": "../slides/day3.html#lab-3-1"
     },
     {
@@ -969,7 +969,7 @@
       "n": 19,
       "session": 2,
       "title": "Arrivals in small multiples",
-      "text": "Lab 3.2 · 25 min Arrivals in small multiples Facet arrivals by origin market, draw the panels with shared and with free scales and choose the one that answers each question. D3_2_facet_arrivals.ipynb Five lines in one panel: what can be read 4 min One panel per market, shared scale 5 min The same panels with free scales 5 min What each version answers: peak month and peak-to-trough ratio 5 min Choose, order the panels and say the scale on the chart 4 min Write the reading 2 min ✱ Stretch: Index each market to 2023 = 100 and compare with the free-scale version",
+      "text": "Lab 3.2 · 25 min Arrivals in small multiples Facet arrivals by origin market, draw the panels with shared and with free scales and choose the one that answers each question. Open in Colab Five lines in one panel: what can be read 4 min One panel per market, shared scale 5 min The same panels with free scales 5 min What each version answers: peak month and peak-to-trough ratio 5 min Choose, order the panels and say the scale on the chart 4 min Write the reading 2 min ✱ Stretch: Index each market to 2023 = 100 and compare with the free-scale version",
       "href": "../slides/day3.html#lab-3-2"
     },
     {
@@ -1077,7 +1077,7 @@
       "n": 31,
       "session": 3,
       "title": "Repair six misleading charts",
-      "text": "Lab 3.3 · 25 min Repair six misleading charts Repair six misleading charts from the board's earlier report and name each fault: a cut baseline, a picked window, counts for rates, two axes, a running total and uneven time steps. D3_3_repair_six_charts.ipynb Name the fault of each of the six charts 5 min Repair charts 1 to 3: baseline, window, rate 9 min Repair charts 4 to 6: two axes, running total, time steps 9 min Write what a reader now concludes 2 min ✱ Stretch: Find a seventh chart in your own work and name its fault",
+      "text": "Lab 3.3 · 25 min Repair six misleading charts Repair six misleading charts from the board's earlier report and name each fault: a cut baseline, a picked window, counts for rates, two axes, a running total and uneven time steps. Open in Colab Name the fault of each of the six charts 5 min Repair charts 1 to 3: baseline, window, rate 9 min Repair charts 4 to 6: two axes, running total, time steps 9 min Write what a reader now concludes 2 min ✱ Stretch: Find a seventh chart in your own work and name its fault",
       "href": "../slides/day3.html#lab-3-3"
     },
     {
@@ -1167,7 +1167,7 @@
       "n": 41,
       "session": 4,
       "title": "One chart, two languages, safe colours",
-      "text": "Lab 3.4 · 25 min One chart, two languages, safe colours Make one chart readable in Arabic and English and colour-blind safe: test the palette, add a second channel and draw both language versions from one function. D3_4_bilingual_chart.ipynb Test the supplied palette for colour-vision deficiency 4 min A safe palette and a second channel 6 min One function, two languages: titles and names from a label file 7 min Arabic details: axis side, alignment, digits 5 min Write the reading 3 min ✱ Stretch: Replace the legend with a label at the end of each line",
+      "text": "Lab 3.4 · 25 min One chart, two languages, safe colours Make one chart readable in Arabic and English and colour-blind safe: test the palette, add a second channel and draw both language versions from one function. Open in Colab Test the supplied palette for colour-vision deficiency 4 min A safe palette and a second channel 6 min One function, two languages: titles and names from a label file 7 min Arabic details: axis side, alignment, digits 5 min Write the reading 3 min ✱ Stretch: Replace the legend with a label at the end of each line",
       "href": "../slides/day3.html#lab-3-4"
     },
     {
@@ -1302,7 +1302,7 @@
       "n": 13,
       "session": 1,
       "title": "Chance checks on two patterns",
-      "text": "Lab 4.1 · 25 min Chance checks on two patterns Permutation-test the claimed weekend effect on satisfaction and bootstrap the correlation between weekly ticket sales and hotel occupancy; decide for each whether to report, qualify or drop it. D4_1_chance_checks.ipynb The weekend gap in satisfaction, as claimed 3 min Shuffle the weekend labels: the p-value 7 min Decide: report, qualify or drop 2 min The correlation of weekly tickets and occupancy 3 min Bootstrap the weeks: an interval 7 min Decide, and write the reading 3 min ✱ Stretch: Remove the season from both series and bootstrap again",
+      "text": "Lab 4.1 · 25 min Chance checks on two patterns Permutation-test the claimed weekend effect on satisfaction and bootstrap the correlation between weekly ticket sales and hotel occupancy; decide for each whether to report, qualify or drop it. Open in Colab The weekend gap in satisfaction, as claimed 3 min Shuffle the weekend labels: the p-value 7 min Decide: report, qualify or drop 2 min The correlation of weekly tickets and occupancy 3 min Bootstrap the weeks: an interval 7 min Decide, and write the reading 3 min ✱ Stretch: Remove the season from both series and bootstrap again",
       "href": "../slides/day4.html#lab-4-1"
     },
     {
@@ -1383,7 +1383,7 @@
       "n": 22,
       "session": 2,
       "title": "Intervals on the satisfaction chart",
-      "text": "Lab 4.2 · 25 min Intervals on the satisfaction chart Add intervals to the satisfaction bar chart of the earlier report, find which sites can be told apart and rewrite its caption. D4_2_intervals_caption.ipynb The chart as published, and the responses behind each bar 3 min A bootstrap interval for each site 7 min Points with intervals, sorted, with the sample size 7 min The interval of a difference: guided against unguided visits 4 min Rewrite the caption 4 min ✱ Stretch: Draw the 2025 intervals by origin market inside one site",
+      "text": "Lab 4.2 · 25 min Intervals on the satisfaction chart Add intervals to the satisfaction bar chart of the earlier report, find which sites can be told apart and rewrite its caption. Open in Colab The chart as published, and the responses behind each bar 3 min A bootstrap interval for each site 7 min Points with intervals, sorted, with the sample size 7 min The interval of a difference: guided against unguided visits 4 min Rewrite the caption 4 min ✱ Stretch: Draw the 2025 intervals by origin market inside one site",
       "href": "../slides/day4.html#lab-4-2"
     },
     {
@@ -1482,7 +1482,7 @@
       "n": 33,
       "session": 3,
       "title": "Count the comparisons",
-      "text": "Lab 4.3 · 25 min Count the comparisons Count the comparisons behind a headline pattern, simulate the most striking of 27 chance gaps, mark five past findings exploratory or confirmed and rewrite the finding. D4_3_count_comparisons.ipynb The headline gap and its p-value, taken alone 4 min All 27 site-year gaps 5 min The chance of at least one small p-value among 27 2 min Simulate the most striking of 27 gaps under no effect 6 min Mark five past findings exploratory or confirmed 5 min Rewrite the finding 3 min ✱ Stretch: Count again with origin added to site and year",
+      "text": "Lab 4.3 · 25 min Count the comparisons Count the comparisons behind a headline pattern, simulate the most striking of 27 chance gaps, mark five past findings exploratory or confirmed and rewrite the finding. Open in Colab The headline gap and its p-value, taken alone 4 min All 27 site-year gaps 5 min The chance of at least one small p-value among 27 2 min Simulate the most striking of 27 gaps under no effect 6 min Mark five past findings exploratory or confirmed 5 min Rewrite the finding 3 min ✱ Stretch: Count again with origin added to site and year",
       "href": "../slides/day4.html#lab-4-3"
     },
     {
@@ -1572,7 +1572,7 @@
       "n": 43,
       "session": 4,
       "title": "Segments of the pass holders",
-      "text": "Lab 4.4 · 25 min Segments of the pass holders Run k-means on 4,000 visitor-pass holders, see spend in riyals decide the raw segments, log and standardise the columns, choose k and profile four segments for the director. D4_4_visitor_segments.ipynb Profile the six columns and their scales 4 min k-means on the columns as they are 4 min Log the money, standardise, segment again 5 min Choose k: elbow, silhouette and stability 6 min Profile and name the segments for the director 6 min ✱ Stretch: Run the same steps on the stay register, where no segments were planted, and read the silhouette",
+      "text": "Lab 4.4 · 25 min Segments of the pass holders Run k-means on 4,000 visitor-pass holders, see spend in riyals decide the raw segments, log and standardise the columns, choose k and profile four segments for the director. Open in Colab Profile the six columns and their scales 4 min k-means on the columns as they are 4 min Log the money, standardise, segment again 5 min Choose k: elbow, silhouette and stability 6 min Profile and name the segments for the director 6 min ✱ Stretch: Run the same steps on the stay register, where no segments were planted, and read the silhouette",
       "href": "../slides/day4.html#lab-4-4"
     },
     {

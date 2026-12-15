@@ -141,7 +141,7 @@ Lab 3.1 · 25 min
 
 Rebuild one chart from a written specification: complaint rates by site as marks, encodings, scales and a text layer.
 
-[D3_1_chart_from_spec.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_1_chart_from_spec.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_1_chart_from_spec.ipynb)
 
 - [ ] Read the specification: data, marks, encodings (3 min)
 - [ ] The base chart: position for the rate (6 min)
@@ -230,7 +230,7 @@ Lab 3.2 · 25 min
 
 Facet arrivals by origin market, draw the panels with shared and with free scales and choose the one that answers each question.
 
-[D3_2_facet_arrivals.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_2_facet_arrivals.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_2_facet_arrivals.ipynb)
 
 - [ ] Five lines in one panel: what can be read (4 min)
 - [ ] One panel per market, shared scale (5 min)
@@ -368,7 +368,7 @@ Lab 3.3 · 25 min
 
 Repair six misleading charts from the board's earlier report and name each fault: a cut baseline, a picked window, counts for rates, two axes, a running total and uneven time steps.
 
-[D3_3_repair_six_charts.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_3_repair_six_charts.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_3_repair_six_charts.ipynb)
 
 - [ ] Name the fault of each of the six charts (5 min)
 - [ ] Repair charts 1 to 3: baseline, window, rate (9 min)
@@ -485,7 +485,7 @@ Lab 3.4 · 25 min
 
 Make one chart readable in Arabic and English and colour-blind safe: test the palette, add a second channel and draw both language versions from one function.
 
-[D3_4_bilingual_chart.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_4_bilingual_chart.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_4_bilingual_chart.ipynb)
 
 - [ ] Test the supplied palette for colour-vision deficiency (4 min)
 - [ ] A safe palette and a second channel (6 min)

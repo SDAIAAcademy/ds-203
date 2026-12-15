@@ -196,7 +196,7 @@ Lab 1.1 · 25 min
 
 Turn the director's brief into five questions, each with its table, unit of observation, variables and comparison, and pass the plan checklist before any chart is drawn.
 
-[D1_1_brief_questions.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_1_brief_questions.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_1_brief_questions.ipynb)
 
 - [ ] Read the brief; name the table and the unit behind each ask (5 min)
 - [ ] Write five questions with variables and comparison (12 min)
@@ -310,7 +310,7 @@ Lab 1.2 · 25 min
 
 Profile the visitor table, find rows entered twice, a code that poses as a number, one market under three spellings and spend that is missing for day visitors, and log three issues with evidence and a decision.
 
-[D1_2_profile_stays.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_2_profile_stays.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_2_profile_stays.ipynb)
 
 - [ ] Shape, grain and key: is one row one stay? (5 min)
 - [ ] Types and missing values: where spend is missing (6 min)
@@ -406,7 +406,7 @@ Lab 1.3 · 25 min
 
 Compare length of stay by visitor origin with histograms and box plots, and find the market whose box plot hides two kinds of trip.
 
-[D1_3_length_of_stay.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_3_length_of_stay.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_3_length_of_stay.ipynb)
 
 - [ ] One histogram of nights for all parties (5 min)
 - [ ] Shares by origin, one panel each (7 min)
@@ -527,7 +527,7 @@ Lab 1.4 · 25 min
 
 Choose centre and spread measures for four skewed variables (spend, nights, booking lead time, satisfaction) and say what each summary leaves out.
 
-[D1_4_centre_spread.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_4_centre_spread.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_4_centre_spread.ipynb)
 
 - [ ] Mean and median of the four variables, and the gap between them (5 min)
 - [ ] Spread: standard deviation against quartiles (5 min)
@@ -696,7 +696,7 @@ Lab 2.1 · 25 min
 
 Plot hotel occupancy against ticket sales for 43,840 hotel-days, first as a solid block, then with transparency, a binned heatmap and binned medians.
 
-[D2_1_occupancy_tickets.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_1_occupancy_tickets.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_1_occupancy_tickets.ipynb)
 
 - [ ] Join hotel-days to daily ticket sales (4 min)
 - [ ] A scatter with transparency (5 min)
@@ -836,7 +836,7 @@ Lab 2.2 · 25 min
 
 Convert complaints to rates per thousand visitors by site and by origin, compare the two rankings and mark the cells too small to publish.
 
-[D2_2_complaint_rates.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_2_complaint_rates.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_2_complaint_rates.ipynb)
 
 - [ ] Count complaints by site and rank the sites (3 min)
 - [ ] Visitors by site, and complaints per thousand visitors (6 min)
@@ -929,7 +929,7 @@ Lab 2.3 · 25 min
 
 Plot monthly arrivals, separate the summer season from the trend and mark the two festival effects against a seasonal baseline.
 
-[D2_3_monthly_arrivals.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_3_monthly_arrivals.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_3_monthly_arrivals.ipynb)
 
 - [ ] A line chart of monthly arrivals (4 min)
 - [ ] The seasonal profile of a festival-free year (5 min)
@@ -1051,7 +1051,7 @@ Lab 2.4 · 25 min
 
 Find the satisfaction reversal once visitor origin is taken into account: down overall from 2024 to 2025, up in every origin market.
 
-[D2_4_satisfaction_reversal.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_4_satisfaction_reversal.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_4_satisfaction_reversal.ipynb)
 
 - [ ] Mean satisfaction by year (3 min)
 - [ ] Mean satisfaction by origin and year (5 min)
@@ -1208,7 +1208,7 @@ Lab 3.1 · 25 min
 
 Rebuild one chart from a written specification: complaint rates by site as marks, encodings, scales and a text layer.
 
-[D3_1_chart_from_spec.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_1_chart_from_spec.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_1_chart_from_spec.ipynb)
 
 - [ ] Read the specification: data, marks, encodings (3 min)
 - [ ] The base chart: position for the rate (6 min)
@@ -1297,7 +1297,7 @@ Lab 3.2 · 25 min
 
 Facet arrivals by origin market, draw the panels with shared and with free scales and choose the one that answers each question.
 
-[D3_2_facet_arrivals.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_2_facet_arrivals.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_2_facet_arrivals.ipynb)
 
 - [ ] Five lines in one panel: what can be read (4 min)
 - [ ] One panel per market, shared scale (5 min)
@@ -1435,7 +1435,7 @@ Lab 3.3 · 25 min
 
 Repair six misleading charts from the board's earlier report and name each fault: a cut baseline, a picked window, counts for rates, two axes, a running total and uneven time steps.
 
-[D3_3_repair_six_charts.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_3_repair_six_charts.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_3_repair_six_charts.ipynb)
 
 - [ ] Name the fault of each of the six charts (5 min)
 - [ ] Repair charts 1 to 3: baseline, window, rate (9 min)
@@ -1552,7 +1552,7 @@ Lab 3.4 · 25 min
 
 Make one chart readable in Arabic and English and colour-blind safe: test the palette, add a second channel and draw both language versions from one function.
 
-[D3_4_bilingual_chart.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_4_bilingual_chart.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D3_4_bilingual_chart.ipynb)
 
 - [ ] Test the supplied palette for colour-vision deficiency (4 min)
 - [ ] A safe palette and a second channel (6 min)
@@ -1721,7 +1721,7 @@ Lab 4.1 · 25 min
 
 Permutation-test the claimed weekend effect on satisfaction and bootstrap the correlation between weekly ticket sales and hotel occupancy; decide for each whether to report, qualify or drop it.
 
-[D4_1_chance_checks.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_1_chance_checks.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_1_chance_checks.ipynb)
 
 - [ ] The weekend gap in satisfaction, as claimed (3 min)
 - [ ] Shuffle the weekend labels: the p-value (7 min)
@@ -1819,7 +1819,7 @@ Lab 4.2 · 25 min
 
 Add intervals to the satisfaction bar chart of the earlier report, find which sites can be told apart and rewrite its caption.
 
-[D4_2_intervals_caption.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_2_intervals_caption.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_2_intervals_caption.ipynb)
 
 - [ ] The chart as published, and the responses behind each bar (3 min)
 - [ ] A bootstrap interval for each site (7 min)
@@ -1945,7 +1945,7 @@ Lab 4.3 · 25 min
 
 Count the comparisons behind a headline pattern, simulate the most striking of 27 chance gaps, mark five past findings exploratory or confirmed and rewrite the finding.
 
-[D4_3_count_comparisons.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_3_count_comparisons.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_3_count_comparisons.ipynb)
 
 - [ ] The headline gap and its p-value, taken alone (4 min)
 - [ ] All 27 site-year gaps (5 min)
@@ -2059,7 +2059,7 @@ Lab 4.4 · 25 min
 
 Run k-means on 4,000 visitor-pass holders, see spend in riyals decide the raw segments, log and standardise the columns, choose k and profile four segments for the director.
 
-[D4_4_visitor_segments.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_4_visitor_segments.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_4_visitor_segments.ipynb)
 
 - [ ] Profile the six columns and their scales (4 min)
 - [ ] k-means on the columns as they are (4 min)

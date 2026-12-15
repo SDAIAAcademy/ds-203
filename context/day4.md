@@ -153,7 +153,7 @@ Lab 4.1 · 25 min
 
 Permutation-test the claimed weekend effect on satisfaction and bootstrap the correlation between weekly ticket sales and hotel occupancy; decide for each whether to report, qualify or drop it.
 
-[D4_1_chance_checks.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_1_chance_checks.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_1_chance_checks.ipynb)
 
 - [ ] The weekend gap in satisfaction, as claimed (3 min)
 - [ ] Shuffle the weekend labels: the p-value (7 min)
@@ -251,7 +251,7 @@ Lab 4.2 · 25 min
 
 Add intervals to the satisfaction bar chart of the earlier report, find which sites can be told apart and rewrite its caption.
 
-[D4_2_intervals_caption.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_2_intervals_caption.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_2_intervals_caption.ipynb)
 
 - [ ] The chart as published, and the responses behind each bar (3 min)
 - [ ] A bootstrap interval for each site (7 min)
@@ -377,7 +377,7 @@ Lab 4.3 · 25 min
 
 Count the comparisons behind a headline pattern, simulate the most striking of 27 chance gaps, mark five past findings exploratory or confirmed and rewrite the finding.
 
-[D4_3_count_comparisons.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_3_count_comparisons.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_3_count_comparisons.ipynb)
 
 - [ ] The headline gap and its p-value, taken alone (4 min)
 - [ ] All 27 site-year gaps (5 min)
@@ -491,7 +491,7 @@ Lab 4.4 · 25 min
 
 Run k-means on 4,000 visitor-pass holders, see spend in riyals decide the raw segments, log and standardise the columns, choose k and profile four segments for the director.
 
-[D4_4_visitor_segments.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_4_visitor_segments.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D4_4_visitor_segments.ipynb)
 
 - [ ] Profile the six columns and their scales (4 min)
 - [ ] k-means on the columns as they are (4 min)

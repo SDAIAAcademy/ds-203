@@ -179,7 +179,7 @@ Lab 1.1 · 25 min
 
 Turn the director's brief into five questions, each with its table, unit of observation, variables and comparison, and pass the plan checklist before any chart is drawn.
 
-[D1_1_brief_questions.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_1_brief_questions.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_1_brief_questions.ipynb)
 
 - [ ] Read the brief; name the table and the unit behind each ask (5 min)
 - [ ] Write five questions with variables and comparison (12 min)
@@ -293,7 +293,7 @@ Lab 1.2 · 25 min
 
 Profile the visitor table, find rows entered twice, a code that poses as a number, one market under three spellings and spend that is missing for day visitors, and log three issues with evidence and a decision.
 
-[D1_2_profile_stays.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_2_profile_stays.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_2_profile_stays.ipynb)
 
 - [ ] Shape, grain and key: is one row one stay? (5 min)
 - [ ] Types and missing values: where spend is missing (6 min)
@@ -389,7 +389,7 @@ Lab 1.3 · 25 min
 
 Compare length of stay by visitor origin with histograms and box plots, and find the market whose box plot hides two kinds of trip.
 
-[D1_3_length_of_stay.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_3_length_of_stay.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_3_length_of_stay.ipynb)
 
 - [ ] One histogram of nights for all parties (5 min)
 - [ ] Shares by origin, one panel each (7 min)
@@ -510,7 +510,7 @@ Lab 1.4 · 25 min
 
 Choose centre and spread measures for four skewed variables (spend, nights, booking lead time, satisfaction) and say what each summary leaves out.
 
-[D1_4_centre_spread.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_4_centre_spread.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D1_4_centre_spread.ipynb)
 
 - [ ] Mean and median of the four variables, and the gap between them (5 min)
 - [ ] Spread: standard deviation against quartiles (5 min)

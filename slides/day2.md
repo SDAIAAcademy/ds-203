@@ -154,7 +154,7 @@ Lab 2.1 · 25 min
 
 Plot hotel occupancy against ticket sales for 43,840 hotel-days, first as a solid block, then with transparency, a binned heatmap and binned medians.
 
-[D2_1_occupancy_tickets.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_1_occupancy_tickets.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_1_occupancy_tickets.ipynb)
 
 - [ ] Join hotel-days to daily ticket sales (4 min)
 - [ ] A scatter with transparency (5 min)
@@ -294,7 +294,7 @@ Lab 2.2 · 25 min
 
 Convert complaints to rates per thousand visitors by site and by origin, compare the two rankings and mark the cells too small to publish.
 
-[D2_2_complaint_rates.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_2_complaint_rates.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_2_complaint_rates.ipynb)
 
 - [ ] Count complaints by site and rank the sites (3 min)
 - [ ] Visitors by site, and complaints per thousand visitors (6 min)
@@ -387,7 +387,7 @@ Lab 2.3 · 25 min
 
 Plot monthly arrivals, separate the summer season from the trend and mark the two festival effects against a seasonal baseline.
 
-[D2_3_monthly_arrivals.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_3_monthly_arrivals.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_3_monthly_arrivals.ipynb)
 
 - [ ] A line chart of monthly arrivals (4 min)
 - [ ] The seasonal profile of a festival-free year (5 min)
@@ -509,7 +509,7 @@ Lab 2.4 · 25 min
 
 Find the satisfaction reversal once visitor origin is taken into account: down overall from 2024 to 2025, up in every origin market.
 
-[D2_4_satisfaction_reversal.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_4_satisfaction_reversal.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-203/blob/main/labs/D2_4_satisfaction_reversal.ipynb)
 
 - [ ] Mean satisfaction by year (3 min)
 - [ ] Mean satisfaction by origin and year (5 min)
