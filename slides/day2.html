@@ -28,38 +28,39 @@
 <section class="slide" id="one-unit-first" data-lo="LO3" data-label="One unit first">
   <div class="kicker">Before two variables can meet</div>
   <h2>Two tables relate only at one unit of observation</h2>
-  <div class="flow">
+  <div class="callout recap"><b>Recap.</b> A <dfn>join</dfn> combines two tables, matching their rows on a shared column such as the date.</div>
+  <div class="flow mt">
     <div class="step c-teal"><b>tickets</b>150,000 sales, summed to tickets per day</div>
-    <div class="arrow">+</div>
-    <div class="step c-cyan"><b>occupancy</b>43,840 hotel-days, rooms sold over rooms</div>
-    <div class="arrow">→</div>
-    <div class="step c-coral"><b>one table</b>43,840 rows: a hotel, a day, its occupancy, the day's tickets</div>
+    <div class="arrow frag" data-frag="occ">+</div>
+    <div class="step c-cyan frag" data-frag="occ"><b>occupancy</b>43,840 hotel-days, rooms sold over rooms</div>
+    <div class="arrow frag" data-frag="one">→</div>
+    <div class="step c-coral frag" data-frag="one"><b>one table</b>43,840 rows: a hotel, a day, its occupancy, the day's tickets</div>
   </div>
   <ul class="bullets tight mt">
-    <li>Bring each table to the unit of the answer, then join.</li>
-    <li><b>Count the rows before and after.</b> More rows: something was repeated. Fewer: something was dropped.</li>
+    <li class="frag">Bring each table to the unit of the answer, then join.</li>
+    <li class="frag"><b>Count the rows before and after.</b> More rows: something was repeated. Fewer: something was dropped.</li>
   </ul>
-  <aside class="notes"><p>The day's ticket total is repeated on 40 hotels; that is intended, and it has a consequence the room will see at step 5. Question 2 of the plan: do busy sites mean full hotels? Yesterday's rule about the unit becomes an action. Lab 2.1, step 1 is this join. The row count is the cheapest test in data analysis and the one most often skipped. Joining keys, matching records and reconciling sources in general belong to DS-202.</p></aside>
+  <aside class="notes"><p>Question 2 of the plan: do busy sites mean full hotels? The recap line is all the room needs about joins; depth is in FN-104. The first step is on screen: sales summed to one number per day. Press: occupancy, one row per hotel-day. Press: the joined table. The day's ticket total is repeated on 40 hotels; that is intended, and it has a consequence the room will see at step 5. Then one press per rule: yesterday's rule about the unit becomes an action, and the row count is the cheapest test in data analysis and the one most often skipped. Lab 2.1, step 1 is this join. Joining keys, matching records and reconciling sources in general belong to DS-202.</p></aside>
 </section>
 
 <section class="slide" id="overplotting" data-lo="LO3" data-label="Overplotting">
   <div class="kicker">The first attempt</div>
-  <h2>43,840 opaque points draw a block, not a relation</h2>
+  <h2>Does occupancy rise with ticket sales?</h2>
   <div class="cols cols-32">
     <figure class="figure">
       <img src="../assets/figs/d2_1_scatter_solid.png" alt="Scatter plot of 43,840 hotel-days, tickets sold against share of rooms sold, drawn with opaque points: a solid block from 150 to 840 tickets and from 0 to 100% with no visible structure">
-      <figcaption>Every point is there. Nothing can be read.</figcaption>
+      <figcaption class="frag" data-frag="over">Every point is there. Nothing can be read.</figcaption>
     </figure>
     <ul class="bullets">
-      <li>A scatter plot shows each unit as a point. Past a few thousand, points hide points.</li>
-      <li><b>Overplotting</b> hides density, and density is the message.</li>
+      <li>A <dfn>scatter plot</dfn> shows each unit as a point: here, 43,840 hotel-days.</li>
+      <li class="frag" data-frag="over">Past a few thousand, points hide points. This <dfn>overplotting</dfn> hides where most of them are, and that is the message.</li>
     </ul>
   </div>
-  <aside class="notes"><p>Ask the room: does occupancy rise with ticket sales? From this picture nobody can tell, and anyone who answers is guessing. The next three slides are three repairs in rising order of summarising: let the points show through, count them in cells, summarise them in bins.</p></aside>
+  <aside class="notes"><p>Ask the heading's question. From this picture nobody can tell, and anyone who answers is guessing. Press: why, and its name. The next three slides are three repairs in rising order of summarising: let the points show through, count them in cells, summarise them in bins.</p></aside>
 </section>
 
 <section class="slide" id="transparency" data-lo="LO3" data-label="Transparency">
-  <div class="kicker">Repair 1 · Lab 2.1, step 2</div>
+  <div class="kicker">Repair 1</div>
   <h2>Transparency turns overlap into darkness</h2>
   <div class="cols cols-32">
     <figure class="figure">
@@ -68,15 +69,15 @@
     </figure>
     <ul class="bullets">
       <li>A dark band now rises from left to right.</li>
-      <li>The horizontal stripes are <b>banding</b>: a hotel of 8 rooms can only be 0, 1/8, 2/8 … full, nine possible values.</li>
+      <li class="frag">The horizontal stripes are <b>banding</b>: a hotel of 8 rooms can only be 0, 1/8, 2/8 … full, nine possible values.</li>
     </ul>
   </div>
   <pre class="code s"><code class="language-python">alt.Chart(hd).mark_circle(size=8, opacity=0.04).encode(x="tickets_day:Q", y="rate:Q")</code></pre>
-  <aside class="notes"><p>At opacity 0.04 a single point is nearly invisible: about 17 points on one spot reach half ink and about 75 reach 95%, so only the crowded places turn dark. Try 0.3 live and show that it is still a block. Ask what the stripes are before revealing the second bullet; somebody usually proposes a booking policy. It is arithmetic: small denominators allow few values. Banding is a feature of the unit, not of tourism; name it so that nobody explains it. The same idea returns in session 2 as small cells.</p></aside>
+  <aside class="notes"><p>Lab 2.1, step 2. At opacity 0.04 a single point is nearly invisible: about 17 points on one spot reach half ink and about 75 reach 95%, so only the crowded places turn dark. Try 0.3 live and show that it is still a block. Ask what the stripes are before the press; somebody usually proposes a booking policy. Press: it is arithmetic: small denominators allow few values. Banding is a feature of the unit, not of tourism; name it so that nobody explains it. The same idea returns in session 2 as small cells.</p></aside>
 </section>
 
 <section class="slide" id="binned-heatmap" data-lo="LO3" data-label="Binned heatmap">
-  <div class="kicker">Repair 2 · Lab 2.1, step 3</div>
+  <div class="kicker">Repair 2</div>
   <h2>Bin both axes and colour by count</h2>
   <div class="cols cols-32">
     <figure class="figure">
@@ -84,15 +85,15 @@
       <figcaption>A histogram in two dimensions.</figcaption>
     </figure>
     <ul class="bullets">
-      <li>Each cell counts the hotel-days that fall in it. The count goes to colour.</li>
-      <li>It shows <b>where</b> the points are. It does not yet say <b>how much</b> occupancy rises.</li>
+      <li>Each cell counts the hotel-days in it, and its colour shows the count: a <dfn>heatmap</dfn>.</li>
+      <li class="frag">It shows <b>where</b> the points are. It does not yet say <b>how much</b> occupancy rises.</li>
     </ul>
   </div>
-  <aside class="notes"><p>This is yesterday's histogram with a second axis: the bin width choice is back, twice. Colour for a count is a sequential scale; Day 3, session 4 explains why this palette runs from dark to light. Most hotel-days sit at low ticket sales, which the solid scatter hid completely.</p></aside>
+  <aside class="notes"><p>Lab 2.1, step 3. This is yesterday's histogram with a second axis: the bin width choice is back, twice. Colour for a count is a sequential scale; Day 3, session 4 explains why this palette runs from dark to light. Most hotel-days sit at low ticket sales, which the solid scatter hid completely. Press: what the heatmap cannot say yet.</p></aside>
 </section>
 
 <section class="slide" id="binned-medians" data-lo="LO3" data-label="Binned medians">
-  <div class="kicker">Repair 3 · Lab 2.1, step 4</div>
+  <div class="kicker">Repair 3</div>
   <h2>To read "how much", summarise y inside bins of x</h2>
   <div class="cols cols-32">
     <figure class="figure">
@@ -101,27 +102,27 @@
     </figure>
     <ul class="bullets">
       <li>Cut the days into eighths by tickets sold; take the median occupancy of each.</li>
-      <li>Quietest eighth: <b>40%</b> of rooms sold. Busiest eighth: <b>77%</b>.</li>
-      <li>The y axis runs from 0 to 100%, so the rise is drawn at its true size.</li>
+      <li class="frag">Quietest eighth: <b>40%</b> of rooms sold. Busiest eighth: <b>77%</b>.</li>
+      <li class="frag">The y axis runs from 0 to 100%, so the rise is drawn at its true size.</li>
     </ul>
   </div>
-  <aside class="notes"><p>Real numbers of the lab: 0.396 and 0.771. Equal-sized groups keep every median resting on the same number of hotel-days; equal-width bins would leave the busiest bin nearly empty. This chart is the one a director can read. It has lost the spread, which is why the lab keeps the heatmap beside it.</p></aside>
+  <aside class="notes"><p>Lab 2.1, step 4. Press: the quietest and the busiest eighth; real numbers of the lab: 0.396 and 0.771. Press: the axis. Equal-sized groups keep every median resting on the same number of hotel-days; equal-width bins would leave the busiest bin nearly empty. This chart is the one a director can read. It has lost the spread, which is why the lab keeps the heatmap beside it.</p></aside>
 </section>
 
 <section class="slide" id="correlation-and-unit" data-lo="LO3" data-label="Correlation and the unit">
-  <div class="kicker">Lab 2.1, step 5</div>
-  <h2>One relation, two units, two correlations</h2>
-  <div class="cols cols-2">
+  <div class="kicker">The same relation, by week</div>
+  <h2>One relation, two units, two coefficients</h2>
+  <div class="callout recap"><b>Recap.</b> The <dfn>correlation</dfn> coefficient r runs from −1 to 1: how closely the points follow a straight line.</div>
+  <div class="cols cols-2 mt">
     <div class="stat"><div class="big">0.39</div><div class="lbl">across 43,840 hotel-days</div></div>
-    <div class="stat"><div class="big">0.70</div><div class="lbl">across 156 weeks, all hotels together</div></div>
+    <div class="stat frag"><div class="big">0.70</div><div class="lbl">across 156 weeks, all hotels together</div></div>
   </div>
   <ul class="bullets tight mt">
-    <li>Adding up 40 hotels and 7 days averages away what is particular to one hotel on one night.</li>
-    <li>Weeks answer: does the region's occupancy move with the sites?</li>
-    <li>Hotel-days answer: can one hotel's night be told from the day's ticket sales?</li>
+    <li class="frag">Adding up 40 hotels and 7 days averages away what is particular to one hotel on one night.</li>
+    <li class="frag">Weeks answer: does the region's occupancy move with the sites? Hotel-days answer: can one hotel's night be told from the day's ticket sales?</li>
   </ul>
-  <div class="callout warn mt"><b>There is no "the correlation".</b> Report the coefficient with its unit and its number of units.</div>
-  <aside class="notes"><p>A recap: the coefficient runs from minus one to one and measures how closely points follow a straight line. New here: it is a property of the table you built, not of tourism. A report that says "correlation 0.7" without "by week" invites the reader to believe one hotel can be predicted. Summing over units often raises a correlation, as here, because it averages away the noise of each unit; it is not a rule, and the opposite can happen.</p></aside>
+  <div class="callout warn mt frag"><b>There is no "the correlation".</b> Report the coefficient with its unit and its number of units.</div>
+  <aside class="notes"><p>Lab 2.1, step 5. The recap line is all the room needs about the coefficient. The hotel-day figure is on screen; ask whether the weekly one will be higher or lower before the press. Press: 0.70. Then why, and what each unit answers. New here: the coefficient is a property of the table you built, not of tourism. A report that says "correlation 0.7" without "by week" invites the reader to believe one hotel can be predicted. Summing over units often raises a correlation, as here, because it averages away the noise of each unit; it is not a rule, and the opposite can happen. Last press: the rule for reporting it.</p></aside>
 </section>
 
 <section class="slide" id="correlation-is-straight" data-lo="LO3" data-label="What a correlation measures">
@@ -134,11 +135,11 @@
     </figure>
     <ul class="bullets">
       <li>r = −0.05, yet visitors double from cold days to mild ones and fall by more than half in the heat.</li>
-      <li>The coefficient measures <b>straight-line</b> association only.</li>
-      <li>Draw the points before quoting r.</li>
+      <li class="frag">The coefficient measures <b>straight-line</b> association only.</li>
+      <li class="frag">Draw the points before quoting r.</li>
     </ul>
   </div>
-  <aside class="notes"><p>Median visitors: 234 below 15 degrees, 510 between 20 and 26, 190 above 31. Anscombe (1973) made the same point with four small datasets that share a correlation of 0.82 and have entirely different shapes: a line, a curve, a line with one outlier, and a single point far from the rest. A rank correlation (Spearman's) catches relations that only rise or only fall; this one rises and then falls, so it misses it too. Numbers: labs/_tools/slide_figures.py.</p></aside>
+  <aside class="notes"><p>Median visitors: 234 below 15 degrees, 510 between 20 and 26, 190 above 31. Press: what the coefficient measures. Press: the habit. Anscombe (1973) made the same point with four small datasets that share a correlation of 0.82 and have entirely different shapes: a line, a curve, a line with one outlier, and a single point far from the rest. A rank correlation (Spearman's) catches relations that only rise or only fall; this one rises and then falls, so it misses it too. Numbers: labs/_tools/slide_figures.py.</p></aside>
 </section>
 
 <section class="slide" id="what-a-relation-does-not-say" data-lo="LO3" data-label="What a relation does not say">
@@ -147,11 +148,11 @@
   <div class="cols cols-2">
     <ul class="bullets">
       <li>Summer raises ticket sales. Summer raises hotel bookings.</li>
-      <li>Two series that share a calendar move together whether or not one feeds the other.</li>
+      <li class="frag">Two series that share a calendar move together whether or not one feeds the other.</li>
     </ul>
-    <div class="card c-coral"><h4>What the reading may say</h4><p class="small mb0">"Weeks with more ticket sales are weeks with fuller hotels (0.70 across 156 weeks). Both rise in summer and at festivals, so the data does not show that site visits fill hotels."</p></div>
+    <div class="card c-coral frag"><h4>What the reading may say</h4><p class="small mb0">"Weeks with more ticket sales are weeks with fuller hotels (0.70 across 156 weeks). Both rise in summer and at festivals, so the data does not show that site visits fill hotels."</p></div>
   </div>
-  <aside class="notes"><p>This is the form of every reading in the course: what the chart shows, then what it does not. Session 3 today separates season from events; Day 4, session 1 asks whether 0.70 could be chance and puts an interval on it. Whether one thing causes another needs a designed comparison, which is DS-205.</p></aside>
+  <aside class="notes"><p>Press: the general rule. Press: the reading that follows from it. This is the form of every reading in the course: what the chart shows, then what it does not. Session 3 today separates season from events; Day 4, session 1 asks whether 0.70 could be chance and puts a range on it. Whether one thing causes another needs a designed comparison, which is DS-205.</p></aside>
 </section>
 
 <section class="slide" id="check-two-variables" data-lo="LO3">
@@ -177,9 +178,9 @@
 <!-- ======================= SESSION 2 ======================= -->
 <section class="slide section" id="s2" data-auto="section" data-session="2"></section>
 
-<section class="slide" id="counts-rank-size" data-lo="LO3" data-label="Counts rank size">
+<section class="slide" id="counts-rank-size" data-lo="LO3" data-label="Complaints by site">
   <div class="kicker">Ask 3 of the brief</div>
-  <h2>A ranking by count is mostly a ranking by size</h2>
+  <h2>Is the Cable Car our problem site?</h2>
   <div class="cols cols-2">
     <table class="t small">
       <tr><th>Site</th><th class="num">Complaints</th><th class="num">Visitors</th></tr>
@@ -191,11 +192,11 @@
     </table>
     <ul class="bullets">
       <li>"A lot of complaints about the Cable Car": 599 of 2,418, a quarter of the log.</li>
-      <li>It also receives a quarter of all visitors.</li>
-      <li>A count answers "where is the workload?", not "where does a visit go wrong?".</li>
+      <li class="frag">It also receives a quarter of all visitors.</li>
+      <li class="frag">A count ranks by size: it answers "where is the workload?", not "where does a visit go wrong?".</li>
     </ul>
   </div>
-  <aside class="notes"><p>Five of the nine sites. The director's sentence is true and the conclusion she fears does not follow. Do not dismiss the count: the complaints team staffs by count. The fault is using it for a question about quality. Ask the room which column they would divide by before showing the next slide.</p></aside>
+  <aside class="notes"><p>Five of the nine sites. The director's sentence is true. Press: the visitors beside it. Press: what a count answers; the conclusion she fears does not follow. Do not dismiss the count: the complaints team staffs by count. The fault is using it for a question about quality. Ask the room which column they would divide by before showing the next slide.</p></aside>
 </section>
 
 <section class="slide" id="choose-a-denominator" data-lo="LO3" data-label="Choosing a denominator">
@@ -204,17 +205,17 @@
   <table class="t small">
     <tr><th>Question</th><th>Rate</th><th>Denominator</th></tr>
     <tr><td>Where does a visit go wrong most often?</td><td>complaints per thousand visitors</td><td>tickets sold at the site</td></tr>
-    <tr><td>Which market complains most readily?</td><td>complaints per thousand visitors of that origin</td><td>tickets sold to that origin</td></tr>
-    <tr><td>Is the queue the issue on busy days?</td><td>queue complaints per thousand visitors, by day</td><td>tickets sold that day</td></tr>
+    <tr class="frag"><td>Which market complains most readily?</td><td>complaints per thousand visitors of that origin</td><td>tickets sold to that origin</td></tr>
+    <tr class="frag"><td>Is the queue the issue on busy days?</td><td>queue complaints per thousand visitors, by day</td><td>tickets sold that day</td></tr>
   </table>
   <ul class="bullets tight mt">
-    <li>A rate travels with its two parts: <b>599 of 100,822</b>.</li>
+    <li class="frag">A rate travels with its two parts: <b>599 of 100,822</b>.</li>
   </ul>
-  <aside class="notes"><p>One complaints log, three rates for three questions. A wrong denominator is the commonest quiet error in reporting: per site-day, per resident, per response all give a tidy number. The test: could each unit in the denominator have complained? A ticket holder could. The denominator is printed, always.</p></aside>
+  <aside class="notes"><p>One complaints log, three rates for three questions, one press per question. A wrong denominator is the commonest quiet error in reporting: per site-day, per resident, per response all give a tidy number. The test: could each unit in the denominator have complained? A ticket holder could. Last press: the denominator is printed, always.</p></aside>
 </section>
 
-<section class="slide" id="aggregate-then-join" data-lo="LO3" data-label="Aggregate, then join">
-  <div class="kicker">Lab 2.2, step 2</div>
+<section class="slide" id="aggregate-then-join" data-lo="LO3" data-label="Summarise, then join">
+  <div class="kicker">Rates in SQL</div>
   <h2>Bring each table to the unit of the answer, then join</h2>
   <pre class="code s" data-file="DuckDB"><code class="language-sql">WITH c AS (SELECT site, count(*)     AS complaints FROM complaints GROUP BY site),
      v AS (SELECT site, sum(tickets) AS visitors   FROM tickets    GROUP BY site)
@@ -223,66 +224,66 @@ SELECT site, complaints, visitors,
 FROM c JOIN v USING (site)
 ORDER BY per_thousand DESC</code></pre>
   <ul class="bullets tight">
-    <li>Nine rows in, nine rows out. The totals still read 2,418 complaints and all tickets sold.</li>
-    <li>Joining raw tables on <code>site</code> pairs every complaint with every sale.</li>
+    <li class="frag">Nine rows in, nine rows out. The totals still read 2,418 complaints and all tickets sold.</li>
+    <li class="frag">Joining raw tables on <code>site</code> pairs every complaint with every sale.</li>
   </ul>
-  <aside class="notes"><p>The pattern of session 1 again, now in SQL: aggregate each side to the unit of the answer first. The lab checks that the two totals survive the join; a rate computed after a join that multiplied rows is wrong in both parts and looks plausible. The same query in pandas is two groupbys and a merge; the tutor may help with either syntax.</p></aside>
+  <aside class="notes"><p>Lab 2.2, step 2. The pattern of session 1 again, now in SQL: aggregate each side to the unit of the answer first. Press: the check that the totals survive. Press: what goes wrong without the first step; a rate computed after a join that multiplied rows is wrong in both parts and looks plausible. The same query in pandas is two groupbys and a merge; the tutor may help with either syntax.</p></aside>
 </section>
 
 <section class="slide" id="two-rankings" data-lo="LO3" data-label="Two rankings">
-  <div class="kicker">Lab 2.2, step 3</div>
-  <h2>By rate, the Cable Car is fifth and the smallest site is first</h2>
+  <div class="kicker">Count against rate</div>
+  <h2>The same sites, ranked by rate</h2>
   <div class="cols cols-32">
     <figure class="figure">
       <img src="../assets/figs/d2_2_rates.svg" alt="Bar chart of complaints per thousand visitors by site, bars from zero: Terrace Farms 13.8, Wadi Trail 11.4, Cloud Lookout 6.7, Stone Village 6.3, Cable Car 5.9, Upland Fort 5.5, Souq Walk 5.1, Honey Museum 5.0, Juniper Park 4.2">
       <figcaption>Complaints per thousand visitors, 2023 to 2025.</figcaption>
     </figure>
     <ul class="bullets">
-      <li>Cable Car: first by count, <b>fifth</b> by rate (5.9).</li>
-      <li>Terrace Farms: seventh by count, <b>first</b> by rate (13.8), on 167 complaints.</li>
-      <li>Wadi Trail is high on both readings of "problem": fourth by count (243), second by rate (11.4).</li>
+      <li class="frag">Cable Car: first by count, <b>fifth</b> by rate (5.9).</li>
+      <li class="frag">Terrace Farms: seventh by count, <b>first</b> by rate (13.8), on 167 complaints.</li>
+      <li class="frag">Wadi Trail is high on both readings of "problem": fourth by count (243), second by rate (11.4).</li>
     </ul>
   </div>
-  <aside class="notes"><p>The answer to ask 3: the Cable Car is the busy site, not the problem site. Show both rankings side by side: a reader who sees only the rate will not know that Terrace Farms rests on 167 complaints in three years.</p></aside>
+  <aside class="notes"><p>Lab 2.2, step 3. The chart answers the question of the last slide. One press per site. The answer to ask 3: the Cable Car is the busy site, not the problem site. Show both rankings side by side: a reader who sees only the rate will not know that Terrace Farms rests on 167 complaints in three years.</p></aside>
 </section>
 
 <section class="slide" id="map-of-counts" data-lo="LO3" data-label="A map of counts">
-  <div class="kicker">The same fault on a map</div>
-  <h2>A map coloured by count shows where the visitors are</h2>
+  <div class="kicker">A neighbouring region</div>
+  <h2>First-aid call-outs to visitors, by district</h2>
   <div class="cols cols-32">
     <figure class="figure fig-s">
       <img src="../assets/figs/d2_2_map_counts.svg" alt="Two tile maps of nine districts, each shaded in blue from zero to its largest value. Left, first-aid call-outs to visitors in 2025: Central 261, West 92, East 76, North 65, South 65, North-West 63, North-East 44, South-West 42, South-East 6. Right, visitor-days in thousands: Central 820, West 310, East 230, South 180, North 140, South-West 95, North-East 60, North-West 45, South-East 12. The two maps are shaded almost alike.">
       <figcaption>A neighbouring region, nine districts as equal tiles. Synthetic data.</figcaption>
     </figure>
     <ul class="bullets">
-      <li>A <b>choropleth</b> colours each area by one number.</li>
-      <li>Central holds 261 of 714 call-outs (37%) and 43% of the visitor-days.</li>
-      <li>Across the nine districts, call-outs and visitor-days correlate at <b>0.98</b>. The left map repeats the right one.</li>
+      <li>A <dfn>choropleth</dfn> colours each area by one number.</li>
+      <li class="frag">Central holds 261 of 714 call-outs (37%) and 43% of the visitor-days.</li>
+      <li class="frag">Across the nine districts, call-outs and visitor-days correlate at <b>0.98</b>. The left map repeats the right one: it shows where the visitors are.</li>
     </ul>
   </div>
-  <aside class="notes"><p>A parallel case, not the case organisation's data: a neighbouring region's first-aid call-outs to visitors. Ask the room what the left map says before showing the right one; most will name Central as the place where visitors get hurt. Equal tiles are used on purpose: on a real map a large empty district would dominate the eye whatever its number. A map of counts is a map of exposure, just as a ranking by count was a ranking by size.</p></aside>
+  <aside class="notes"><p>A parallel case, not the case organisation's data: a neighbouring region's first-aid call-outs to visitors. Ask the room what the left map says before the first press; most will name Central as the place where visitors get hurt. Press: Central's share of call-outs and of visitor-days. Press: the two maps are one map. Equal tiles are used on purpose: on a real map a large empty district would dominate the eye whatever its number. A map of counts is a map of exposure, just as a ranking by count was a ranking by size.</p></aside>
 </section>
 
 <section class="slide" id="map-of-rates" data-lo="LO3" data-label="Colour the rate">
   <div class="kicker">Divide, then colour</div>
-  <h2>Colour the rate on the exposure, not the count</h2>
+  <h2>Colour the rate, not the count</h2>
   <div class="cols cols-32">
     <figure class="figure fig-s">
       <img src="../assets/figs/d2_2_map_rates.svg" alt="Tile map of call-outs per 100,000 visitor-days in 2025: North-West 140 darkest, North-East 73, North 46, South-West 44, South 36, East 33, Central 32, West 30; South-East grey, labelled 6 calls.">
       <figcaption>Call-outs per 100,000 visitor-days, 2025. Synthetic data.</figcaption>
     </figure>
     <ul class="bullets">
-      <li>The base is whoever could have needed a call-out: visitor-days, not residents or square kilometres.</li>
-      <li>Central: first by count, <b>seventh of eight</b> by rate (32).</li>
-      <li>North-West: sixth by count, <b>first</b> by rate: 63 calls on 45,000 visitor-days, 140.</li>
-      <li>South-East: 6 calls; one more moves its rate by a sixth. Grey, with its count.</li>
+      <li>The base, or <dfn>exposure</dfn>, is whoever could have needed a call-out: visitor-days, not residents or square kilometres.</li>
+      <li class="frag">Central: first by count, <b>seventh of eight</b> by rate (32).</li>
+      <li class="frag">North-West: sixth by count, <b>first</b> by rate: 63 calls on 45,000 visitor-days, 140.</li>
+      <li class="frag">South-East: 6 calls; one more moves its rate by a sixth. Grey, with its count.</li>
     </ul>
   </div>
-  <aside class="notes"><p>Three questions for any map: what was counted, divided by what, and how few cases sit behind the darkest area. The base follows the question: residents for a question about residents, visitor-days for visitors. Per square kilometre measures how crowded an area is, not how risky a visit is. The palette is sequential, one hue light to dark, as Day 3 sets out. Numbers: labs/_tools/d2_2_map_exposure.py.</p></aside>
+  <aside class="notes"><p>Three questions for any map: what was counted, divided by what, and how few cases sit behind the darkest area. One press per district: Central, North-West, South-East. The base follows the question: residents for a question about residents, visitor-days for visitors. Per square kilometre measures how crowded an area is, not how risky a visit is. The palette is sequential, one hue light to dark, as Day 3 sets out. Numbers: labs/_tools/d2_2_map_exposure.py.</p></aside>
 </section>
 
 <section class="slide" id="small-cells" data-lo="LO3" data-label="Small cells">
-  <div class="kicker">Lab 2.2, steps 4 and 5</div>
+  <div class="kicker">Site by origin</div>
   <h2>Cut finer and some of the highest rates rest on the fewest cases</h2>
   <table class="t small">
     <tr><th>Site × origin</th><th class="num">Complaints</th><th class="num">Visitors</th><th>Published</th></tr>
@@ -292,21 +293,20 @@ ORDER BY per_thousand DESC</code></pre>
     <tr><td>Honey Museum × Asia</td><td class="num">8</td><td class="num">2,075</td><td>withheld</td></tr>
   </table>
   <ul class="bullets tight mt">
-    <li>The board's rule: publish a cell only with at least <b>10 complaints and 1,000 visitors</b>.</li>
-    <li>Four of 45 cells are held back; two would have been among the four highest rates.</li>
+    <li class="frag">The board's rule: publish a cell only with at least <b>10 complaints and 1,000 visitors</b>.</li>
+    <li class="frag">Four of 45 cells are held back; two would have been among the four highest rates.</li>
   </ul>
-  <aside class="notes"><p>Two of the withheld cells are above 12 per thousand on 6 and 4 complaints; one more complaint moves a rate built on 4 by a quarter. Two reasons for one rule. Statistical: a rate on four cases is noise, and it is exactly what a headline would pick. Privacy: four complaints from European visitors at one small site in three years may be four identifiable parties. The thresholds are this fictional board's own rule in data/publication_rule.json; a real organisation sets its own with its data protection officer. The board's data protection officer owns it here.</p></aside>
+  <aside class="notes"><p>Lab 2.2, steps 4 and 5. Press: the board's rule. Press: what it holds back. Two of the withheld cells are above 12 per thousand on 6 and 4 complaints; one more complaint moves a rate built on 4 by a quarter. Two reasons for one rule. Statistical: a rate on four cases is noise, and it is exactly what a headline would pick. Privacy: four complaints from European visitors at one small site in three years may be four identifiable parties. The thresholds are this fictional board's own rule in data/publication_rule.json; a real organisation sets its own with its data protection officer. The board's data protection officer owns it here.</p></aside>
 </section>
 
 <section class="slide" id="withheld-is-not-hidden" data-lo="LO3" data-label="Totals and withheld cells">
-  <div class="kicker">The stretch of lab 2.2</div>
+  <div class="kicker">Recovering a withheld cell</div>
   <h2>A withheld cell beside a published total can be recovered</h2>
   <div class="cols cols-2">
     <div class="card c-coral"><h4>By subtraction</h4><p class="small mb0">Honey Museum: 139 complaints in total, four origin cells published, one withheld. The fifth is 139 minus the four: 8.</p></div>
-    <div class="card c-teal"><h4>What the analyst does</h4><ul class="bullets tight small"><li>marks every cell that fails the rule</li><li>checks each row and column for a single withheld cell</li><li>hands the table to the person who owns the rule</li></ul></div>
+    <div class="card c-teal frag"><h4>What the analyst does</h4><ul class="bullets tight small"><li>flags every cell that fails the rule</li><li>checks each row and column for a single withheld cell</li><li>hands the table to the person who owns the rule</li></ul></div>
   </div>
-  <div class="callout note mt"><b>Where this continues:</b> second-cell suppression and output checks are DS-207.</div>
-  <aside class="notes"><p>Keep this to two minutes; it is a pointer, not a method. The habit to leave them with: before a table of small groups goes out, somebody other than the analyst decides.</p></aside>
+  <aside class="notes"><p>The stretch of lab 2.2. Keep this to two minutes; it is a pointer, not a method. Press: what the analyst does. The habit to leave them with: before a table of small groups goes out, somebody other than the analyst decides. Withholding a second cell so that the first cannot be recovered, and checks on outputs, are taught in depth in DS-207.</p></aside>
 </section>
 
 <section class="slide" id="check-rates" data-lo="LO3">
@@ -333,61 +333,61 @@ ORDER BY per_thousand DESC</code></pre>
 <section class="slide section" id="s3" data-auto="section" data-session="3"></section>
 
 <section class="slide" id="trend-season-event" data-lo="LO3" data-label="Trend, season, event">
-  <div class="kicker">Reading a time series</div>
+  <div class="kicker">Arrivals, month by month</div>
   <h2>A monthly line holds three things at once</h2>
   <div class="cols cols-32">
     <figure class="figure">
       <img src="../assets/figs/d2_3_line.svg" alt="Line of monthly arrivals from January 2023 to December 2025, y axis from zero: three summer peaks at about 100,000, 106,000 and 111,000 in July, lows near 55,000 to 65,000 in winter, and three spikes outside summer in October 2024, February 2025 and October 2025">
-      <figcaption>Arrivals per month, all origin markets.</figcaption>
+      <figcaption>Arrivals per month, all origin markets: one number per month, in order, a <dfn>time series</dfn>.</figcaption>
     </figure>
     <ul class="bullets">
-      <li><b>Trend:</b> each summer peak is higher than the last.</li>
-      <li><b>Season:</b> the same shape every year, highest in July.</li>
-      <li><b>Events:</b> three spikes that are not in summer.</li>
+      <li class="frag"><b><dfn>Trend</dfn>:</b> each summer peak is higher than the last.</li>
+      <li class="frag"><b><dfn data-term="seasonality|season|seasonal">Season</dfn>:</b> the same shape every year, highest in July.</li>
+      <li class="frag"><b>Events:</b> three spikes that are not in summer.</li>
     </ul>
   </div>
-  <div class="callout tip"><b>Draw it this way.</b> Time on x, left to right, evenly spaced; a line for a continuous series; the y axis from zero when sizes are compared.</div>
-  <aside class="notes"><p>Question 4 of the plan: did the festivals bring people? Ask the room to point at the festivals before naming them; they will find October 2024 and usually miss February 2025. Everything else in the session is a way of making the eye's judgement into a number. Forecasting, and models of trend and season, are out of scope here.</p></aside>
+  <div class="callout tip frag"><b>Draw it this way.</b> Time on x, left to right, evenly spaced; a line for a continuous series; the y axis from zero when sizes are compared.</div>
+  <aside class="notes"><p>Question 4 of the plan: did the festivals bring people? Read the line with the room first. Then one press for each of the three things in it: the trend, the season (the pattern that repeats each year, its seasonality), the events. Before the last of the three, ask the room to point at the festivals; they will find October 2024 and usually miss February 2025. Last press: how to draw a time series. Everything else in the session is a way of making the eye's judgement into a number. Forecasting, and models of trend and season, are out of scope here.</p></aside>
 </section>
 
 <section class="slide" id="seasonal-profile" data-lo="LO3" data-label="The seasonal profile">
-  <div class="kicker">Lab 2.3, step 2</div>
+  <div class="kicker">The season in numbers</div>
   <h2>A seasonal index says how a month compares with an average month</h2>
   <div class="cols cols-2">
-    <div>
-      <div class="cols cols-2">
-        <div class="stat"><div class="big">1.43</div><div class="lbl">July: 43% above an average month</div></div>
-        <div class="stat"><div class="big">0.78</div><div class="lbl">January: 22% below</div></div>
-      </div>
-    </div>
     <ul class="bullets">
       <li>Divide each month of 2023 by the mean of its twelve months.</li>
-      <li>Twelve numbers with a mean of 1.</li>
-      <li>2023 had no festival, so its shape is the season alone.</li>
+      <li class="frag" data-frag="mean">Twelve numbers with a mean of 1.</li>
+      <li class="frag" data-frag="why">2023 had no festival, so its shape is the season alone.</li>
     </ul>
+    <div>
+      <div class="cols cols-2">
+        <div class="stat frag" data-frag="mean"><div class="big">1.43</div><div class="lbl">July: 43% above an average month</div></div>
+        <div class="stat frag" data-frag="mean"><div class="big">0.78</div><div class="lbl">January: 22% below</div></div>
+      </div>
+    </div>
   </div>
-  <div class="callout warn mt"><b>What goes wrong.</b> "Arrivals rose 30% from May to July" describes the calendar. It happens every year.</div>
-  <aside class="notes"><p>The index is a summary of the season, as the median was a summary of a distribution. One year gives one value per month, which is thin: say so. With more event-free years you would average the index over them. The lab computes the profile and checks that July is the peak and that the twelve values average to one.</p></aside>
+  <div class="callout warn mt frag"><b>What goes wrong.</b> "Arrivals rose 30% from May to July" describes the calendar. It happens every year.</div>
+  <aside class="notes"><p>Lab 2.3, step 2. The method is on screen. Press: the twelve numbers, July and January. Press: why 2023. The index is a summary of the season, as the median was a summary of a distribution. One year gives one value per month, which is thin: say so. With more event-free years you would average the index over them. Last press: the error it prevents. The lab computes the profile and checks that July is the peak and that the twelve values average to one.</p></aside>
 </section>
 
 <section class="slide" id="year-on-year" data-lo="LO3" data-label="Year on year">
-  <div class="kicker">Lab 2.3, step 3</div>
-  <h2>The same month a year earlier removes the season, and hides what repeats</h2>
+  <div class="kicker">A common comparison</div>
+  <h2>Each festival month against the same month a year earlier</h2>
   <table class="t">
     <tr><th>Month</th><th>Festival</th><th class="num">Change on a year earlier</th></tr>
     <tr><td>October 2024</td><td>Honey Festival, first edition</td><td class="num">+37%</td></tr>
     <tr><td>February 2025</td><td>Heritage Nights, first edition</td><td class="num">+27%</td></tr>
-    <tr><td>October 2025</td><td>Honey Festival, second edition</td><td class="num">+7%</td></tr>
+    <tr class="frag" data-frag="oct"><td>October 2025</td><td>Honey Festival, second edition</td><td class="num">+7%</td></tr>
   </table>
   <ul class="bullets tight mt">
-    <li>A typical month grew <b>6.9%</b> on the year before.</li>
-    <li>October 2025 looks ordinary because it is compared with October 2024, which had the same festival.</li>
+    <li>Year on year, the same month cancels the season; a typical month grew <b>6.9%</b>.</li>
+    <li class="frag" data-frag="oct">October 2025 looks ordinary because it is compared with October 2024, which had the same festival.</li>
   </ul>
-  <aside class="notes"><p>Year on year is the comparison most reports use, and it is a good one: same month, so the season cancels. Its blind spot is on the third row. The second festival did not fail; the measure compares two festival months. Ask: against what should October 2025 be compared? Against an October with no festival, which does not exist in 2025 and has to be constructed.</p></aside>
+  <aside class="notes"><p>Lab 2.3, step 3. Year on year is the comparison most reports use, and it is a good one: same month, so the season cancels. Ask what the second Honey Festival will show before the press. Press: +7%, and why: the measure compares two festival months, and the second festival did not fail. Its blind spot is whatever repeats. Ask: against what should October 2025 be compared? Against an October with no festival, which does not exist in 2025 and has to be constructed.</p></aside>
 </section>
 
 <section class="slide" id="seasonal-baseline" data-lo="LO3" data-label="A seasonal baseline">
-  <div class="kicker">Lab 2.3, step 4</div>
+  <div class="kicker">Festival months, measured</div>
   <h2>A baseline is what the month would have been: season times trend</h2>
   <div class="cols cols-32">
     <figure class="figure">
@@ -396,11 +396,11 @@ ORDER BY per_thousand DESC</code></pre>
     </figure>
     <ul class="bullets">
       <li>Baseline: the same month of 2023, grown by the typical yearly growth.</li>
-      <li>October 2024: <b>+29%</b>. February 2025: <b>+18%</b>. October 2025: <b>+29%</b>.</li>
-      <li>Every other month sits within 5% of the baseline.</li>
+      <li class="frag">October 2024: <b>+29%</b>. February 2025: <b>+18%</b>. October 2025: <b>+29%</b>.</li>
+      <li class="frag">Every other month sits within 5% of the baseline.</li>
     </ul>
   </div>
-  <aside class="notes"><p>The baseline is 2023's month times 1.069 per year elapsed. It finds all three months and only those, and the "within 5%" tells the reader how much the baseline itself wobbles: an excess of 4% would not be a finding. In arrivals the three excesses are about 19,800, 12,000 and 21,300. The second Honey Festival was as strong as the first.</p></aside>
+  <aside class="notes"><p>Lab 2.3, step 4. The baseline is 2023's month times 1.069 per year elapsed. Press: the three excesses. It finds all three months and only those. Press: the "within 5%", which tells the reader how much the baseline itself wobbles: an excess of 4% would not be a finding. In arrivals the three excesses are about 19,800, 12,000 and 21,300. The second Honey Festival was as strong as the first.</p></aside>
 </section>
 
 <section class="slide" id="what-a-baseline-is" data-lo="LO3" data-label="Limits of a baseline">
@@ -408,10 +408,10 @@ ORDER BY per_thousand DESC</code></pre>
   <h2>A baseline is a choice, and the excess inherits it</h2>
   <div class="cols cols-3">
     <div class="card c-teal"><h4>It rests on one year</h4><p class="small mb0">2023 is the only year without a festival. A wet July in 2023 would sit in every later baseline.</p></div>
-    <div class="card c-cyan"><h4>It assumes steady growth</h4><p class="small mb0">One growth figure for every month and every market. Session 4 shows the markets grew at different speeds.</p></div>
-    <div class="card c-coral"><h4>It does not name a cause</h4><p class="small mb0">"29% above the baseline in the festival month" is what the data shows. A school holiday in the same month would look the same.</p></div>
+    <div class="card c-cyan frag"><h4>It assumes steady growth</h4><p class="small mb0">One growth figure for every month and every market. Session 4 shows the markets grew at different speeds.</p></div>
+    <div class="card c-coral frag"><h4>It does not name a cause</h4><p class="small mb0">"29% above the baseline in the festival month" is what the data shows. A school holiday in the same month would look the same.</p></div>
   </div>
-  <aside class="notes"><p>In the report, state the baseline in one line under the chart, and give the excess as a percentage and as arrivals. The honest sentence: "In the three festival months arrivals stood 18% to 29% above what season and trend lead us to expect, about 12,000 to 21,000 extra arrivals each; other months stayed within 5%." It does not say the festivals caused them, though the reader will, reasonably, think so. The analyst's job is to say what else happened in those months, if anything.</p></aside>
+  <aside class="notes"><p>One press per limit. In the report, state the baseline in one line under the chart, and give the excess as a percentage and as arrivals. The honest sentence: "In the three festival months arrivals stood 18% to 29% above what season and trend lead us to expect, about 12,000 to 21,000 extra arrivals each; other months stayed within 5%." It does not say the festivals caused them, though the reader will, reasonably, think so. The analyst's job is to say what else happened in those months, if anything.</p></aside>
 </section>
 
 <section class="slide" id="check-time" data-lo="LO3">
@@ -454,8 +454,8 @@ ORDER BY per_thousand DESC</code></pre>
       <tr><td>Europe</td><td class="num">3.30</td><td class="num">3.41</td></tr>
     </table>
   </div>
-  <div class="callout warn mt"><b>Both tables are right.</b> They come from the same 4,200 responses, and nobody made an arithmetic error.</div>
-  <aside class="notes"><p>Let the room sit with it for a minute before explaining anything. "Satisfaction went down last year. Why, and whose fault is it?" The left table is what the director saw. The right table says every market is happier. Ask for explanations and write them down; "different people answered" is the one to wait for. This pattern is often called Simpson's paradox; the name matters less than the mechanism.</p></aside>
+  <div class="callout warn mt frag"><b>Both tables are right.</b> They come from the same 4,200 responses, and nobody made an arithmetic error.</div>
+  <aside class="notes"><p>Let the room sit with it for a minute before explaining anything. "Satisfaction went down last year. Why, and whose fault is it?" The left table is what the director saw. The right table says every market is happier. Press: both are right. Ask for explanations and write them down; "different people answered" is the one to wait for. The pattern has a name, which comes on the next slide, after the mechanism.</p></aside>
 </section>
 
 <section class="slide" id="weighted-average" data-lo="LO3" data-label="A total is a weighted average">
@@ -466,14 +466,15 @@ ORDER BY per_thousand DESC</code></pre>
 2024:  0.40 × 4.50  +  0.35 × 4.20  +  0.12 × 3.70  +  0.07 × 3.41  +  0.06 × 3.30   =  4.15
 2025:  0.26 × 4.60  +  0.30 × 4.30  +  0.19 × 3.80  +  0.13 × 3.49  +  0.12 × 3.41   =  4.07</code></pre>
   <ul class="bullets tight">
-    <li>The total moves when the group means move, <b>or</b> when the shares move.</li>
-    <li>Here the means all rose by about 0.1 and the shares moved against them.</li>
+    <li class="frag">The total moves when the group means move, <b>or</b> when the shares move.</li>
+    <li class="frag">Here the means all rose by about 0.1 and the shares moved against them.</li>
+    <li class="frag">A total that reverses the direction of its parts this way is <dfn>Simpson's paradox</dfn>.</li>
   </ul>
-  <aside class="notes"><p>Walk through one line of the arithmetic aloud. Every number on the right of each product went up from 2024 to 2025; the numbers on the left shifted from the first two terms to the last three. A total can fall while each part rises whenever weight moves from high-scoring groups to low-scoring ones. Lab 2.4, steps 2 and 3 compute the two columns separately.</p></aside>
+  <aside class="notes"><p>Walk through one line of the arithmetic aloud. Every number on the right of each product went up from 2024 to 2025; the numbers on the left shifted from the first two terms to the last three. Press: the two ways a total moves. Press: what happened here. A total can fall while each part rises whenever weight moves from high-scoring groups to low-scoring ones. Last press: the name; the mechanism matters more than the name. Lab 2.4, steps 2 and 3 compute the two columns separately.</p></aside>
 </section>
 
 <section class="slide" id="the-mix-changed" data-lo="LO3" data-label="The mix changed">
-  <div class="kicker">Lab 2.4, step 3</div>
+  <div class="kicker">Who answered</div>
   <h2>The markets that score lowest grew from a quarter of the responses to almost half</h2>
   <div class="bars">
     <div class="row"><span>This region</span><div class="bar c-teal" style="--w:65%"></div><span class="val">40% → 26%</span></div>
@@ -484,13 +485,13 @@ ORDER BY per_thousand DESC</code></pre>
   </div>
   <p class="small mt">Bars: share of survey responses in 2025. Values: 2024 → 2025.</p>
   <ul class="bullets tight">
-    <li>International visitors rate lower in both years, and there are far more of them in 2025.</li>
+    <li class="frag">International visitors rate lower in both years, and there are far more of them in 2025.</li>
   </ul>
-  <aside class="notes"><p>That is the board's own strategy working: Day 3 shows international arrivals up 42% to 67% since 2023. The fall in the total is the footprint of a success: the region attracted the visitors it wanted, and those visitors score lower on this scale for reasons the survey does not reveal (expectations, language, what they compare with). "Whose fault is it?" has no answer in this data, and the honest reply is that the question rests on a number that mixes two changes.</p></aside>
+  <aside class="notes"><p>Lab 2.4, step 3. Read the shares. Press: why it matters. That is the board's own strategy working: Day 3 shows international arrivals up 42% to 67% since 2023. The fall in the total is the footprint of a success: the region attracted the visitors it wanted, and those visitors score lower on this scale for reasons the survey does not reveal (expectations, language, what they compare with). "Whose fault is it?" has no answer in this data, and the honest reply is that the question rests on a number that mixes two changes.</p></aside>
 </section>
 
 <section class="slide" id="reversal-chart" data-lo="LO3" data-label="One chart of the reversal">
-  <div class="kicker">Lab 2.4, step 5</div>
+  <div class="kicker">For the report</div>
   <h2>One chart can hold the parts and the total</h2>
   <div class="cols cols-32">
     <figure class="figure">
@@ -499,27 +500,27 @@ ORDER BY per_thousand DESC</code></pre>
     </figure>
     <ul class="bullets">
       <li>Five lines up, one line down: the reader sees the reversal before reading a word.</li>
-      <li>The total differs from the parts in colour <b>and</b> in line style.</li>
-      <li>The axis starts at 3.0. For positions on a 1 to 5 scale that is fair; for bars it would not be.</li>
+      <li class="frag">The total differs from the parts in colour <b>and</b> in line style.</li>
+      <li class="frag">The axis starts at 3.0. For positions on a 1 to 5 scale that is fair; for bars it would not be.</li>
     </ul>
   </div>
-  <aside class="notes"><p>A slope chart: two points in time, one line per group. Labels sit at the line ends, so no legend has to be decoded. The remark on the axis is a promissory note for Day 3, session 3, where the earlier report's bar chart of the same two totals, cut at 4.0, announces "satisfaction collapsed". The chart cannot show the mix; the caption has to.</p></aside>
+  <aside class="notes"><p>Lab 2.4, step 5. A slope chart: two points in time, one line per group. Labels sit at the line ends, so no legend has to be decoded. Press: how the total stands out. Press: the axis. The remark on the axis is a promissory note for Day 3, session 3, where the earlier report's bar chart of the same two totals, cut at 4.0, announces "satisfaction collapsed". The chart cannot show the mix; the caption has to.</p></aside>
 </section>
 
 <section class="slide" id="fixed-mix" data-lo="LO3" data-label="A fixed mix">
-  <div class="kicker">Lab 2.4, step 4</div>
+  <div class="kicker">A what-if figure</div>
   <h2>Hold the mix fixed, and the comparison answers one question</h2>
   <div class="cols cols-3">
     <div class="stat"><div class="big">4.15</div><div class="lbl">2024, as surveyed</div></div>
     <div class="stat"><div class="big">4.07</div><div class="lbl">2025, as surveyed</div></div>
-    <div class="stat"><div class="big">4.25</div><div class="lbl">2025 means at the 2024 mix</div></div>
+    <div class="stat frag" data-frag="fixed"><div class="big">4.25</div><div class="lbl">2025 means at the 2024 mix</div></div>
   </div>
-  <pre class="code s"><code class="language-python">at_2024_mix = (mean_2025_by_origin * share_2024_by_origin).sum()   # 4.25</code></pre>
+  <pre class="code s frag" data-frag="fixed"><code class="language-python">at_2024_mix = (mean_2025_by_origin * share_2024_by_origin).sum()   # 4.25</code></pre>
   <ul class="bullets tight">
-    <li>With last year's mix of visitors, this year would have scored <b>up 0.10</b>, not down 0.08.</li>
-    <li>Say which mix was used.</li>
+    <li class="frag">With last year's mix of visitors, this year would have scored <b>up 0.10</b>, not down 0.08.</li>
+    <li class="frag">Say which mix was used.</li>
   </ul>
-  <aside class="notes"><p>Another reference mix gives another figure, with the same direction here. This is direct standardisation, the same idea as an age-standardised rate in health statistics, and one line of code. It is a "what if" number: no visitor population with that mix and those means existed in 2025. Its use is to separate the two changes. The lab checks 4.250 to three decimals.</p></aside>
+  <aside class="notes"><p>Lab 2.4, step 4. The two surveyed figures are on screen. Ask what 2025 would score with 2024's mix of visitors. Press: 4.25, and its one line of code. Press: the sentence. Last press: say which mix. Another reference mix gives another figure, with the same direction here. This is direct standardisation, the same idea as an age-standardised rate in health statistics. It is a "what if" number: no visitor population with that mix and those means existed in 2025. Its use is to separate the two changes. The lab checks 4.250 to three decimals.</p></aside>
 </section>
 
 <section class="slide" id="which-answer" data-lo="LO3" data-label="Which answer serves which question">
@@ -528,11 +529,11 @@ ORDER BY per_thousand DESC</code></pre>
   <table class="t">
     <tr><th>Question</th><th>Figure</th><th>Answer</th></tr>
     <tr><td>How satisfied was the average respondent this year?</td><td>the total</td><td>4.07, down 0.08</td></tr>
-    <tr><td>Did the experience of comparable visitors improve?</td><td>by market, or at a fixed mix</td><td>up about 0.10 in every market</td></tr>
-    <tr><td>Why did the total fall?</td><td>the change of mix</td><td>more visitors from markets that rate lower</td></tr>
+    <tr class="frag"><td>Did the experience of comparable visitors improve?</td><td>by market, or at a fixed mix</td><td>up about 0.10 in every market</td></tr>
+    <tr class="frag"><td>Why did the total fall?</td><td>the change of mix</td><td>more visitors from markets that rate lower</td></tr>
   </table>
-  <div class="callout tip mt"><b>Suspect a reversal</b> when groups differ in level and their shares changed.</div>
-  <aside class="notes"><p>Do not let the room conclude that the total is wrong: a hotel owner cares about the average guest who walks in. The board may print all three lines, and should print them together. The check in the callout takes two minutes and belongs before any sentence that begins "satisfaction fell because". Splitting can also mislead: with enough splits one will reverse by chance, which is Day 4, session 3.</p></aside>
+  <div class="callout tip mt frag"><b>Suspect a reversal</b> when groups differ in level and their shares changed.</div>
+  <aside class="notes"><p>One press per question, then the check. Do not let the room conclude that the total is wrong: a hotel owner cares about the average guest who walks in. The board may print all three lines, and should print them together. The check in the callout takes two minutes and belongs before any sentence that begins "satisfaction fell because". Splitting can also mislead: with enough splits one will reverse by chance, which is Day 4, session 3.</p></aside>
 </section>
 
 <section class="slide" id="check-reversal" data-lo="LO3">
@@ -560,17 +561,17 @@ ORDER BY per_thousand DESC</code></pre>
   <h2>A number depends on what it is set against</h2>
   <div class="cols cols-4">
     <div class="card c-teal"><h4>Its unit</h4><p class="small mb0">0.39 by hotel-day, 0.70 by week. Say which.</p></div>
-    <div class="card c-cyan"><h4>Its denominator</h4><p class="small mb0">First by count, fifth by rate. Print both parts.</p></div>
-    <div class="card c-coral"><h4>Its baseline</h4><p class="small mb0">+7% on last year, +29% on the season. State the baseline.</p></div>
-    <div class="card c-purple"><h4>Its mix</h4><p class="small mb0">Down overall, up in every market. Check the shares.</p></div>
+    <div class="card c-cyan frag"><h4>Its denominator</h4><p class="small mb0">First by count, fifth by rate. Print both parts.</p></div>
+    <div class="card c-coral frag"><h4>Its baseline</h4><p class="small mb0">+7% on last year, +29% on the season. State the baseline.</p></div>
+    <div class="card c-purple frag"><h4>Its mix</h4><p class="small mb0">Down overall, up in every market. Check the shares.</p></div>
   </div>
-  <aside class="notes"><p>Four answers for the director are now on the table: questions 2 to 5 of the plan. Ask each table which of the four surprised them most. Then point forward: every one of these answers is a chart somebody could draw dishonestly, and the board's earlier report did. That is tomorrow.</p></aside>
+  <aside class="notes"><p>One press per card. Four answers for the director are now on the table: questions 2 to 5 of the plan. Ask each table which of the four surprised them most. Then point forward: every one of these answers is a chart somebody could draw dishonestly, and the board's earlier report did. That is tomorrow.</p></aside>
 </section>
 
 <section class="slide dark" id="next" data-label="Next">
   <div class="kicker">Day 3</div>
-  <h1>Building honest charts</h1>
-  <p class="lead">A chart as a specification, small multiples, six misleading charts to repair, and one chart in Arabic and English.</p>
+  <h1 data-noterm>Building honest charts</h1>
+  <p class="lead">A chart as a specification, one panel per group, six misleading charts to repair, and one chart in Arabic and English.</p>
   <ul class="bullets">
     <li>Tonight, look at one chart in a report you receive at work and ask where its y axis starts.</li>
   </ul>

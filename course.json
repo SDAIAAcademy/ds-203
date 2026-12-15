@@ -1084,6 +1084,17 @@
     "log scale",
     "geometric mean",
     "interquartile range|IQR",
-    "outlier"
+    "outlier",
+    "join",
+    "scatter plot",
+    "overplotting",
+    "heatmap",
+    "correlation",
+    "choropleth",
+    "exposure",
+    "time series",
+    "trend",
+    "seasonality|season|seasonal",
+    "Simpson's paradox"
   ]
 }
