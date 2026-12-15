@@ -1,7 +1,7 @@
 ---
 course: "Exploratory Analysis and Visualisation"
 code: "DS-203"
-version: "2027.3.0"
+version: "2027.4.0"
 language: "en"
 view: "trainee"
 source: "https://sdaiaacademy.github.io/ds-203/index.html"
@@ -226,4 +226,4 @@ An exploratory report on an unseen synthetic or approved public dataset, in a pu
 
 SDAIA Academy · Data Science Track · Exploratory Analysis and Visualisation
 
-Course version 2027.3.0 · engine 1.0.4 · built 2026-12-15 · commit 9c1158d
+Course version 2027.4.0 · engine 1.0.4 · built 2026-12-15 · commit e5d54a8

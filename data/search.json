@@ -2,9 +2,9 @@
   "v": 1,
   "engine": "1.0.4",
   "build": {
-    "at": "2026-12-15T08:39:06Z",
-    "version": "2027.3.0",
-    "commit": "9c1158d"
+    "at": "2026-12-15T11:40:43Z",
+    "version": "2027.4.0",
+    "commit": "e5d54a8"
   },
   "lang": "en",
   "dir": "ltr",
@@ -312,7 +312,7 @@
       "n": 34,
       "session": 4,
       "title": "The gap between mean and median is a first reading of the shape",
-      "text": "Lab 1.4, step 1 The gap between mean and median is a first reading of the shape Variable Mean Median Mean / median Spend per party, riyals 2,736 1,498 1.83 Nights 3.30 2 1.65 Booking lead, days 16.2 6 2.70 Satisfaction, 1 to 5 4.12 4 1.03 A mean far above the median says \"long right tail\" before any chart is drawn. Mean and median that agree do not prove symmetry: satisfaction is piled against the top of its scale.",
+      "text": "Lab 1.4, step 1 The gap between mean and median is a first reading of the shape Variable Mean Median Mean / median Spend per party, riyals 2,736 1,498 1.83 Nights 3.30 2 1.65 Booking lead, days 16.2 6 2.70 Satisfaction, 1 to 5 4.12 4 1.03 Recall from DS-201: the mean follows the tail, so a mean far above the median signals a long right tail. Mean and median that agree do not prove symmetry: satisfaction is piled against the top of its scale.",
       "href": "../slides/day1.html#mean-follows-tail"
     },
     {

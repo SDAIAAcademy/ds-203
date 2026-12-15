@@ -1,7 +1,7 @@
 ---
 course: "Exploratory Analysis and Visualisation"
 code: "DS-203"
-version: "2027.3.0"
+version: "2027.4.0"
 scope: "course"
 language: "en"
 view: "trainee"
@@ -436,7 +436,7 @@ Compare length of stay by visitor origin with histograms and box plots, and find
 | Booking lead, days | 16.2 | 6 | 2.70 |
 | Satisfaction, 1 to 5 | 4.12 | 4 | 1.03 |
 
-- A mean far above the median says "long right tail" before any chart is drawn.
+- Recall from DS-201: the mean follows the tail, so a mean far above the median signals a long right tail.
 - Mean and median that agree do not prove symmetry: satisfaction is piled against the top of its scale.
 
 #### [day1#spread-that-describes] "Mean plus or minus one standard deviation" can describe nobody
