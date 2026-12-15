@@ -10,6 +10,7 @@
 - Sources: scikit-learn (k-means, StandardScaler, silhouette), Rousseeuw (1987), Anscombe (1973), Wilke on 3D charts and the NIST/SEMATECH handbook on box-plot fences.
 - Review fixes: the mean silhouette at k = 4 is 0.57 (0.5747), not 0.58, on `choose-k` (text and figure description) and in the lab 4.4 checkpoint.
 - Review fixes: in six practice items (`q-colour-02`, `q-chance-02`, `q-report-03`, `q-trap-03`, `q-uncert-02`, `q-uncert-03`) one wrong option now carries more detail, so the right answer is no longer the longest option; every key is unchanged.
+- Review fixes (glossary): the Arabic source line of the bilingual chart says «بيانات مصطنعة» for synthetic data, the SDAIA dictionary's term, in `prepare_data.py` and `labs/data/labels.json`; the data was regenerated from the same seed and no other file changed.
 
 ## 2027.2.0 (2026-11-24)
 

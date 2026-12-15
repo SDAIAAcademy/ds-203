@@ -482,7 +482,7 @@ LABELS = {
     "text": {"en": {"title": "Arrivals grew fastest from the smallest markets", "subtitle": "Yearly arrivals by origin market, 2023 = 100",
                     "x": "Year", "y": "Arrivals, 2023 = 100", "legend": "Origin market", "source": "Source: regional tourism board, arrivals estimates (synthetic data)"},
              "ar": {"title": "أسرع نموّ في أعداد القادمين جاء من أصغر الأسواق", "subtitle": "أعداد القادمين سنويًا بحسب سوق المصدر، سنة 2023 = 100",
-                    "x": "السنة", "y": "القادمون، 2023 = 100", "legend": "سوق المصدر", "source": "المصدر: مجلس السياحة الإقليمي، تقديرات أعداد القادمين (بيانات اصطناعية)"}},
+                    "x": "السنة", "y": "القادمون، 2023 = 100", "legend": "سوق المصدر", "source": "المصدر: مجلس السياحة الإقليمي، تقديرات أعداد القادمين (بيانات مصطنعة)"}},
 }
 
 
