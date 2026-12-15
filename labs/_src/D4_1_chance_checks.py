@@ -3,7 +3,7 @@
 #
 # Day 4 · Session 1 (Could it be chance) · 25 min.
 #
-# The board wants to announce two things: "weekend visitors are more satisfied than weekday visitors" and "when the sites are busy, the hotels fill". Both come from exploring. Before either is printed you ask what DS-201 taught you to ask: could this arise by chance? You shuffle labels for the first, resample weeks for the second, and decide for each whether to report, qualify or drop it.
+# The board wants to announce two things: "weekend visitors are more satisfied than weekday visitors" and "when the sites are busy, the hotels fill". Both come from exploring. Before either is printed you ask: could this arise by chance? You shuffle labels for the first, resample weeks for the second, and decide for each whether to report, qualify or drop it.
 #
 # **AI policy.** Assistant off for steps 1 to 3 (the day's first check) and for the reading. The tutor may hint at syntax in steps 4 and 5.
 #
@@ -72,7 +72,7 @@ U.check(abs(OBS - 0.021) < 0.002, "weekend responses score 0.02 point higher")
 # %% [markdown]
 # ## 2 · Shuffle the labels (7 min)
 #
-# The rule from DS-201: if the day of the week makes no difference, the label "weekend" is arbitrary, and shuffling it changes nothing that matters. Shuffle, recompute the gap, repeat; the p-value is the share of shuffles with a gap at least as far from zero as the observed one, counting the observed arrangement as one of them.
+# The permutation test: if the day of the week makes no difference, the label "weekend" is arbitrary, and shuffling it changes nothing that matters. Shuffle, recompute the gap, repeat; the p-value is the share of shuffles with a gap at least as far from zero as the observed one, counting the observed arrangement as one of them.
 #
 # ✏️ **Exercise** · Write `shuffled_gaps(score, flag, B, gen)`: an array of `B` gaps under shuffled labels. Then `p_value(null, obs)`, two-sided: `(count + 1) / (B + 1)`.
 
@@ -162,7 +162,7 @@ U.check(abs(R - 0.70) < 0.01, "the weekly correlation is 0.70")
 # %% [markdown]
 # ## 5 · Bootstrap the weeks (7 min)
 #
-# For an estimate, DS-201's other rule: resample the unit that was sampled, with replacement, and recompute. Here the unit is the week. Days inside a week resemble one another, which is why the table was built by week and not by day.
+# For an estimate, the bootstrap: resample the unit that was sampled, with replacement, and recompute. Here the unit is the week. Days inside a week resemble one another, which is why the table was built by week and not by day.
 #
 # ✏️ **Exercise** · Write `bootstrap_corr(w, B, gen)`: `B` correlations, each from `len(w)` weeks drawn with replacement. Then `interval(values)`: the 2.5th and 97.5th percentiles.
 

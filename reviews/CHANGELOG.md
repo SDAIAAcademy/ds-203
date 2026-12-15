@@ -1,5 +1,15 @@
 # Changes
 
+## 2027.5.0 (2026-12-16)
+
+- Pacing (the teaching standard of 15 Dec 2026). Every day stands alone: Day 1 opens with a refresher of the median, the quartiles, the standard deviation and the histogram (new slide `course-assumes`) and the course map (new slide `course-map`); Day 2 recaps the join and the correlation coefficient; Day 4 recaps the permutation test, the p-value, the bootstrap and its interval on `which-rule`, and the standard error on `count-the-comparisons`. `mean-follows-tail` now recaps the mean and the median on the slide; DS-201 is named in the notes only.
+- Terms: 49 terms are introduced where the room first meets them, each marked with `<dfn>` and listed in `"terms"` in course.json; no kicker, heading or breadcrumb names a term before it is defined. New definitions include exposure (`map-of-rates`), Simpson's paradox (`weighted-average`), free and shared scales, the dual-axis chart, colour-vision deficiency, standardising, the elbow and the silhouette.
+- Reveals: content slides show their points in the order they are spoken. Where the room is asked to predict, the heading no longer gives the answer (for example `unit-of-observation`, `counts-rank-size`, `crowded-chart`, `colour-vision`, `weekend-gap`, `count-the-comparisons`), and a figure whose title states the result appears after the question (`weekend-gap`, `count-the-comparisons`, `simulate-the-search`, `choose-k`; on `free-scales` the figure is now `d3_2_free.svg`, the same chart with a neutral title). The six faults of day 3 show the published chart first and the repair on the next step.
+- Kickers name the idea of the slide, not the lab step; lab steps moved to the speaker notes. Every slide's notes say what each step shows.
+- Moved: `log-scale` now comes before `iqr-flags` (day 1, session 4), so the riyal and log limits follow the log scale.
+- Reworded: in the day 3 review a distractor no longer uses the term p-value before Day 4 (key unchanged); `distance-is-units` reads "Share of the squared distance"; the day 4 session 1 summary in course.json, the pre-work notebook and lab 4.1 no longer presume DS-201 (three lines each in the source, the notebook and the solution, regenerated with `py2nb.py`; no code or check changed).
+- Unchanged: every slide id, checkpoint key and answer, outcome, lab check and practice question.
+
 ## 2027.4.0 (2026-12-15)
 
 - Day 1, session 4: `mean-follows-tail` now recalls DS-201 on the slide, the course that teaches the mean and the median in full; the slide keeps its reading of four shapes.

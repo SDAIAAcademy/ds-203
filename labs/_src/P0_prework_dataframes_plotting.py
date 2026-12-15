@@ -3,7 +3,7 @@
 #
 # Before Day 1 · about two hours, at your own pace.
 #
-# The course assumes that you can filter, group and join a table in Python or SQL (FN-101, FN-104), that you have met the bootstrap and the permutation test (DS-201) and that you can make a basic chart in some plotting library. This notebook lets you check the first and the last of these on the tables of the course, and shows you the plotting library the labs use, Vega-Altair. If an exercise takes you far longer than its time, revise that topic before Day 1.
+# The course assumes that you can filter, group and join a table in Python or SQL and that you can make a basic chart in some plotting library; Day 4 recaps the bootstrap and the permutation test before using them. This notebook lets you check the two skills on the tables of the course, and shows you the plotting library the labs use, Vega-Altair. If an exercise takes you far longer than its time, revise that topic before Day 1.
 #
 # **AI policy.** This is practice, so use any help you like. In the course itself, quizzes and the first draft of every chart reading are done without an assistant.
 #
@@ -202,6 +202,6 @@ for name, d in U.dictionary().items():
 # ## Self-check
 #
 # 1. Could you write steps 1 to 4 without looking anything up?
-#    <details><summary>If not</summary>Revise grouping and joins (FN-101, FN-104) before Day 1. The labs give you 25 minutes each and assume these.</details>
+#    <details><summary>If not</summary>Revise grouping and joins before Day 1; depth is in FN-101 and FN-104. The labs give you 25 minutes each and assume these.</details>
 # 2. Can you say in one sentence what a bootstrap interval is and what a permutation test tests?
-#    <details><summary>If not</summary>Reread your DS-201 material. Day 4 applies both and does not teach them again.</details>
+#    <details><summary>If not</summary>Day 4 opens with a short recap of both. For more, read the resampling chapters of ModernDive, on the course reading list; depth is in DS-201.</details>
