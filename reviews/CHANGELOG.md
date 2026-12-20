@@ -1,5 +1,10 @@
 # Changes
 
+## 2027.6.0 (2026-12-20)
+
+- Notes: on `stable-segments` (day 4, session 4) the question to the room now fits the numbers on the slide: k = 4 gives the same sizes from most seeds, not from every seed, and seed 2 breaks the pattern. The slide itself is unchanged.
+- Unchanged: every slide, checkpoint key and answer, outcome, lab and practice question.
+
 ## 2027.5.0 (2026-12-16)
 
 - Pacing (the teaching standard of 15 Dec 2026). Every day stands alone: Day 1 opens with a refresher of the median, the quartiles, the standard deviation and the histogram (new slide `course-assumes`) and the course map (new slide `course-map`); Day 2 recaps the join and the correlation coefficient; Day 4 recaps the permutation test, the p-value, the bootstrap and its interval on `which-rule`, and the standard error on `count-the-comparisons`. `mean-follows-tail` now recaps the mean and the median on the slide; DS-201 is named in the notes only.
