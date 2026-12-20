@@ -2,9 +2,9 @@
   "v": 1,
   "engine": "1.1.2",
   "build": {
-    "at": "2026-12-20T06:30:30Z",
-    "version": "2027.7.0",
-    "commit": "1ac9ed0"
+    "at": "2026-12-20T13:20:41Z",
+    "version": "2027.8.0",
+    "commit": "863ed5a"
   },
   "lang": "en",
   "dir": "ltr",
@@ -51,7 +51,7 @@
       "n": 5,
       "session": 0,
       "title": "Question, chart, reading: in that order, every time",
-      "text": "The method of this course Question, chart, reading: in that order, every time 1 · Ask a question with a unit and a comparison → 2 · Look with a chart and a summary that fit the variable → 3 · Write two sentences: what it shows, what it does not → 4 · Check could it be chance Part of the course Assistant Supervised quizzes and first drafts of chart readings Off Plotting and dataframe syntax in the labs A tutor that only hints The capstone Free, marked and defended live",
+      "text": "The method of this course Question, chart, reading: in that order, every time 1 · Ask a question with a unit and a comparison → 2 · Look with a chart and a summary that fit the variable → 3 · Write two sentences: what it shows, what it does not → 4 · Check could it be chance Part of the course Assistant First drafts of chart readings Off Plotting and dataframe syntax in the labs A tutor that only hints The capstone Free, marked and defended live",
       "href": "../slides/day1.html#how-the-course-works"
     },
     {

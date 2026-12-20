@@ -1,7 +1,7 @@
 ---
 course: "Exploratory Analysis and Visualisation"
 code: "DS-203"
-version: "2027.7.0"
+version: "2027.8.0"
 deck: "day1"
 day: 1
 language: "en"
@@ -58,7 +58,7 @@ You work as **the board's junior analyst** for **the director**. The board, its 
 
 | Part of the course | Assistant |
 | --- | --- |
-| Supervised quizzes and first drafts of chart readings | Off |
+| First drafts of chart readings | Off |
 | Plotting and dataframe syntax in the labs | A tutor that only hints |
 | The capstone | Free, marked and defended live |
 

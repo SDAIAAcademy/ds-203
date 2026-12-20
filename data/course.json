@@ -2,9 +2,9 @@
   "v": 1,
   "engine": "1.1.2",
   "build": {
-    "at": "2026-12-20T06:30:30Z",
-    "version": "2027.7.0",
-    "commit": "1ac9ed0"
+    "at": "2026-12-20T13:20:41Z",
+    "version": "2027.8.0",
+    "commit": "863ed5a"
   },
   "lang": "en",
   "dir": "ltr",
@@ -15,7 +15,7 @@
   "course": {
     "id": "ds-203",
     "code": "DS-203",
-    "version": "2027.7.0",
+    "version": "2027.8.0",
     "title": "Exploratory Analysis and Visualisation",
     "tagline": "Answer a director's questions from her own data: written questions first, charts that do not mislead, patterns checked against chance, and segments found without labels",
     "description": "Participants answer a fictional regional tourism board's questions by exploring its data, starting every analysis from written questions. They profile tables, examine distributions, relationships and change over time, build charts with a grammar of graphics and scales that do not mislead, test by resampling whether a pattern could be chance, and find segments without labels with k-means on scaled data. They repair misleading charts and write findings that state what is and is not shown, in a notebook that reruns from raw data.",
@@ -32,7 +32,7 @@
       "FN-104 SQL and Data Wrangling",
       "DS-201 Statistical Inference by Simulation",
       "Makes a basic chart in any plotting library",
-      "Pre-work: about two hours of dataframe and plotting practice, labs/P0_prework_dataframes_plotting.ipynb, before the supervised entry quiz",
+      "Pre-work: about two hours of dataframe and plotting practice, labs/P0_prework_dataframes_plotting.ipynb, with a short self-check",
       "Setup: a laptop with uv, or Google Colab. Nothing calls or downloads a model. Run 00_setup_check before Day 1; see labs/README.md."
     ],
     "url": "https://sdaiaacademy.github.io/ds-203/",

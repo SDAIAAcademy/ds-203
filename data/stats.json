@@ -2,16 +2,16 @@
   "v": 1,
   "engine": "1.1.2",
   "build": {
-    "at": "2026-12-20T06:30:30Z",
-    "version": "2027.7.0",
-    "commit": "1ac9ed0"
+    "at": "2026-12-20T13:20:41Z",
+    "version": "2027.8.0",
+    "commit": "863ed5a"
   },
   "lang": "en",
   "dir": "ltr",
   "totals": {
     "decks": 5,
     "slides": 190,
-    "words": 13424,
+    "words": 13421,
     "notes": 174,
     "notes_ratio": 0.92,
     "activities": 19,
@@ -53,7 +53,7 @@
       "label": "Day 1",
       "title": "Questions and first looks",
       "slides": 46,
-      "words": 3282,
+      "words": 3279,
       "notes": 42,
       "notes_ratio": 0.91,
       "activities": 4,

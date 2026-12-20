@@ -1,7 +1,7 @@
 ---
 course: "Exploratory Analysis and Visualisation"
 code: "DS-203"
-version: "2027.7.0"
+version: "2027.8.0"
 scope: "course"
 language: "en"
 view: "trainee"
@@ -15,7 +15,7 @@ Answer a director's questions from her own data: written questions first, charts
 Participants answer a fictional regional tourism board's questions by exploring its data, starting every analysis from written questions. They profile tables, examine distributions, relationships and change over time, build charts with a grammar of graphics and scales that do not mislead, test by resampling whether a pattern could be chance, and find segments without labels with k-means on scaled data. They repair misleading charts and write findings that state what is and is not shown, in a notebook that reruns from raw data.
 
 - **Audience:** Practitioners. Graduates and early-career analysts who have completed the FN courses or passed the placement test, and analysts moving into data science.
-- **Prerequisites:** FN-101 Python for Data and AI Work; FN-104 SQL and Data Wrangling; DS-201 Statistical Inference by Simulation; Makes a basic chart in any plotting library; Pre-work: about two hours of dataframe and plotting practice, labs/P0_prework_dataframes_plotting.ipynb, before the supervised entry quiz; Setup: a laptop with uv, or Google Colab. Nothing calls or downloads a model. Run 00_setup_check before Day 1; see labs/README.md.
+- **Prerequisites:** FN-101 Python for Data and AI Work; FN-104 SQL and Data Wrangling; DS-201 Statistical Inference by Simulation; Makes a basic chart in any plotting library; Pre-work: about two hours of dataframe and plotting practice, labs/P0_prework_dataframes_plotting.ipynb, with a short self-check; Setup: a laptop with uv, or Google Colab. Nothing calls or downloads a model. Run 00_setup_check before Day 1; see labs/README.md.
 - **Case study:** A regional tourism board: The case organisation (مجلس إقليمي للسياحة) is a fictional tourism board of a highland region with nine visitor sites. Its director's brief is answered from three years of seeded synthetic data, 2023 to 2025: monthly arrivals by five origin markets, 150,000 ticket sales, 40,000 visitor stays, the daily occupancy of 40 hotels, 6,000 survey responses in Arabic and English and 2,418 complaints. The data holds what the sessions teach: entry errors in the stay register, a summer season, two festivals, a busiest site that is not the worst, satisfaction that falls overall while it rises in every origin market, and patterns that are only chance. Participants work as the board's junior analyst; stays and hotels appear under pseudonymised keys and small groups are not published.
 
 ## Outcomes
@@ -75,7 +75,7 @@ You work as **the board's junior analyst** for **the director**. The board, its 
 
 | Part of the course | Assistant |
 | --- | --- |
-| Supervised quizzes and first drafts of chart readings | Off |
+| First drafts of chart readings | Off |
 | Plotting and dataframe syntax in the labs | A tutor that only hints |
 | The capstone | Free, marked and defended live |
 

@@ -1,7 +1,7 @@
 ---
 course: "Exploratory Analysis and Visualisation"
 code: "DS-203"
-version: "2027.7.0"
+version: "2027.8.0"
 deck: "day3"
 day: 3
 language: "en"
