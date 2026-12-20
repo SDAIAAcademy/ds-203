@@ -24,6 +24,7 @@ Participants answer a fictional regional tourism board's questions by exploring 
 | LO4 | Use a grammar of graphics to map variables to position, colour and facets with honest scales, baselines and labels, given six misleading charts from earlier reports | Applied | six repaired charts, each with the fault and the fix named |
 | LO5 | Test whether an apparent difference or correlation could arise by chance, using permutation or bootstrap resampling, given three patterns the board wants to announce | Applied | each pattern's resampling result and a decision to report, qualify or drop it |
 | LO6 | Deliver a reproducible exploratory report that states findings, uncertainty, open questions and limits for a non-specialist reader, given an unseen dataset and a named audience | Performance | a rendered report and notebook that rerun from raw data, defended live |
+| LO7 | Segment units without labels with k-means after bringing the variables to one scale, choose the number of segments from the elbow, the silhouette and stability, and profile each segment, given a table of 4,000 visitor-pass holders | Applied | segments with their sizes, the table used to choose k and a profile of each segment, read in two sentences |
 
 <!-- academy:units -->
 ## Units

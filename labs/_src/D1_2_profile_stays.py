@@ -222,7 +222,7 @@ except NotImplementedError:
 #
 # 1. Why did you test for exact copies and not only for repeated keys?
 #    <details><summary>Answer</summary>A repeated key with different values is a conflict that needs the owner. An exact copy is a double entry that can be dropped.</details>
-# 2. Spend is missing in about 8% of stays. Why is that number not enough?
+# 2. Spend is missing in about 6% of stays. Why is that number not enough?
 #    <details><summary>Answer</summary>The missing values sit with day visitors. A summary of the rows that remain is not a summary of all visitors.</details>
 # 3. Why set 999 to missing and not to the median?
 #    <details><summary>Answer</summary>Nobody knows those stays' length. A filled-in median would hide 320 unknowns inside the most common value.</details>

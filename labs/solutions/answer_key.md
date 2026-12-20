@@ -8,7 +8,7 @@ For trainers. Every number here comes from a run of the solution notebooks on th
 |---|---|---|
 | 1.1 | Five asks in `brief.md`, none answerable as written | A plan of five questions, each with table, unit, variables, comparison and kind, that passes `U.plan_check`. Ask 3 needs `tickets` as a second table. All five are exploratory |
 | 1.2 | Rows entered twice | 40,600 rows, 40,000 distinct stays, 600 duplicates |
-| 1.2 | A code posing as a number | 320 stays with `nights` = 999; mean nights 11.27 with them, 3.30 without |
+| 1.2 | A code posing as a number | 320 stays with `nights` = 999; mean nights 11.26 with them, 3.30 without |
 | 1.2 | One market under three spellings | 586 rows: `GCC` 405, `gulf ` (with a trailing space) 181 |
 | 1.2 | Spend missing, not at random | 2,577 missing: 21.7% of day visits, 2.1% of overnight stays |
 | 1.2 | Impossible dates | 14 arrival dates in 2032 |
@@ -53,4 +53,4 @@ The weekend pattern at the Honey Museum is chance by construction: the generator
 
 ## The capstone datasets
 
-Each of the three files in `capstone/data/` has 12,150 rows (12,000 events and 150 rows entered twice), 240 missing values in its skewed measure, a season, one event month (museums: March 2025; parks: November 2024; driving schools: June 2025), a rating that rises inside each of four groups from 2024 to 2025 while the mix of groups shifts towards the lower-rated ones, and no weekday effect. A participant who finds a weekday pattern has found chance.
+Each of the three files in `capstone/data/` has 12,150 rows (12,000 events, 150 of them entered twice under a new key, so no two rows are exact copies), about 240 missing values in its skewed measure, a season, one event month (museums: March 2025; parks: November 2024; driving schools: June 2025), a rating that rises inside each of four groups from 2024 to 2025 while the mix of groups shifts towards the lower-rated ones, and no weekday effect. A participant who finds a weekday pattern has found chance.

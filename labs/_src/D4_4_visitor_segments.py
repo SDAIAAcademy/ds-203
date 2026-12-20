@@ -314,4 +314,4 @@ except NotImplementedError:
 #
 # ## Carry forward
 #
-# This is the last lab. The capstone datasets are in `capstone/data`; choose one tonight and write two questions before you open it.
+# This is the last lab. The capstone datasets are in `capstone/data`; choose one tonight and write three to five questions before you open it.

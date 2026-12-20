@@ -67,7 +67,7 @@
     {
       "id": "q-plan-03",
       "type": "single",
-      "prompt": "A plan entry reads: question \"How do complaints differ across branches?\", table \"complaints\", unit \"one complaint\", variables [\"branch\"], comparison \"look at complaints by branch\". Which part fails a plan checklist first?",
+      "prompt": "A plan entry reads: question \"How did the number of complaints differ across the branches in 2025?\", table \"complaints\", unit \"one complaint\", variables [\"branch\", \"date\"], comparison \"look at the complaints\". Which part fails a plan checklist?",
       "options": [
         "The unit, because a single complaint is too small a unit to analyse on its own",
         "The comparison, because it does not say what is set against what",
@@ -1186,7 +1186,7 @@
       "prompt": "An analyst has delivery times for two courier firms and wants to know whether the difference of 0.4 day between their means could arise if the firm made no difference. Which procedure fits?",
       "options": [
         "Repeat the calculation with a different random seed",
-        "Resample the deliveries of each firm with replacement",
+        "Resample each firm's deliveries with replacement for an interval around each mean",
         "Sort the deliveries and compare the two medians",
         "Shuffle the firm labels and recompute the difference"
       ],

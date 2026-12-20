@@ -1,5 +1,14 @@
 # Changes
 
+## 2027.7.0 (2026-12-20)
+
+- Corrected after a check of every figure against the labs and the data. Slides: arrivals rise about 50% from May to July, not 30% (`seasonal-profile`); on the crowded chart two lines, Asia and Europe, share the bottom sixth (`crowded-chart`, and the notes of `free-scales`); it is the first five Okabe-Ito colours that keep every pair above 18 (`colour-vision`); the capstone plan has three to five questions, as its README says (`next`); two picture descriptions now match their charts (`free-scales`, `points-with-intervals`).
+- Notes: Europe has 2,212 stays with a known length (`density-and-small-groups`); `resolve_scale` before `.facet()` raises an error (`lab-3-2`).
+- Labs, text only: spend is missing in about 6% of stays (1.2); the two lines of the crowded chart (3.2); a trend of about 7% a year in the example reading (3.3, with its stored text); the guided-visit difference was not one of the board's three patterns (4.2); three to five questions (4.4). Sources, notebooks and solutions changed together.
+- Answer key text: mean nights 11.26 with the 999s; the capstone files hold 150 events entered twice under a new key and about 240 missing values. README: outcome LO7 added to the table.
+- Bank: the stem of `q-plan-03` and one option of `q-chance-01` reworded, so that only the keyed answer is right.
+- Unchanged: every slide id, checkpoint, key, outcome, lab computation, check and data file.
+
 ## 2027.6.0 (2026-12-20)
 
 - Notes: on `stable-segments` (day 4, session 4) the question to the room now fits the numbers on the slide: k = 4 gives the same sizes from most seeds, not from every seed, and seed 2 breaks the pattern. The slide itself is unchanged.

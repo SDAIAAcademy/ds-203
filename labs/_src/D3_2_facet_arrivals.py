@@ -71,7 +71,7 @@ U.check(U.marks(c1) == {"line"} and U.field(c1, "color") == "origin" and U.field
 U.show(c1, "d3_2_one_panel")
 
 # %% [markdown]
-# **Look at.** You can read which market is largest and that the two large ones peak in summer. Try to say when Europe peaks, or whether Asia has a season at all: the bottom of the chart is three lines in a tenth of its height.
+# **Look at.** You can read which market is largest and that the two large ones peak in summer. Try to say when Europe peaks, or whether Asia has a season at all: their two lines share the bottom sixth of the chart.
 
 # %% [markdown]
 # ## 2 · One panel per market, shared scale (5 min)
@@ -128,7 +128,7 @@ U.check(ch["y"].get("scale", {}).get("zero", True) is True and "domain" not in c
 U.show(c3, "d3_2_free")
 
 # %% [markdown]
-# **Look at.** Europe turns out to peak in winter, when every other market is at its lowest. That was on the first chart too, three pixels high.
+# **Look at.** Europe turns out to peak in winter, when every other market is at its lowest. That was on the first chart too, squeezed into about a tenth of its height.
 
 # %% [markdown]
 # ## 4 · What each version answers (5 min)

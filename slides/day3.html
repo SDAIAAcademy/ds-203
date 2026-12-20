@@ -142,7 +142,7 @@
     </figure>
     <ul class="bullets">
       <li>When does Europe peak? Does Asia have a season?</li>
-      <li class="frag">The bottom tenth of the chart holds three lines; the legend is decoded for every line.</li>
+      <li class="frag">Two lines share the bottom sixth of the chart; the legend is decoded for every line.</li>
       <li class="frag">One panel answers one question, which market is largest, and hides four.</li>
     </ul>
   </div>
@@ -168,7 +168,7 @@
   <div class="kicker">A scale per panel</div>
   <h2>Give each panel its own scale, and the shapes appear</h2>
   <figure class="figure">
-    <img src="../assets/figs/d3_2_free.svg" alt="The same five panels, each with its own y scale from zero: This region nearly level, Other regions and Gulf with summer peaks, Asia rising steadily with little season, Europe peaking in December and lowest in summer">
+    <img src="../assets/figs/d3_2_free.svg" alt="The same five panels, each with its own y scale from zero: This region, Other regions and Gulf with summer peaks, Asia rising steadily with little season, Europe peaking in December and lowest in summer">
     <figcaption>Each panel has its own scale from zero.</figcaption>
   </figure>
   <ul class="bullets tight">
@@ -177,7 +177,7 @@
     <li class="frag">Asia has almost no season and the steepest growth.</li>
     <li class="frag">Heights can no longer be compared across panels, and the chart says so.</li>
   </ul>
-  <aside class="notes"><p>Lab 3.2, step 3. Ask the room the two questions of the crowded chart again before the first press. One press per finding, then the price. Peak months from the lab: Europe 12, Gulf 7, this region and other regions 7, Asia 8. Peak to trough: Gulf 4.1 times, Europe 2.4, Asia 1.4. The winter market was on the first chart too, three pixels high. Each free scale still starts at zero, so heights inside a panel stay in proportion. The chart's title, each panel on its own scale, is the price of free scales: without it a reader assumes Europe is as large as the Gulf. The finished chart of the lab puts the finding in the title: Europe comes in winter, everyone else in summer.</p></aside>
+  <aside class="notes"><p>Lab 3.2, step 3. Ask the room the two questions of the crowded chart again before the first press. One press per finding, then the price. Peak months from the lab: Europe 12, Gulf 7, this region and other regions 7, Asia 8. Peak to trough: Gulf 4.1 times, Europe 2.4, Asia 1.4. The winter market was on the first chart too, squeezed into about a tenth of its height. Each free scale still starts at zero, so heights inside a panel stay in proportion. The chart's title, each panel on its own scale, is the price of free scales: without it a reader assumes Europe is as large as the Gulf. The finished chart of the lab puts the finding in the title: Europe comes in winter, everyone else in summer.</p></aside>
 </section>
 
 <section class="slide" id="which-scale-for-which-question" data-lo="LO4" data-label="Which scale for which question">
@@ -222,7 +222,7 @@
 </section>
 
 <section class="slide lab" id="lab-3-2" data-auto="lab" data-lab="3.2">
-  <aside class="notes"><p>Starts from U.arrivals(). The tutor may hint at syntax. Common failure: resolve_scale applied before the facet, which has no effect; and forgetting the subtitle, which the last check reads. The profile table of step 4 gives the numbers for the reading: peak month and peak-to-trough ratio per market.</p></aside>
+  <aside class="notes"><p>Starts from U.arrivals(). The tutor may hint at syntax. Common failures: resolve_scale applied before .facet(), which raises an error; and forgetting the subtitle, which the last check reads. The profile table of step 4 gives the numbers for the reading: peak month and peak-to-trough ratio per market.</p></aside>
 </section>
 
 <!-- ======================= SESSION 3 ======================= -->
@@ -451,7 +451,7 @@
     <ul class="bullets">
       <li class="frag">Some readers have a <dfn>colour-vision deficiency</dfn>: colours that differ for you look alike to them.</li>
       <li class="frag">Under red-green deficiency the draft's red and green are <b>7 units</b> apart: hard to tell.</li>
-      <li class="frag">The Okabe-Ito palette keeps every pair above <b>18</b>. Test it; do not trust your own screen.</li>
+      <li class="frag">The first five Okabe-Ito colours keep every pair above <b>18</b>. Test it; do not trust your own screen.</li>
     </ul>
   </div>
   <aside class="notes"><p>Lab 3.4, step 1. Ask the heading's question. Press: what colour-vision deficiency is. Press: the draft's red and green. Press: the safe palette and the habit. Red-green deficiency affects roughly 8% of men and 0.5% of women of Northern European descent, with somewhat lower figures reported elsewhere; in a board of twelve, expect one reader. The lab simulates deuteranopia and protanopia with published matrices (Machado and colleagues, 2009) and measures the distance between colours in a perceptual space: below about 10 two colours are easily confused. Okabe and Ito's palette is the common safe default.</p></aside>

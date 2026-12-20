@@ -225,4 +225,4 @@ except NotImplementedError:
 #
 # ## Carry forward
 #
-# The guided-visit difference is the one pattern of the three that the board may report. Lab 4.3 takes the one it found by searching.
+# The guided-visit difference was not one of the board's three patterns, and it is the one the board may report. Lab 4.3 takes the pattern the board found by searching.
