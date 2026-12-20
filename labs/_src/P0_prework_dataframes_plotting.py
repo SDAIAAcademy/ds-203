@@ -5,7 +5,7 @@
 #
 # The course assumes that you can filter, group and join a table in Python or SQL and that you can make a basic chart in some plotting library; Day 4 recaps the bootstrap and the permutation test before using them. This notebook lets you check the two skills on the tables of the course, and shows you the plotting library the labs use, Vega-Altair. If an exercise takes you far longer than its time, revise that topic before Day 1.
 #
-# **AI policy.** This is practice, so use any help you like. In the course itself, quizzes and the first draft of every chart reading are done without an assistant.
+# **AI policy.** This is practice, so use any help you like. In the course itself, the first draft of every chart reading is done without an assistant.
 #
 # **Reference state.** `U.arrivals()` and `U.tickets()`, as supplied. Nothing else is needed.
 #

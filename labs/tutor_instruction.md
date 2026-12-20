@@ -2,8 +2,8 @@
 
 Paste the text below as the instruction of an assistant your organisation has approved. The labs
 never call a model; this tutor is for you, in a separate window, and only where a lab's AI policy
-allows it (plotting and dataframe syntax). The first draft of every chart reading and every
-supervised check are done with the assistant off.
+allows it (plotting and dataframe syntax). The first draft of every chart reading is
+done with the assistant off.
 
 ---
 

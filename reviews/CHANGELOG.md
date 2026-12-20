@@ -1,5 +1,14 @@
 # Changes
 
+## 2027.8.0 (2026-12-20)
+
+The course text promises only what the course has. No lab computation, data file, practice question or answer key changed.
+
+- Removed: the supervised entry quiz and exit check, which the course does not contain, from the README, the prerequisites, the pre-work notebook, the tutor instruction, the assistant table of day 1 and the notes of the capstone day.
+- Changed, marks: the 20% of the removed check is shared between the other two parts. The capstone repository counts 75% (was 60%) and the live defence 25% (was 20%). The points inside the rubric are unchanged.
+- Changed, passing: 70% overall and at least 60% on the capstone rubric.
+- Kept: the pre-work notebook with its self-check, the follow-up task, and the first draft of every chart reading without an assistant.
+
 ## 2027.7.0 (2026-12-20)
 
 - Corrected after a check of every figure against the labs and the data. Slides: arrivals rise about 50% from May to July, not 30% (`seasonal-profile`); on the crowded chart two lines, Asia and Europe, share the bottom sixth (`crowded-chart`, and the notes of `free-scales`); it is the first five Okabe-Ito colours that keep every pair above 18 (`colour-vision`); the capstone plan has three to five questions, as its README says (`next`); two picture descriptions now match their charts (`free-scales`, `points-with-intervals`).

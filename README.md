@@ -75,7 +75,7 @@ An exploratory report on an unseen synthetic or approved public dataset, in a pu
 
 **Submission:** A link to a public GitHub repository with a notebook that reruns from the raw data with a fixed seed, the rendered report for a named non-specialist reader, and a README that links the report and lists each finding with its check, its status (exploratory or confirmed) and its limit; charts and sentences written with an assistant are marked in the notebook. The commit history and a report rendered from a clean run are part of the evidence. Then an eight-minute live defence, in which the assessor asks for one chart to be redrawn with a different encoding and the participant says what a reader would now conclude.
 
-**Assessment.** A supervised entry quiz and exit check without an assistant (20%), the capstone repository on the rubric (60%: plan and questions 15, analysis and charts 30, honesty and uncertainty 20, chance checks 15, reproducibility and writing 20) and the live defence with one chart redrawn on request (20%). Passing is 70% overall and at least 60% on both the capstone rubric and the supervised check. The supervised items are not in this repository.
+**Assessment.** The capstone repository on the rubric (75%; the rubric's points: plan and questions 15, analysis and charts 30, honesty and uncertainty 20, chance checks 15, reproducibility and writing 20) and the live defence with one chart redrawn on request (25%). Passing is 70% overall and at least 60% on the capstone rubric. The practice questions are a self-check without marks.
 
 **Pre-work and follow-up.** `labs/P0_prework_dataframes_plotting.ipynb` is two hours of dataframe and plotting practice before Day 1. The follow-up task, in `labs/followup/README.md`, is an exploratory note on a dataset of the national Open Data Platform within two weeks of the course.
 
@@ -85,7 +85,7 @@ An exploratory report on an unseen synthetic or approved public dataset, in a pu
 - FN-104 SQL and Data Wrangling
 - DS-201 Statistical Inference by Simulation
 - Makes a basic chart in any plotting library
-- Pre-work: about two hours of dataframe and plotting practice, `labs/P0_prework_dataframes_plotting.ipynb`, before the supervised entry quiz
+- Pre-work: about two hours of dataframe and plotting practice, `labs/P0_prework_dataframes_plotting.ipynb`, with a short self-check
 - Setup: a laptop with uv, or Google Colab. Nothing calls or downloads a model. Run `00_setup_check` before Day 1; see `labs/README.md`.
 
 <!-- academy:tools -->
