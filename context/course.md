@@ -1,7 +1,7 @@
 ---
 course: "Exploratory Analysis and Visualisation"
 code: "DS-203"
-version: "2027.6.0"
+version: "2027.7.0"
 scope: "course"
 language: "en"
 view: "trainee"
@@ -912,7 +912,7 @@ Figure: Arrivals per month, all origin markets: one number per month, in order, 
 - **1.43** July: 43% above an average month
 - **0.78** January: 22% below
 
-> **What goes wrong.** "Arrivals rose 30% from May to July" describes the calendar. It happens every year.
+> **What goes wrong.** "Arrivals rose about 50% from May to July" describes the calendar. It happens every year.
 
 #### [day2#year-on-year] Each festival month against the same month a year earlier
 
@@ -1275,7 +1275,7 @@ Course map: Day 3 of 4, session 2 of 4
 Figure: Monthly arrivals by origin market.
 
 - When does Europe peak? Does Asia have a season?
-- The bottom tenth of the chart holds three lines; the legend is decoded for every line.
+- Two lines share the bottom sixth of the chart; the legend is decoded for every line.
 - One panel answers one question, which market is largest, and hides four.
 
 #### [day3#shared-scales] Small multiples: the same chart, one panel per group
@@ -1525,7 +1525,7 @@ Figure: The draft chart: five lines of yearly arrivals indexed to 100 in 2023, i
 
 - Some readers have a colour-vision deficiency: colours that differ for you look alike to them.
 - Under red-green deficiency the draft's red and green are **7 units** apart: hard to tell.
-- The Okabe-Ito palette keeps every pair above **18**. Test it; do not trust your own screen.
+- The first five Okabe-Ito colours keep every pair above **18**. Test it; do not trust your own screen.
 
 #### [day3#second-channel] Colour is never the only carrier
 
@@ -2149,7 +2149,7 @@ Run k-means on 4,000 visitor-pass holders, see spend in riyals decide the raw se
 
 *Capstone*
 
-Tonight: choose your dataset, read its dictionary and write a one-page plan with two questions.
+Tonight: choose your dataset, read its dictionary and write a one-page plan with three to five questions.
 
 - Do not open the data before the plan is written.
 - Bring the repository with a first render that reruns, however short.

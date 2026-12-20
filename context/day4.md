@@ -1,7 +1,7 @@
 ---
 course: "Exploratory Analysis and Visualisation"
 code: "DS-203"
-version: "2027.6.0"
+version: "2027.7.0"
 deck: "day4"
 day: 4
 language: "en"
@@ -536,7 +536,7 @@ Run k-means on 4,000 visitor-pass holders, see spend in riyals decide the raw se
 
 *Capstone*
 
-Tonight: choose your dataset, read its dictionary and write a one-page plan with two questions.
+Tonight: choose your dataset, read its dictionary and write a one-page plan with three to five questions.
 
 - Do not open the data before the plan is written.
 - Bring the repository with a first render that reruns, however short.

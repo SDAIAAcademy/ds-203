@@ -1,10 +1,10 @@
 {
   "v": 1,
-  "engine": "1.1.1",
+  "engine": "1.1.2",
   "build": {
-    "at": "2026-12-20T01:37:24Z",
-    "version": "2027.6.0",
-    "commit": "498d72f"
+    "at": "2026-12-20T06:30:30Z",
+    "version": "2027.7.0",
+    "commit": "1ac9ed0"
   },
   "lang": "en",
   "dir": "ltr",
@@ -672,7 +672,7 @@
       "n": 28,
       "session": 3,
       "title": "A seasonal index says how a month compares with an average month",
-      "text": "The season in numbers A seasonal index says how a month compares with an average month Divide each month of 2023 by the mean of its twelve months. Twelve numbers with a mean of 1. 2023 had no festival, so its shape is the season alone. 1.43 July: 43% above an average month 0.78 January: 22% below What goes wrong. \"Arrivals rose 30% from May to July\" describes the calendar. It happens every year.",
+      "text": "The season in numbers A seasonal index says how a month compares with an average month Divide each month of 2023 by the mean of its twelve months. Twelve numbers with a mean of 1. 2023 had no festival, so its shape is the season alone. 1.43 July: 43% above an average month 0.78 January: 22% below What goes wrong. \"Arrivals rose about 50% from May to July\" describes the calendar. It happens every year.",
       "href": "../slides/day2.html#seasonal-profile"
     },
     {
@@ -933,7 +933,7 @@
       "n": 13,
       "session": 2,
       "title": "When does each market peak?",
-      "text": "Five markets on one panel When does each market peak? Monthly arrivals by origin market. When does Europe peak? Does Asia have a season? The bottom tenth of the chart holds three lines; the legend is decoded for every line. One panel answers one question, which market is largest, and hides four.",
+      "text": "Five markets on one panel When does each market peak? Monthly arrivals by origin market. When does Europe peak? Does Asia have a season? Two lines share the bottom sixth of the chart; the legend is decoded for every line. One panel answers one question, which market is largest, and hides four.",
       "href": "../slides/day3.html#crowded-chart"
     },
     {
@@ -1131,7 +1131,7 @@
       "n": 35,
       "session": 4,
       "title": "Can every reader tell these lines apart?",
-      "text": "Accessible colour Can every reader tell these lines apart? Some readers have a colour-vision deficiency: colours that differ for you look alike to them. Under red-green deficiency the draft's red and green are 7 units apart: hard to tell. The Okabe-Ito palette keeps every pair above 18. Test it; do not trust your own screen.",
+      "text": "Accessible colour Can every reader tell these lines apart? Some readers have a colour-vision deficiency: colours that differ for you look alike to them. Under red-green deficiency the draft's red and green are 7 units apart: hard to tell. The first five Okabe-Ito colours keep every pair above 18. Test it; do not trust your own screen.",
       "href": "../slides/day3.html#colour-vision"
     },
     {
@@ -1617,7 +1617,7 @@
       "n": 46,
       "session": 4,
       "title": "Your report, your defence",
-      "text": "Capstone Your report, your defence Tonight: choose your dataset, read its dictionary and write a one-page plan with two questions. Do not open the data before the plan is written. Bring the repository with a first render that reruns, however short.",
+      "text": "Capstone Your report, your defence Tonight: choose your dataset, read its dictionary and write a one-page plan with three to five questions. Do not open the data before the plan is written. Bring the repository with a first render that reruns, however short.",
       "href": "../slides/day4.html#next"
     },
     {

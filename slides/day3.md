@@ -1,7 +1,7 @@
 ---
 course: "Exploratory Analysis and Visualisation"
 code: "DS-203"
-version: "2027.6.0"
+version: "2027.7.0"
 deck: "day3"
 day: 3
 language: "en"
@@ -172,7 +172,7 @@ Course map: Day 3 of 4, session 2 of 4
 Figure: Monthly arrivals by origin market.
 
 - When does Europe peak? Does Asia have a season?
-- The bottom tenth of the chart holds three lines; the legend is decoded for every line.
+- Two lines share the bottom sixth of the chart; the legend is decoded for every line.
 - One panel answers one question, which market is largest, and hides four.
 
 #### [day3#shared-scales] Small multiples: the same chart, one panel per group
@@ -422,7 +422,7 @@ Figure: The draft chart: five lines of yearly arrivals indexed to 100 in 2023, i
 
 - Some readers have a colour-vision deficiency: colours that differ for you look alike to them.
 - Under red-green deficiency the draft's red and green are **7 units** apart: hard to tell.
-- The Okabe-Ito palette keeps every pair above **18**. Test it; do not trust your own screen.
+- The first five Okabe-Ito colours keep every pair above **18**. Test it; do not trust your own screen.
 
 #### [day3#second-channel] Colour is never the only carrier
 

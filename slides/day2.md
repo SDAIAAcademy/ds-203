@@ -1,7 +1,7 @@
 ---
 course: "Exploratory Analysis and Visualisation"
 code: "DS-203"
-version: "2027.6.0"
+version: "2027.7.0"
 deck: "day2"
 day: 2
 language: "en"
@@ -344,7 +344,7 @@ Figure: Arrivals per month, all origin markets: one number per month, in order, 
 - **1.43** July: 43% above an average month
 - **0.78** January: 22% below
 
-> **What goes wrong.** "Arrivals rose 30% from May to July" describes the calendar. It happens every year.
+> **What goes wrong.** "Arrivals rose about 50% from May to July" describes the calendar. It happens every year.
 
 #### [day2#year-on-year] Each festival month against the same month a year earlier
 
